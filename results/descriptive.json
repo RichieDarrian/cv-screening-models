@@ -432,19 +432,19 @@
   }
  ],
  "sim_median": {
-  "select": 0.5660077631473541,
-  "reject": 0.5987368822097778
+  "select": 0.5730398297309875,
+  "reject": 0.5993166565895081
  },
- "sim_auc": 0.4327584650112867,
+ "sim_auc": 0.44537246049661405,
  "sim_desc": {
   "count": 2136.0,
-  "mean": 0.592,
-  "std": 0.12,
+  "mean": 0.596,
+  "std": 0.119,
   "min": 0.259,
-  "25%": 0.506,
-  "50%": 0.582,
-  "75%": 0.668,
-  "max": 0.882
+  "25%": 0.512,
+  "50%": 0.584,
+  "75%": 0.672,
+  "max": 0.886
  },
  "diff_select": [
   "domain",
@@ -453,19 +453,19 @@
   "foundation",
   "make",
   "contribute",
-  "excited",
   "healthcare",
+  "excited",
   "potential",
   "candidate",
-  "confident",
   "finance",
-  "retail",
+  "confident",
   "strong",
+  "retail",
   "excel",
   "noteworthy",
   "grow",
-  "ability",
   "domains",
+  "ability",
   "growth"
  ],
  "diff_reject": [

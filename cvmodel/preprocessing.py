@@ -205,15 +205,66 @@ def _mask_persons(text: str, doc) -> str:
     return text
 
 
+# spaCy misses names written in lower case ("mira bansal", "disha sahu: data engineer ..."). Every CV in the
+# dataset states the candidate's name in its header, so the name is read from there and every occurrence of its
+# words in that CV is masked as well. Header words that are section labels or job-title words are not names.
+_HEADER_NOT_NAME = frozenset("""
+contact information summary profile resume curriculum vitae objective professional experience candidate personal
+details about me career cv sample dummy template expert specialist engineer engineering developer development
+manager management analyst analysis scientist science designer design consultant architect administrator lead
+senior junior intern assistant officer coordinator executive director head representative technician tester qa
+data software web mobile app full stack front end back frontend backend cloud devops security cyber network
+systems system product project marketing digital sales business human resources hr ui ux machine learning ai
+game ar vr it support blockchain database financial content writer researcher research the a an of and for to
+with in at as by name skills education highly motivated detail oriented results driven
+""".split())
+_NAME_LABEL = re.compile(r"(?im)^\W*(?:full\s+)?name\s*[:\-]\s*(.+)$")
+_WORD = re.compile(r"[A-Za-z][A-Za-z'.-]*")
+
+
+def _name_words(fragment: str) -> list[str]:
+    """Return 1-3 words of a header fragment if it looks like a person's name, else []."""
+    frag = re.split(r"\s[-\u2013\u2014|]\s|[:,(]", fragment, maxsplit=1)[0]
+    words = _WORD.findall(frag)
+    if not 1 <= len(words) <= 3 or len(frag.strip()) > 40:
+        return []
+    low = [w.lower().strip(".'-") for w in words]
+    if any(w in _HEADER_NOT_NAME or len(w) < 2 for w in low):
+        return []
+    return low
+
+
+def declared_names(text: str) -> set[str]:
+    """Name words the CV declares about its owner: the first header line, a 'candidate profile: X' line,
+    or a 'Name: X' field near the top."""
+    lines = [l.strip(" *#\t") for l in str(text).splitlines() if l.strip(" *#\t")][:12]
+    found: set[str] = set()
+    if lines:
+        first = re.sub(r"(?i)^(?:candidate\s+profile|resume|cv|curriculum\s+vitae)\s*(?:of|for)?\s*[:\-]?\s*", "", lines[0])
+        found.update(_name_words(first))
+    for m in _NAME_LABEL.finditer("\n".join(lines)):
+        found.update(_name_words(m.group(1)))
+    return found
+
+
+def _mask_declared(text: str, names: set[str]) -> str:
+    if not names:
+        return text
+    pat = re.compile(r"(?<![\w\[])(?:" + "|".join(sorted(map(re.escape, names), key=len, reverse=True)) + r")(?![\w\]])", re.I)
+    return pat.sub("[NAMA]", text)
+
+
 def anonymize(text: str) -> str:
+    names = declared_names(text)
     text = _regex_anonymize(text)
-    return _mask_persons(text, _nlp()(text))
+    return _mask_declared(_mask_persons(text, _nlp()(text)), names)
 
 
 def anonymize_many(texts, batch_size: int = 64, n_process: int = 1) -> list[str]:
+    texts = list(texts)
     pre = [_regex_anonymize(t) for t in texts]
     docs = _nlp().pipe(pre, batch_size=batch_size, n_process=n_process)
-    return [_mask_persons(t, d) for t, d in zip(pre, docs)]
+    return [_mask_declared(_mask_persons(t, d), declared_names(src)) for src, t, d in zip(texts, pre, docs)]
 
 
 # --------------------------------------------------------------------------

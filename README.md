@@ -12,7 +12,7 @@ Section numbers (3.3.x, Tabel 4.x, Persamaan x.y) refer to the group report.
 ```
 cvmodel/                    the package
   preprocessing.py          3.3.2: cleaning, non-CV filter, templated-reason filter, role normalisation,
-                            anonymisation, TF-IDF text
+                            anonymisation (regex, spaCy, names from the CV header), TF-IDF text
   embedding.py              SBERT all-MiniLM-L6-v2, 254-token chunks + mean pooling, cosine similarity
   features.py               R1 = TF-IDF + one-hot position, R2 = R1 + SBERT similarity (Persamaan 3.1)
   training.py               LR / Linear SVM / RF / XGBoost, search spaces (Tabel 3.6), Brier-based calibration
@@ -20,7 +20,7 @@ cvmodel/                    the package
   explain.py                SHAP: industry standards per position (Persamaan 3.2) and local explanations
   term_review.py            words removed from advice after review (Tabel 4.12) and the "excel" sense check
   inference.py              CVAnalyzer: loads artifacts/ and analyses one CV (F3-F6, F8)
-  leaked_names.json         person names that survived anonymisation (removed from advice)
+  leaked_names.json         person names still in the TF-IDF vocabulary (removed from advice)
 01_training_models.ipynb    the whole experiment end to end
 run_full.py                 resumable full search (uses the cache the notebook builds)
 eval_full.py                test-set evaluation, McNemar, fairness, standards, artifacts, latency
@@ -74,16 +74,16 @@ Random seed 42 everywhere.
 
 | Model | Macro F1 CV (5-fold) | Macro F1 test | ROC-AUC test |
 |---|---|---|---|
-| Logistic Regression, R1 (final) | 0.677 ± 0.027 | 0.658 | 0.758 |
-| Logistic Regression, R2 | 0.674 ± 0.025 | 0.660 | 0.757 |
-| Linear SVM, R1 | 0.675 ± 0.025 | 0.652 | 0.753 |
-| Random Forest, R1 | 0.680 ± 0.019 | 0.641 | 0.759 |
-| XGBoost, R1 | 0.686 ± 0.012 | 0.639 | 0.763 |
+| Logistic Regression, R1 (final) | 0.676 ± 0.024 | 0.659 | 0.757 |
+| Logistic Regression, R2 | 0.675 ± 0.027 | 0.660 | 0.758 |
+| Linear SVM, R1 | 0.671 ± 0.024 | 0.654 | 0.752 |
+| Random Forest, R1 | 0.686 ± 0.019 | 0.643 | 0.756 |
+| XGBoost, R1 | 0.687 ± 0.021 | 0.644 | 0.767 |
 
-- RQ1: no model differs significantly from LR (McNemar p = 0.75, 0.38, 0.49).
-- RQ2: adding SBERT similarity (R2) does not help (p = 0.79), so the dashboard uses R1 and shows the SBERT
+- RQ1: no model differs significantly from LR (McNemar p = 1.00, 0.33, 0.60).
+- RQ2: adding SBERT similarity (R2) does not help (p = 0.72), so the dashboard uses R1 and shows the SBERT
   similarity separately (F4).
-- Analysing one CV takes about 0.3 seconds on 2 CPU cores (preprocessing, SBERT, prediction and SHAP).
+- Analysing one CV takes about 0.4 seconds on 2 CPU cores (preprocessing, SBERT, prediction and SHAP).
 
 ## Data decisions
 
@@ -101,6 +101,6 @@ Random seed 42 everywhere.
 ## Known limitations
 
 - The dataset is synthetic. Some words separate the classes because of how the generator wrote select CVs.
-- spaCy misses lower-case names, so 616 names survive anonymisation. They are removed from advice. A name list in
-  the anonymisation step and retraining is planned.
+- spaCy misses names written in lower case. Anonymisation therefore also reads the owner's name from the CV header
+  (`preprocessing.declared_names`) and masks it everywhere in that CV. Names that still survive are removed from advice.
 - 16 of 25 positions have fewer than 30 training CVs and are flagged as limited data in the dashboard.
