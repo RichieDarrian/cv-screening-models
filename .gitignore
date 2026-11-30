@@ -1,0 +1,10 @@
+dataset.csv
+all-MiniLM-L6-v2/
+artifacts/
+results/
+cache/
+diagrams/
+__pycache__/
+.ipynb_checkpoints/
+*.joblib
+*.log
