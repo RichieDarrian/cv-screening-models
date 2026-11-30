@@ -1,0 +1,38 @@
+role,n,n_templated,share_templated,n_remaining
+data scientist,747,246,0.3293172690763052,501
+software engineer,695,255,0.3669064748201439,440
+product manager,689,255,0.37010159651669083,434
+data engineer,666,255,0.38288288288288286,411
+ui engineer,507,228,0.44970414201183434,279
+data analyst,420,251,0.5976190476190476,169
+ui designer,146,0,0.0,146
+software developer,66,0,0.0,66
+project manager,55,0,0.0,55
+devops engineer,266,250,0.9398496240601504,16
+network engineer,16,0,0.0,16
+graphic designer,15,0,0.0,15
+digital marketing specialist,260,246,0.9461538461538461,14
+ai engineer,13,0,0.0,13
+machine learning engineer,265,252,0.9509433962264151,13
+human resources specialist,273,261,0.9560439560439561,12
+business analyst,226,215,0.9513274336283186,11
+database administrator,243,234,0.9629629629629629,9
+game developer,237,228,0.9620253164556962,9
+cybersecurity specialist,9,0,0.0,9
+cloud architect,254,246,0.968503937007874,8
+mobile app developer,247,240,0.97165991902834,7
+ui/ux designer,7,0,0.0,7
+system administrator,223,218,0.9775784753363229,5
+content writer,238,233,0.9789915966386554,5
+blockchain developer,251,251,1.0,0
+ar/vr developer,237,237,1.0,0
+ai researcher,225,225,1.0,0
+cloud engineer,240,240,1.0,0
+e-commerce specialist,268,268,1.0,0
+full stack developer,246,246,1.0,0
+cybersecurity analyst,234,234,1.0,0
+data architect,225,225,1.0,0
+qa engineer,251,251,1.0,0
+it support specialist,224,224,1.0,0
+robotics engineer,257,257,1.0,0
+ux designer,227,227,1.0,0

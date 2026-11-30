@@ -75,7 +75,7 @@ json.dump(standards, open(f"{ART}/industry_standards.json", "w"), indent=1)
 json.dump({"label_pure": sorted(LEAKY), "leaked_names": sorted(LEAKED_NAMES), "sense_checked": sorted(SENSE_CHECK), "reviewed": {w: {"category": CATEGORY[w], "reason": REVIEWED_EXCLUDE[w]} for w in sorted(REVIEWED_EXCLUDE)}},
           open(f"{ART}/excluded_terms.json", "w"), indent=1, ensure_ascii=False)
 out["leaky_terms"] = sorted(LEAKY)
-json.dump({"best_model": BEST, "representation": FINAL, "sbert_model": "/home/claude/models/all-MiniLM-L6-v2", "seed": SEED},
+json.dump({"best_model": BEST, "representation": FINAL, "sbert_model": "all-MiniLM-L6-v2", "seed": SEED},
           open(f"{ART}/metadata.json", "w"))
 
 # inference latency (preprocess + SBERT + predict + SHAP), 20 test CVs

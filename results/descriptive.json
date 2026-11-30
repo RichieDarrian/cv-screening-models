@@ -1,0 +1,493 @@
+{
+ "tlog": {
+  "rows_before_template_filter": 9668,
+  "rows_templated_reason": 6998,
+  "rows_after_template_filter": 2670,
+  "roles_before": 37,
+  "roles_after": 25,
+  "roles_dropped": [
+   "ai researcher",
+   "ar/vr developer",
+   "blockchain developer",
+   "cloud engineer",
+   "cybersecurity analyst",
+   "data architect",
+   "e-commerce specialist",
+   "full stack developer",
+   "it support specialist",
+   "qa engineer",
+   "robotics engineer",
+   "ux designer"
+  ],
+  "select_rate_after": 0.5853932584269663
+ },
+ "template_by_role": [
+  {
+   "role": "data scientist",
+   "n": 747,
+   "n_templated": 246,
+   "share_templated": 0.3293172690763052,
+   "n_remaining": 501
+  },
+  {
+   "role": "software engineer",
+   "n": 695,
+   "n_templated": 255,
+   "share_templated": 0.3669064748201439,
+   "n_remaining": 440
+  },
+  {
+   "role": "product manager",
+   "n": 689,
+   "n_templated": 255,
+   "share_templated": 0.37010159651669083,
+   "n_remaining": 434
+  },
+  {
+   "role": "data engineer",
+   "n": 666,
+   "n_templated": 255,
+   "share_templated": 0.38288288288288286,
+   "n_remaining": 411
+  },
+  {
+   "role": "ui engineer",
+   "n": 507,
+   "n_templated": 228,
+   "share_templated": 0.44970414201183434,
+   "n_remaining": 279
+  },
+  {
+   "role": "data analyst",
+   "n": 420,
+   "n_templated": 251,
+   "share_templated": 0.5976190476190476,
+   "n_remaining": 169
+  },
+  {
+   "role": "ui designer",
+   "n": 146,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 146
+  },
+  {
+   "role": "software developer",
+   "n": 66,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 66
+  },
+  {
+   "role": "project manager",
+   "n": 55,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 55
+  },
+  {
+   "role": "devops engineer",
+   "n": 266,
+   "n_templated": 250,
+   "share_templated": 0.9398496240601504,
+   "n_remaining": 16
+  },
+  {
+   "role": "network engineer",
+   "n": 16,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 16
+  },
+  {
+   "role": "graphic designer",
+   "n": 15,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 15
+  },
+  {
+   "role": "digital marketing specialist",
+   "n": 260,
+   "n_templated": 246,
+   "share_templated": 0.9461538461538461,
+   "n_remaining": 14
+  },
+  {
+   "role": "ai engineer",
+   "n": 13,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 13
+  },
+  {
+   "role": "machine learning engineer",
+   "n": 265,
+   "n_templated": 252,
+   "share_templated": 0.9509433962264151,
+   "n_remaining": 13
+  },
+  {
+   "role": "human resources specialist",
+   "n": 273,
+   "n_templated": 261,
+   "share_templated": 0.9560439560439561,
+   "n_remaining": 12
+  },
+  {
+   "role": "business analyst",
+   "n": 226,
+   "n_templated": 215,
+   "share_templated": 0.9513274336283186,
+   "n_remaining": 11
+  },
+  {
+   "role": "database administrator",
+   "n": 243,
+   "n_templated": 234,
+   "share_templated": 0.9629629629629629,
+   "n_remaining": 9
+  },
+  {
+   "role": "game developer",
+   "n": 237,
+   "n_templated": 228,
+   "share_templated": 0.9620253164556962,
+   "n_remaining": 9
+  },
+  {
+   "role": "cybersecurity specialist",
+   "n": 9,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 9
+  },
+  {
+   "role": "cloud architect",
+   "n": 254,
+   "n_templated": 246,
+   "share_templated": 0.968503937007874,
+   "n_remaining": 8
+  },
+  {
+   "role": "mobile app developer",
+   "n": 247,
+   "n_templated": 240,
+   "share_templated": 0.97165991902834,
+   "n_remaining": 7
+  },
+  {
+   "role": "ui/ux designer",
+   "n": 7,
+   "n_templated": 0,
+   "share_templated": 0.0,
+   "n_remaining": 7
+  },
+  {
+   "role": "system administrator",
+   "n": 223,
+   "n_templated": 218,
+   "share_templated": 0.9775784753363229,
+   "n_remaining": 5
+  },
+  {
+   "role": "content writer",
+   "n": 238,
+   "n_templated": 233,
+   "share_templated": 0.9789915966386554,
+   "n_remaining": 5
+  },
+  {
+   "role": "blockchain developer",
+   "n": 251,
+   "n_templated": 251,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "ar/vr developer",
+   "n": 237,
+   "n_templated": 237,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "ai researcher",
+   "n": 225,
+   "n_templated": 225,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "cloud engineer",
+   "n": 240,
+   "n_templated": 240,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "e-commerce specialist",
+   "n": 268,
+   "n_templated": 268,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "full stack developer",
+   "n": 246,
+   "n_templated": 246,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "cybersecurity analyst",
+   "n": 234,
+   "n_templated": 234,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "data architect",
+   "n": 225,
+   "n_templated": 225,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "qa engineer",
+   "n": 251,
+   "n_templated": 251,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "it support specialist",
+   "n": 224,
+   "n_templated": 224,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "robotics engineer",
+   "n": 257,
+   "n_templated": 257,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  },
+  {
+   "role": "ux designer",
+   "n": 227,
+   "n_templated": 227,
+   "share_templated": 1.0,
+   "n_remaining": 0
+  }
+ ],
+ "train_n": 2136,
+ "test_n": 534,
+ "class_train": {
+  "select": 1250,
+  "reject": 886
+ },
+ "len_resume": {
+  "count": 2136.0,
+  "mean": 2717.0,
+  "std": 437.0,
+  "min": 504.0,
+  "25%": 2407.0,
+  "50%": 2720.0,
+  "75%": 3011.0,
+  "max": 4326.0
+ },
+ "len_jd": {
+  "count": 2136.0,
+  "mean": 1097.0,
+  "std": 1639.0,
+  "min": 69.0,
+  "25%": 95.0,
+  "50%": 126.0,
+  "75%": 3192.0,
+  "max": 5310.0
+ },
+ "role_counts_train": {
+  "data scientist": 399,
+  "product manager": 351,
+  "data engineer": 340,
+  "software engineer": 336,
+  "ui engineer": 211,
+  "data analyst": 131,
+  "ui designer": 120,
+  "software developer": 58,
+  "project manager": 47,
+  "devops engineer": 15,
+  "network engineer": 15,
+  "graphic designer": 15,
+  "machine learning engineer": 12,
+  "business analyst": 11,
+  "digital marketing specialist": 10,
+  "ai engineer": 10,
+  "human resources specialist": 10,
+  "game developer": 9,
+  "cybersecurity specialist": 7,
+  "ui/ux designer": 6,
+  "cloud architect": 6,
+  "database administrator": 5,
+  "mobile app developer": 5,
+  "content writer": 4,
+  "system administrator": 3
+ },
+ "sections": {
+  "profil": 84.5,
+  "pendidikan": 83.4,
+  "pengalaman": 78.5,
+  "keterampilan": 79.9,
+  "proyek": 35.7,
+  "sertifikasi": 58.8
+ },
+ "bullet_num": 32.048838092608584,
+ "top_select": [
+  "data",
+  "using",
+  "experience",
+  "business",
+  "product",
+  "engineer",
+  "development",
+  "customer",
+  "developed",
+  "design"
+ ],
+ "top_reject": [
+  "data",
+  "using",
+  "science",
+  "developed",
+  "experience",
+  "product",
+  "engineer",
+  "certified",
+  "python",
+  "design"
+ ],
+ "leaky_n": 28,
+ "leaky_top": [
+  {
+   "term": "domain",
+   "n": 351,
+   "rate": 0.9914529914529915
+  },
+  {
+   "term": "enthusiasm",
+   "n": 303,
+   "rate": 0.9966996699669967
+  },
+  {
+   "term": "noteworthy",
+   "n": 285,
+   "rate": 1.0
+  },
+  {
+   "term": "domains",
+   "n": 203,
+   "rate": 0.9950738916256158
+  },
+  {
+   "term": "ideal",
+   "n": 187,
+   "rate": 0.9946524064171123
+  },
+  {
+   "term": "seasoned",
+   "n": 177,
+   "rate": 0.9943502824858758
+  },
+  {
+   "term": "blend",
+   "n": 144,
+   "rate": 0.9930555555555556
+  },
+  {
+   "term": "equipped",
+   "n": 141,
+   "rate": 1.0
+  },
+  {
+   "term": "poised",
+   "n": 131,
+   "rate": 1.0
+  },
+  {
+   "term": "patient",
+   "n": 128,
+   "rate": 0.984375
+  },
+  {
+   "term": "combined",
+   "n": 122,
+   "rate": 0.9836065573770492
+  },
+  {
+   "term": "join",
+   "n": 112,
+   "rate": 0.9732142857142857
+  }
+ ],
+ "sim_median": {
+  "select": 0.5660077631473541,
+  "reject": 0.5987368822097778
+ },
+ "sim_auc": 0.4327584650112867,
+ "sim_desc": {
+  "count": 2136.0,
+  "mean": 0.592,
+  "std": 0.12,
+  "min": 0.259,
+  "25%": 0.506,
+  "50%": 0.582,
+  "75%": 0.668,
+  "max": 0.882
+ },
+ "diff_select": [
+  "domain",
+  "organization",
+  "enthusiasm",
+  "foundation",
+  "make",
+  "contribute",
+  "excited",
+  "healthcare",
+  "potential",
+  "candidate",
+  "confident",
+  "finance",
+  "retail",
+  "strong",
+  "excel",
+  "noteworthy",
+  "grow",
+  "ability",
+  "domains",
+  "growth"
+ ],
+ "diff_reject": [
+  "certified",
+  "science",
+  "personal",
+  "resume",
+  "university",
+  "available",
+  "references",
+  "request",
+  "areas",
+  "using",
+  "abc",
+  "certifications",
+  "xyz",
+  "open",
+  "information",
+  "react",
+  "maintained",
+  "bachelor",
+  "summary",
+  "python"
+ ]
+}

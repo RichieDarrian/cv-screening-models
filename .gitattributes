@@ -1,0 +1,10 @@
+# Normalise line endings for code and text files
+* text=auto
+
+# Keep data and model files byte-for-byte identical on every machine
+*.csv -text
+*.safetensors binary
+*.joblib binary
+*.parquet binary
+*.png binary
+all-MiniLM-L6-v2/** -text

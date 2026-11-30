@@ -40,6 +40,7 @@ class CVAnalyzer:
         roles = json.loads((d / "role_catalog.json").read_text())
         standards = json.loads((d / "industry_standards.json").read_text())
         meta = json.loads((d / "metadata.json").read_text())
+        meta["_artifacts_dir"] = str(d.resolve())
         ex_path = d / "excluded_terms.json"
         if ex_path.exists():
             ex = json.loads(ex_path.read_text())
@@ -50,8 +51,16 @@ class CVAnalyzer:
     @property
     def embedder(self):
         if self._embedder is None:
-            self._embedder = SbertEmbedder(self.meta.get("sbert_model"))
+            self._embedder = SbertEmbedder(self._sbert_path())
         return self._embedder
+
+    def _sbert_path(self) -> str:
+        """Local all-MiniLM-L6-v2 folder if it exists (artifacts/../all-MiniLM-L6-v2), else download from Hugging Face."""
+        name = self.meta.get("sbert_model", "all-MiniLM-L6-v2")
+        for cand in (Path(name), Path(self.meta.get("_artifacts_dir", ".")).parent / Path(name).name):
+            if cand.is_dir():
+                return str(cand)
+        return "sentence-transformers/all-MiniLM-L6-v2"
 
     def role_options(self) -> list[str]:
         return sorted(self.roles)
