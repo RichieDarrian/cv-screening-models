@@ -1,0 +1,59 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{positioning,calc,arrows.meta,fit}
+\definecolor{caw}{HTML}{FFF2CC}\definecolor{cdat}{HTML}{CFE2F3}\definecolor{cai}{HTML}{FCE5CD}
+\definecolor{capp}{HTML}{D0E0E3}\definecolor{cev}{HTML}{D9D2E9}\definecolor{chas}{HTML}{D9EAD3}
+\tikzset{box/.style={draw, rounded corners=2pt, align=center, minimum width=7.4cm, minimum height=1.0cm, inner sep=4pt, font=\large},
+ arr/.style={-{Stealth[length=2.6mm]}, line width=0.8pt}, darr/.style={arr, dashed},
+ grp/.style={draw, dashed, rounded corners=3pt, inner sep=0.45cm}}
+\begin{document}
+\begin{tikzpicture}[node distance=0.5cm]
+% increment 1
+\node[box, fill=cdat] (a1) {Pengumpulan dataset\\\textit{Resume Screening} (10.174 baris)};
+\node[box, fill=cdat, below=of a1] (a2) {Prapemrosesan, penyaringan label,\\dan anonimisasi data};
+\node[box, fill=cdat, below=of a2] (a3) {Analisis deskriptif};
+\node[box, fill=cdat, below=of a3] (a4) {Pembagian data latih dan uji\\(80:20, berstrata)};
+\node[box, fill=cai, below=of a4] (a5) {Representasi fitur\\R1 = TF-IDF + posisi\\R2 = R1 + kemiripan SBERT};
+\node[box, fill=cai, below=of a5] (a6) {Pelatihan dan penyetelan\\LR, Linear SVM, RF, XGBoost\\(\textit{stratified} 5-\textit{fold} CV)};
+\node[box, fill=cev, below=of a6] (a7) {Evaluasi pada data uji\\dan uji McNemar};
+\foreach \a/\b in {a1/a2,a2/a3,a3/a4,a4/a5,a5/a6,a6/a7} \draw[arr] (\a) -- (\b);
+\node[grp, fit=(a1)(a7), inner xsep=1.45cm, inner ysep=0.75cm, yshift=0.25cm] (g1) {};
+\node[anchor=north west, font=\large\bfseries] at (g1.north west) {Inkremen 1: Model klasifikasi};
+\draw[darr] (a7.west) -- ++(-0.55,0) |- node[pos=0.25, rotate=90, above, font=\large]{Verifikasi} (a2.west);
+\draw[darr] (a7.east) -- ++(0.55,0) |- node[pos=0.25, rotate=90, below, font=\large]{Koreksi} (a6.east);
+% top
+\node[box, fill=caw, minimum width=17.5cm, above=1.5cm of a1.north, anchor=south, xshift=4.6cm] (aw) {\textbf{Tahap Awal}\quad Studi literatur, survei kebutuhan pengguna, definisi kelolosan, dan pemilihan kandidat model};
+\coordinate (ent) at ($(a1.north east)+(-1.4,0)$); \draw[arr] (aw.south -| ent) -- (ent);
+% increment 2
+\node[box, fill=cai, right=4.2cm of a1] (b1) {Modul SHAP global dan lokal};
+\node[box, fill=cai, below=of b1] (b2) {Pemeriksaan aturan};
+\node[box, fill=cai, below=of b2] (b3) {Penyusunan umpan balik dengan LLM};
+\node[box, fill=cev, below=of b3] (b4) {Uji keterlacakan dan validasi pakar};
+\foreach \a/\b in {b1/b2,b2/b3,b3/b4} \draw[arr] (\a) -- (\b);
+\node[grp, fit=(b1)(b4), inner xsep=1.35cm, inner ysep=0.75cm, yshift=0.25cm] (g2) {};
+\node[anchor=north west, font=\large\bfseries] at (g2.north west) {Inkremen 2: Penjelasan dan umpan balik};
+\draw[darr] (b4.east) -- ++(0.55,0) |- node[pos=0.25, rotate=90, below, font=\large]{Revisi} (b2.east);
+% increment 3
+\node[box, fill=capp, below=2.3cm of b4] (c1) {Pengembangan \textit{dashboard} Streamlit};
+\node[box, fill=cev, below=of c1] (c2) {\textit{Black-box testing}};
+\node[box, fill=cev, below=of c2] (c3) {UAT dan pengukuran SUS};
+\foreach \a/\b in {c1/c2,c2/c3} \draw[arr] (\a) -- (\b);
+\node[grp, fit=(c1)(c3), inner xsep=1.35cm, inner ysep=0.75cm, yshift=0.25cm] (g3) {};
+\node[anchor=north west, font=\large\bfseries] at (g3.north west) {Inkremen 3: \textit{Dashboard} dan pengujian};
+\draw[darr] (c3.east) -- ++(0.55,0) |- node[pos=0.25, rotate=90, below, font=\large]{Perbaikan} (c1.east);
+\draw[arr] (b4.south) -- (c1.north);
+\draw[arr] (a7.south) -- ++(0,-1.0) -| ($(g1.east)!0.5!(g2.west|-g1.east)$) |- (b1.west);
+\node[box, fill=chas, below=1.6cm of c3] (out) {\textbf{Prototipe akhir}\\\textit{Dashboard} analisis CV dengan\\umpan balik berbasis XAI};
+\draw[arr] (c3.south) -- (out.north);
+% legend
+\node[anchor=north west, font=\large] at ($(g1.south west|-out.south)+(0,-0.6)$) {\textbf{Keterangan:}\quad
+\tikz\node[draw,fill=caw,minimum width=0.6cm,minimum height=0.35cm,rounded corners=1pt]{}; Tahap awal\quad
+\tikz\node[draw,fill=cdat,minimum width=0.6cm,minimum height=0.35cm,rounded corners=1pt]{}; Data\quad
+\tikz\node[draw,fill=cai,minimum width=0.6cm,minimum height=0.35cm,rounded corners=1pt]{}; Pemodelan dan modul AI\quad
+\tikz\node[draw,fill=capp,minimum width=0.6cm,minimum height=0.35cm,rounded corners=1pt]{}; Aplikasi\quad
+\tikz\node[draw,fill=cev,minimum width=0.6cm,minimum height=0.35cm,rounded corners=1pt]{}; Evaluasi dan pengujian\quad
+\tikz\node[draw,fill=chas,minimum width=0.6cm,minimum height=0.35cm,rounded corners=1pt]{}; Hasil};
+\end{tikzpicture}
+\end{document}
