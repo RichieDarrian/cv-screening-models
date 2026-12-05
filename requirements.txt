@@ -16,6 +16,8 @@ joblib==1.6.0
 matplotlib==3.11.2
 ipykernel==7.4.0
 jupyter
+# Increment 2: LLM feedback
+openai==3.65.0
 # after install:
 #   py -m spacy download en_core_web_sm
 #   py -c "import nltk; nltk.download('stopwords')"
