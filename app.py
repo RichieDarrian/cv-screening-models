@@ -17,6 +17,7 @@ import streamlit as st
 from cvmodel.document import DocumentError, read_upload
 from cvmodel.inference import CVAnalyzer
 from cvmodel.pipeline import analyze_cv, describe_role
+from cvmodel.report import build_report
 
 ROOT = Path(__file__).parent
 GREEN, GREY, INK = "#7ED214", "#C9C8C2", "#333333"
@@ -173,6 +174,11 @@ def results(res: dict):
         st.markdown(f'<div class="card"><h4>Kemiripan CV dengan lowongan</h4><div class="big">{jm["similarity"]:.2f}</div>'
                     f'<div class="note" style="margin-bottom:6px">Istilah penting lowongan yang belum ada pada CV:</div>{terms}</div>',
                     unsafe_allow_html=True)
+    # F7
+    st.markdown('<div class="section-title">Unduh laporan</div>', unsafe_allow_html=True)
+    stem = Path(res["file_name"]).stem
+    st.download_button("Unduh laporan PDF", data=build_report(res), file_name=f"laporan_cekCV_{stem}.pdf",
+                       mime="application/pdf", width="stretch")
     st.caption(f"Waktu analisis {res['seconds']:.1f} detik.")
 
 
