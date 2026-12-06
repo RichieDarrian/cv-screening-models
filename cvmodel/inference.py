@@ -102,6 +102,15 @@ class CVAnalyzer:
             out["job_match"] = self.match_job_posting(pre, job_posting)
         return out
 
+    # words common to almost every job posting; they say nothing about the skills asked for (F8)
+    POSTING_STOP = frozenset("""
+        hiring hire hired join joining required require requires requirement requirements preferred plus
+        knowledge ability abilities able candidate candidates looking seeking seek role position opportunity
+        responsibilities responsibility responsible include including includes work working year years team
+        teams strong excellent good great new must will well within across help ensure using use based
+        company apply applicant job description qualifications qualified bonus nice minimum least
+        write build""".split())
+
     def match_job_posting(self, pre: dict, job_posting: str, top_n: int = 10) -> dict:
         """F8: SBERT similarity CV vs pasted posting + top TF-IDF posting terms missing from the CV."""
         sim = self._similarity(pre["resume_anon"], job_posting)
@@ -110,5 +119,6 @@ class CVAnalyzer:
         cv_terms = set(vec.build_analyzer()(pre["text_tfidf"]))
         vocab = vec.get_feature_names_out()
         order = np.argsort(-jd_vec)
-        missing = [vocab[j] for j in order if jd_vec[j] > 0 and vocab[j] not in cv_terms][:top_n]
+        missing = [vocab[j] for j in order if jd_vec[j] > 0 and vocab[j] not in cv_terms
+                   and len(vocab[j]) > 2 and not (set(vocab[j].split()) & self.POSTING_STOP)][:top_n]
         return {"similarity": sim, "missing_terms": missing}

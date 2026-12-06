@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#7ED214"
+backgroundColor = "#F9F9F9"
+secondaryBackgroundColor = "#EEF8E3"
+textColor = "#333333"
+font = "sans serif"
+
+[server]
+# Streamlit's own limit is set above 5 MB so the app can show its own size message (black-box scenario 5)
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
