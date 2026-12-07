@@ -1,10 +1,12 @@
-# CV Screening Models: Increment 1
+# cekCV: CV Analysis with ML and XAI
 
 AoL Software Engineering, Kelompok 9 (LA09), BINUS University.
 
-Increment 1 of the CV analysis system: data processing, training of four classifiers on two feature
-representations, evaluation with macro F1 and McNemar tests, and the SHAP industry standards per position.
-The trained model in `artifacts/` is what the Streamlit dashboard (Increment 3) loads.
+- **Increment 1**: data processing, training of four classifiers on two feature representations, evaluation with
+  macro F1 and McNemar tests, and the SHAP industry standards per position (`artifacts/`).
+- **Increment 2**: rule checks on the CV, structured findings, LLM feedback with a traceability check, and the
+  evaluation kit (faithfulness rate, two-rater correctness with Cohen's kappa).
+- **Increment 3**: the Streamlit dashboard cekCV (F1-F8), PDF report, black-box test sheet and UAT scoring.
 Section numbers (3.3.x, Tabel 4.x, Persamaan x.y) refer to the group report.
 
 ## Repository layout
@@ -21,6 +23,21 @@ cvmodel/                    the package
   term_review.py            words removed from advice after review (Tabel 4.12) and the "excel" sense check
   inference.py              CVAnalyzer: loads artifacts/ and analyses one CV (F3-F6, F8)
   leaked_names.json         person names still in the TF-IDF vocabulary (removed from advice)
+  rules.py                  3.3.7: section segmentation and rule checks (empty sections, measurable results,
+                            action verbs, ATS readability)
+  findings.py               structured findings with ID, jenis, bukti, sumber
+  llm_feedback.py           LLM feedback writer, traceability filter, faithfulness rate (Persamaan 2.22)
+  pipeline.py               analyze_cv(): model + SHAP + rules + LLM in one call
+  agreement.py              Cohen's kappa (Persamaan 2.25) and the Increment 2 review criteria
+  document.py               reads uploaded PDF/DOCX and the layout signals for the ATS check
+  report.py                 PDF report (F7)
+app.py                      Streamlit dashboard cekCV
+assets/style.css            dashboard style
+.streamlit/                 theme and upload limit; copy secrets.toml.example to secrets.toml for the API key
+eval_feedback.py            Increment 2: traceability on 40 test CVs and the rating sheets
+review_feedback.py          Increment 2: kappa, correct items and the review decision
+tests/                      pytest suite and tests/fixtures/make_fixtures.py (sample files for black-box tests)
+uat/                        UAT questionnaire and score_uat.py (SUS, Persamaan 2.23, and feedback items)
 01_training_models.ipynb    the whole experiment end to end
 run_full.py                 resumable full search (uses the cache the notebook builds)
 eval_full.py                test-set evaluation, McNemar, fairness, standards, artifacts, latency
@@ -31,7 +48,7 @@ all-MiniLM-L6-v2/           SBERT model, saved with sentence-transformers 6.3.0
 artifacts/                  final model and files for the dashboard
 results/                    the five trained models, final_results.json, figures
 diagrams/                   TikZ sources of Gambar 3.7 and 3.8
-docs/                       increment review notes
+docs/                       increment review notes and the black-box test sheet
 ```
 
 ## Setup (Windows)
@@ -45,6 +62,38 @@ py -c "import nltk; nltk.download('stopwords')"
 `requirements.txt` pins the exact versions used in the report. Keep scikit-learn at 1.9.1: the `.joblib`
 models may not load in another version.
 
+## Run the dashboard
+
+```bat
+copy .streamlit\secrets.toml.example .streamlit\secrets.toml
+rem edit .streamlit\secrets.toml and fill in OPENAI_API_KEY
+py -m streamlit run app.py
+```
+
+Without an API key the dashboard still works: the feedback then shows the findings' own sentences.
+Uploaded CVs are processed in memory only and never written to disk.
+
+## Increment 2 evaluation
+
+See `docs/increment-2-review.md`. In short:
+
+```bat
+set OPENAI_API_KEY=sk-...
+py eval_feedback.py            &rem faithfulness rate and two rating sheets
+py review_feedback.py          &rem after both raters filled their sheets
+py review_feedback.py --resolved
+```
+
+## Tests, black-box testing and UAT
+
+```bat
+py -m pytest -q                                &rem unit tests and black-box scenarios 1-5, 7-12
+py tests/fixtures/make_fixtures.py             &rem sample files for the manual black-box test
+py uat/score_uat.py uat/responses.csv          &rem SUS and feedback usefulness from the Google Forms CSV
+```
+
+The manual test sheet is `docs/blackbox-testing.md`, the questionnaire is `uat/kuesioner.md`.
+
 ## Use the trained model
 
 ```python
@@ -53,6 +102,10 @@ from cvmodel.inference import CVAnalyzer
 analyzer = CVAnalyzer.load("artifacts")
 res = analyzer.analyze(cv_text, role="data analyst", job_posting=None)
 res["probability_select"], res["sbert_similarity"], res["shap_up"], res["shap_down"], res["missing_keywords"]
+
+from cvmodel.pipeline import analyze_cv       # adds rule findings and LLM feedback
+full = analyze_cv(analyzer, cv_text, role="data analyst")
+full["findings"], full["feedback"], full["feedback_meta"]["faithfulness"]
 ```
 
 The SBERT model is read from `all-MiniLM-L6-v2/` in the repo. If that folder is missing it is downloaded from
