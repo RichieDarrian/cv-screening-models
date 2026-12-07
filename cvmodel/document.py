@@ -38,10 +38,10 @@ class ExtractedDocument:
 def _check(name: str, data: bytes) -> str:
     ext = ("." + name.rsplit(".", 1)[-1].lower()) if "." in name else ""
     if ext not in ALLOWED:
-        raise DocumentError("format", "Format berkas tidak didukung. Unggah CV dalam format PDF atau DOCX.")
+        raise DocumentError("format", "Unsupported file format. Please upload your CV as a PDF or DOCX file.")
     if len(data) > MAX_BYTES:
         mb = len(data) / 1024 / 1024
-        raise DocumentError("size", f"Ukuran berkas {mb:.1f} MB melebihi batas 5 MB.")
+        raise DocumentError("size", f"The file is {mb:.1f} MB, which exceeds the 5 MB limit.")
     return ext[1:]
 
 
@@ -73,7 +73,7 @@ def read_pdf(data: bytes) -> ExtractedDocument:
     try:
         pdf = pdfplumber.open(io.BytesIO(data))
     except Exception as e:
-        raise DocumentError("corrupt", "Berkas PDF tidak dapat dibuka.") from e
+        raise DocumentError("corrupt", "The PDF file could not be opened.") from e
     texts, tables, images, empty, two_col = [], 0, 0, 0, 0
     with pdf:
         for page in pdf.pages:
@@ -118,7 +118,7 @@ def read_docx(data: bytes) -> ExtractedDocument:
         d = docx.Document(io.BytesIO(data))
         extra = _docx_layout(data)
     except Exception as e:
-        raise DocumentError("corrupt", "Berkas DOCX tidak dapat dibuka.") from e
+        raise DocumentError("corrupt", "The DOCX file could not be opened.") from e
     lines = [p.text for p in d.paragraphs]
     for t in d.tables:               # keep table text, the table itself is flagged for the ATS check
         for row in t.rows:
@@ -137,6 +137,6 @@ def read_upload(name: str, data: bytes) -> ExtractedDocument:
     kind = _check(name, data)
     doc = read_pdf(data) if kind == "pdf" else read_docx(data)
     if len(doc.text.strip()) < MIN_CHARS:
-        raise DocumentError("no_text", "Teks CV tidak dapat dibaca. Bila CV berupa hasil pindaian atau gambar, "
-                                       "simpan ulang CV dari aplikasi pengolah kata lalu unggah kembali.")
+        raise DocumentError("no_text", "The text of your CV could not be read. If the CV is a scan or an image, "
+                                       "export it again from a word processor and upload it again.")
     return doc

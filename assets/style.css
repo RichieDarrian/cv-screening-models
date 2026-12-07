@@ -23,8 +23,9 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
 
 /* top bar */
 .topbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; margin-bottom: 34px; }
-.logo, .logo:visited, .logo:hover { font-size: 26px; font-weight: 700; color: #222 !important; letter-spacing: -0.5px; text-decoration: none !important; }
-.logo span { color: var(--green); }
+.logo, .logo:visited, .logo:hover { display: inline-flex; align-items: center; gap: 8px; text-decoration: none !important; }
+.logo-text { font-size: 24px; font-weight: 700; color: #222 !important; letter-spacing: -0.6px; }
+.logo-text span { color: var(--green); }
 .nav a { color: #222 !important; text-decoration: none !important; font-size: 14px; margin-left: 22px; }
 .nav a:hover { color: var(--green-dark) !important; }
 
@@ -37,7 +38,10 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
   border: 4.8px solid var(--green) !important; border-radius: 0 !important; background: #fff !important;
   min-height: 50px; padding: 10px 14px !important;
 }
-[data-testid="stFileUploaderDropzoneInstructions"] small { display: none !important; }
+/* replace Streamlit's own "10MB per file" (its hard limit) with the app's real limit */
+[data-testid="stFileUploaderDropzoneInstructions"] small,
+[data-testid="stFileUploaderDropzoneInstructions"] span { font-size: 0 !important; }
+[data-testid="stFileUploaderDropzoneInstructions"] span::after { content: "Drag and drop a PDF or DOCX file, max 5 MB"; font-size: 14px; color: #6B6B6B; }
 [data-testid="stFileUploaderDropzone"] button { border-radius: 0 !important; border: 1px solid var(--green) !important; }
 [data-testid="stFileUploader"] label p, .stSelectbox label p, .stTextArea label p { font-weight: 500; color: var(--ink); }
 

@@ -1,4 +1,4 @@
-# cekCV: CV Analysis with ML and XAI
+# CVCheck: CV Analysis with ML and XAI
 
 AoL Software Engineering, Kelompok 9 (LA09), BINUS University.
 
@@ -6,7 +6,7 @@ AoL Software Engineering, Kelompok 9 (LA09), BINUS University.
   macro F1 and McNemar tests, and the SHAP industry standards per position (`artifacts/`).
 - **Increment 2**: rule checks on the CV, structured findings, LLM feedback with a traceability check, and the
   evaluation kit (faithfulness rate, two-rater correctness with Cohen's kappa).
-- **Increment 3**: the Streamlit dashboard cekCV (F1-F8), PDF report, black-box test sheet and UAT scoring.
+- **Increment 3**: the Streamlit dashboard CVCheck (F1-F8), PDF report, black-box test sheet and UAT scoring.
 Section numbers (3.3.x, Tabel 4.x, Persamaan x.y) refer to the group report.
 
 ## Repository layout
@@ -31,7 +31,7 @@ cvmodel/                    the package
   agreement.py              Cohen's kappa (Persamaan 2.25) and the Increment 2 review criteria
   document.py               reads uploaded PDF/DOCX and the layout signals for the ATS check
   report.py                 PDF report (F7)
-app.py                      Streamlit dashboard cekCV
+app.py                      Streamlit dashboard CVCheck
 assets/style.css            dashboard style
 .streamlit/                 theme and upload limit; copy secrets.toml.example to secrets.toml for the API key
 eval_feedback.py            Increment 2: traceability on 40 test CVs and the rating sheets

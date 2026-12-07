@@ -31,7 +31,7 @@ def describe_role(job_description: str, max_chars: int = 260) -> str:
         return ""
     m = re.match(r"Expected_experience\s*:\s*([^,]+),\s*Domains\s*:\s*(.+)", text, re.I)
     if m:
-        return f"Pengalaman {m.group(1).strip()}, bidang {m.group(2).strip()}."
+        return f"Experience: {m.group(1).strip()}. Domains: {m.group(2).strip()}."
     text = re.sub(r"[*#_`]+", "", text)
     m = re.search(r"Job Summary:\s*(.+?)(?:\n\s*\n|Key Responsibilities|$)", text, re.S | re.I)
     text = " ".join((m.group(1) if m else text).split())
@@ -43,9 +43,9 @@ def describe_role(job_description: str, max_chars: int = 260) -> str:
 
 def job_context(analyzer, role: str, job_posting: str | None) -> str:
     info = analyzer.roles[role]
-    ctx = f"Posisi: {info['display']}. {describe_role(info.get('job_description', ''), 1200)}".strip()
+    ctx = f"Position: {info['display']}. {describe_role(info.get('job_description', ''), 1200)}".strip()
     if job_posting and job_posting.strip():
-        ctx += f"\n\nLowongan yang ditempelkan pengguna:\n{job_posting.strip()[:3000]}"
+        ctx += f"\n\nJob posting pasted by the user:\n{job_posting.strip()[:3000]}"
     return ctx
 
 

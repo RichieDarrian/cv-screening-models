@@ -82,12 +82,12 @@ def likert_chart(df_fb: pd.DataFrame, path: str):
     ax.set_xticks([])
     for s in ax.spines.values():
         s.set_visible(False)
-    fig.suptitle(f"{min(pos):.0f}-{max(pos):.0f}% responden setuju saran cekCV bermanfaat", x=0.01, ha="left",
+    fig.suptitle(f"{min(pos):.0f}-{max(pos):.0f}% responden setuju saran CVCheck bermanfaat", x=0.01, ha="left",
                  fontsize=12, fontweight="bold", color="#333")
     ax.tick_params(axis="y", length=0)
     fig.text(0.01, 0.86, f"Persentase jawaban skala Likert 1-5, n = {len(df_fb)}", fontsize=9, color="#777")
     ax.legend(ncol=5, fontsize=7.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.05))
-    fig.text(0.01, 0.01, "Sumber: kuesioner UAT cekCV", fontsize=7.5, color="#777")
+    fig.text(0.01, 0.01, "Sumber: kuesioner UAT CVCheck", fontsize=7.5, color="#777")
     fig.tight_layout(rect=(0, 0.04, 1, 0.84))
     fig.savefig(path, dpi=200)
     plt.close(fig)

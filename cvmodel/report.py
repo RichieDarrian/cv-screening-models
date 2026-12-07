@@ -12,6 +12,8 @@ from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import cm
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
+from .findings import TYPE_LABELS, evidence_text
+
 GREEN = colors.HexColor("#7ED214")
 PALE = colors.HexColor("#EEF8E3")
 INK = colors.HexColor("#333333")
@@ -45,54 +47,53 @@ def _table(rows, widths, header=True):
 def build_report(res: dict) -> bytes:
     buf = io.BytesIO()
     doc = SimpleDocTemplate(buf, pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm, topMargin=1.8 * cm,
-                            bottomMargin=1.8 * cm, title="Laporan Analisis CV", author="cekCV")
+                            bottomMargin=1.8 * cm, title="CV Analysis Report", author="CVCheck")
     W = A4[0] - 4 * cm
     s = []
-    s.append(Paragraph('cek<font color="#7ED214">CV</font>', ParagraphStyle("logo", parent=H1, fontSize=14)))
-    s.append(_p("Laporan Analisis CV", H1))
-    s.append(_p(f"Berkas: {res.get('file_name', '-')}   |   Posisi: {res['role_display']}   |   "
-                f"Dibuat: {datetime.now():%d-%m-%Y %H:%M}", SMALL))
+    s.append(Paragraph('CV<font color="#7ED214">Check</font>', ParagraphStyle("logo", parent=H1, fontSize=14)))
+    s.append(_p("CV Analysis Report", H1))
+    s.append(_p(f"File: {res.get('file_name', '-')}   |   Position: {res['role_display']}   |   "
+                f"Created: {datetime.now():%Y-%m-%d %H:%M}", SMALL))
     s.append(Spacer(1, 8))
 
     # F3, F4
     label = res["label"]
-    rows = [["Hasil", "Nilai", "Keterangan"],
-            [_p("Peluang lolos", CELL), _p(f"{res['probability_select'] * 100:.0f}% ({label})", CELL),
-             _p("Perkiraan berdasarkan dataset penelitian, bukan keputusan rekrutmen."
-                + (" Posisi ini memiliki data latih terbatas." if res["limited_data"] else ""), CELL)],
-            [_p("Kemiripan CV dengan posisi", CELL), _p(f"{res['sbert_similarity']:.2f}", CELL),
-             _p("Skor SBERT, rentang -1 sampai 1. Tidak dipakai untuk menghitung peluang lolos.", CELL)]]
+    rows = [["Result", "Value", "Note"],
+            [_p("Chance of selection", CELL), _p(f"{res['probability_select'] * 100:.0f}% ({label})", CELL),
+             _p("An estimate based on a research dataset, not a hiring decision."
+                + (" This position has limited training data." if res["limited_data"] else ""), CELL)],
+            [_p("CV-position similarity", CELL), _p(f"{res['sbert_similarity']:.2f}", CELL),
+             _p("SBERT score from -1 to 1. Not used to compute the chance of selection.", CELL)]]
     jm = res.get("job_match")
     if jm:
-        rows.append([_p("Kemiripan CV dengan lowongan", CELL), _p(f"{jm['similarity']:.2f}", CELL),
-                     _p("Lowongan yang ditempelkan pengguna.", CELL)])
+        rows.append([_p("CV-job posting similarity", CELL), _p(f"{jm['similarity']:.2f}", CELL),
+                     _p("Job posting pasted by the user.", CELL)])
     s.append(_table(rows, [0.3 * W, 0.18 * W, 0.52 * W]))
 
     # F5
-    s.append(_p("Saran perbaikan", H2))
+    s.append(_p("Suggestions", H2))
     meta = res.get("feedback_meta", {})
     if not meta.get("used_llm"):
-        s.append(_p("Kalimat saran otomatis tidak tersedia saat analisis, jadi temuan sistem ditulis langsung.", SMALL))
+        s.append(_p("AI-written suggestions were not available during this analysis, so the system findings are listed directly.", SMALL))
     if res["feedback"]:
-        rows = [["No", "Saran", "Dasar temuan"]]
+        rows = [["No", "Suggestion", "Based on"]]
         for i, it in enumerate(res["feedback"], 1):
             rows.append([_p(i, CELL), _p(it["teks"], CELL), _p(", ".join(it["id_temuan"]), CELL)])
         s.append(_table(rows, [0.07 * W, 0.75 * W, 0.18 * W]))
     else:
-        s.append(_p("Tidak ada temuan yang perlu diperbaiki."))
+        s.append(_p("No issues found."))
 
-    s.append(_p("Temuan sistem", H2))
-    rows = [["ID", "Jenis", "Bukti"]]
+    s.append(_p("System findings", H2))
+    rows = [["ID", "Type", "Evidence"]]
     for f in res["findings"]:
-        bukti = "; ".join(f"{k}: {', '.join(map(str, v)) if isinstance(v, list) else v}" for k, v in f["bukti"].items())
-        rows.append([_p(f["id"], CELL), _p(f["jenis"].replace("_", " "), CELL), _p(bukti, CELL)])
+        rows.append([_p(f["id"], CELL), _p(TYPE_LABELS.get(f["jenis"], f["jenis"]), CELL), _p(evidence_text(f), CELL)])
     s.append(_table(rows, [0.08 * W, 0.24 * W, 0.68 * W]))
 
     # F6
-    s.append(_p("Kata yang memengaruhi peluang (nilai SHAP)", H2))
+    s.append(_p("Words that affect the chance (SHAP values)", H2))
     up, down = res["shap_up"][:10], res["shap_down"][:10]
     n = max(len(up), len(down))
-    rows = [["Menaikkan", "SHAP", "Menurunkan", "SHAP"]]
+    rows = [["Raises", "SHAP", "Lowers", "SHAP"]]
     for i in range(n):
         u = up[i] if i < len(up) else None
         d = down[i] if i < len(down) else None
@@ -102,16 +103,16 @@ def build_report(res: dict) -> bytes:
         s.append(_table(rows, [0.32 * W, 0.18 * W, 0.32 * W, 0.18 * W]))
     if res["missing_keywords"]:
         s.append(Spacer(1, 6))
-        s.append(_p("Kata standar posisi yang belum ada pada CV: " + ", ".join(res["missing_keywords"][:15]) + "."))
+        s.append(_p("Industry-standard words not yet in your CV: " + ", ".join(res["missing_keywords"][:15]) + "."))
 
     # F8
     if jm:
-        s.append(_p("Kecocokan dengan lowongan", H2))
-        s.append(_p("Istilah penting lowongan yang belum ada pada CV: "
-                    + (", ".join(jm["missing_terms"]) or "tidak ada") + "."))
+        s.append(_p("Job posting match", H2))
+        s.append(_p("Important job posting terms not yet in your CV: "
+                    + (", ".join(jm["missing_terms"]) or "none") + "."))
 
     s.append(Spacer(1, 14))
-    s.append(_p("cekCV, Kelompok 9 LA09 BINUS University. CV tidak disimpan. Peluang lolos adalah perkiraan model "
-                "yang dilatih pada dataset CV sintetis berbahasa Inggris.", SMALL))
+    s.append(_p("CVCheck, Group 9 LA09, BINUS University. Your CV is not stored. The chance of selection is an estimate "
+                "from a model trained on a synthetic English CV dataset.", SMALL))
     doc.build(s)
     return buf.getvalue()

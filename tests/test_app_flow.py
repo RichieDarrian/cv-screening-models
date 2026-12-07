@@ -12,7 +12,9 @@ pytestmark = pytest.mark.skipif(not os.path.exists(os.path.join(ROOT, "artifacts
 @pytest.fixture(scope="module")
 def analyzer():
     from cvmodel.inference import CVAnalyzer
-    return CVAnalyzer.load(os.path.join(ROOT, "artifacts"))
+    a = CVAnalyzer.load(os.path.join(ROOT, "artifacts"))
+    a.analyze("Data analyst with SQL and Python experience. " * 10, "data analyst")  # load spaCy and SBERT once,
+    return a                                                                        # as the dashboard does
 
 
 @pytest.fixture(scope="module")

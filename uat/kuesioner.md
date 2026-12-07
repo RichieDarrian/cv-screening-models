@@ -1,11 +1,11 @@
 # Kuesioner User Acceptance Testing
 
 Untuk Google Forms. Responden: mahasiswa tingkat akhir dan lulusan baru di luar tim, minimal 30 orang
-(subbab 3.3.9). Responden mencoba cekCV dengan CV masing-masing sebelum mengisi.
+(subbab 3.3.9). Responden mencoba CVCheck dengan CV masing-masing sebelum mengisi.
 
 ## Bagian 1: Persetujuan
 
-Penelitian ini menguji aplikasi cekCV untuk mata kuliah Software Engineering, BINUS University. CV yang kamu
+Penelitian ini menguji aplikasi CVCheck untuk mata kuliah Software Engineering, BINUS University. CV yang kamu
 unggah hanya diproses selama sesi dan tidak disimpan. Jawaban kuesioner hanya dilaporkan secara agregat, dan
 kamu boleh berhenti kapan saja.
 

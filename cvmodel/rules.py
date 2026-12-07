@@ -19,12 +19,12 @@ from dataclasses import dataclass, field
 SECTIONS = ("profil", "pendidikan", "pengalaman", "keterampilan", "proyek", "sertifikasi")
 
 SECTION_LABELS = {
-    "profil": "Profil/Ringkasan",
-    "pendidikan": "Pendidikan",
-    "pengalaman": "Pengalaman",
-    "keterampilan": "Keterampilan",
-    "proyek": "Proyek",
-    "sertifikasi": "Sertifikasi",
+    "profil": "Summary",
+    "pendidikan": "Education",
+    "pengalaman": "Experience",
+    "keterampilan": "Skills",
+    "proyek": "Projects",
+    "sertifikasi": "Certifications",
 }
 
 # keywords that identify a heading line; the first match wins, so the more specific ones come first
@@ -198,21 +198,21 @@ def check_ats(seg: Segmented, layout: dict | None) -> list[dict]:
     n_known = len({h for h in seg.headings_found if h != "lainnya"})
     if n_known < 3:
         issues.append({"kode": "judul_tidak_dikenali",
-                       "bukti": f"hanya {n_known} judul bagian standar yang dikenali"})
+                       "bukti": f"only {n_known} standard section headings recognised"})
     layout = layout or {}
     if layout.get("tables", 0) > 0:
-        issues.append({"kode": "tabel", "bukti": f"{layout['tables']} tabel pada dokumen"})
+        issues.append({"kode": "tabel", "bukti": f"{layout['tables']} table(s) in the document"})
     if layout.get("images", 0) > 0:
-        issues.append({"kode": "gambar", "bukti": f"{layout['images']} gambar pada dokumen"})
+        issues.append({"kode": "gambar", "bukti": f"{layout['images']} image(s) in the document"})
     if layout.get("two_column"):
-        issues.append({"kode": "dua_kolom", "bukti": "tata letak dua kolom terdeteksi"})
+        issues.append({"kode": "dua_kolom", "bukti": "two-column layout detected"})
     if layout.get("text_boxes", 0) > 0:
-        issues.append({"kode": "kotak_teks", "bukti": f"{layout['text_boxes']} kotak teks pada dokumen"})
+        issues.append({"kode": "kotak_teks", "bukti": f"{layout['text_boxes']} text box(es) in the document"})
     pages, empty_pages = layout.get("pages", 0), layout.get("pages_without_text", 0)
     if layout.get("garbled_ratio", 0) > 0.01 or (pages and 0 < empty_pages < pages):
         issues.append({"kode": "teks_sebagian",
-                       "bukti": f"{empty_pages} dari {pages} halaman tanpa teks yang dapat dibaca"
-                       if empty_pages else "sebagian karakter tidak dapat dibaca"})
+                       "bukti": f"{empty_pages} of {pages} pages without readable text"
+                       if empty_pages else "some characters could not be read"})
     return issues
 
 

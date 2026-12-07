@@ -20,15 +20,25 @@ from dataclasses import asdict, dataclass
 from .rules import SECTION_LABELS, RuleResult
 
 ATS_MESSAGES = {
-    "judul_tidak_dikenali": "Judul bagian CV tidak dikenali. Pakai judul standar seperti Summary, Experience, "
-                            "Education, dan Skills agar ATS dapat memisahkan isi CV.",
-    "tabel": "CV memuat tabel. Sebagian ATS membaca isi tabel tidak berurutan, jadi tulis isinya sebagai teks biasa.",
-    "gambar": "CV memuat gambar atau ikon. Teks di dalam gambar tidak terbaca oleh ATS.",
-    "dua_kolom": "CV memakai tata letak dua kolom. ATS dapat menggabungkan baris dari kedua kolom, "
-                 "jadi tata letak satu kolom lebih aman.",
-    "kotak_teks": "CV memuat kotak teks. Isi kotak teks sering terlewat saat CV dibaca ATS.",
-    "teks_sebagian": "Sebagian teks CV tidak dapat dibaca mesin. Simpan ulang CV dari aplikasi pengolah kata, "
-                     "bukan hasil pindaian.",
+    "judul_tidak_dikenali": "The section headings of your CV were not recognised. Use standard headings such as "
+                            "Summary, Experience, Education and Skills so an ATS can split the content.",
+    "tabel": "Your CV contains a table. Some ATS read table cells out of order, so write that content as plain text.",
+    "gambar": "Your CV contains images or icons. Text inside images cannot be read by an ATS.",
+    "dua_kolom": "Your CV uses a two-column layout. An ATS may merge lines from both columns, so a single-column "
+                 "layout is safer.",
+    "kotak_teks": "Your CV contains text boxes. Text inside text boxes is often skipped when an ATS reads a CV.",
+    "teks_sebagian": "Part of your CV text cannot be read by a machine. Export the CV again from a word processor "
+                     "instead of using a scan.",
+}
+
+# English labels of the finding types, for the dashboard and the PDF report
+TYPE_LABELS = {
+    "kata_kunci_kurang": "Missing keyword",
+    "bagian_kosong": "Missing section",
+    "capaian_tidak_terukur": "No measurable result",
+    "tanpa_kata_kerja_aksi": "No action verb",
+    "keterbacaan_ats": "ATS readability",
+    "istilah_lowongan_kurang": "Missing job posting term",
 }
 
 MAX_KEYWORDS = 5
@@ -41,7 +51,7 @@ class Finding:
     jenis: str
     bukti: dict
     sumber: str          # "shap", "aturan" or "lowongan"
-    pesan: str           # short fallback sentence shown when no LLM sentence is available
+    pesan: str           # short fallback sentence (English) shown when no LLM sentence is available
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -58,50 +68,50 @@ def _short(s: str, n: int = 140) -> str:
 
 def build_findings(analysis: dict, rules: RuleResult, role_display: str = "") -> list[Finding]:
     out: list[Finding] = []
-    pos = role_display or "posisi ini"
+    pos = role_display or "this position"
 
     # K: industry-standard words missing from the CV, in order of their mean SHAP value
     std = {s["term"]: s for s in analysis.get("industry_standard", [])}
     for i, term in enumerate(analysis.get("missing_keywords", [])[:MAX_KEYWORDS], 1):
         out.append(Finding(
             f"K{i}", "kata_kunci_kurang",
-            {"kata": term, "posisi": pos, "rata_rata_shap": round(float(std.get(term, {}).get("mean_shap", 0)), 4)},
+            {"keyword": term, "position": pos, "mean_shap": round(float(std.get(term, {}).get("mean_shap", 0)), 4)},
             "shap",
-            f"Kata kunci \"{term}\" sering muncul pada CV {pos} yang lolos, tetapi belum ada pada CV kamu. "
-            f"Tambahkan bila memang sesuai dengan pengalamanmu."))
+            f"The keyword \"{term}\" often appears in selected {pos} CVs but is not in your CV. "
+            f"Add it if it matches your experience."))
 
     # B: missing or empty sections
     for i, sec in enumerate(rules.empty_sections, 1):
         found = rules.segmented.found(sec)
         out.append(Finding(
             f"B{i}", "bagian_kosong",
-            {"bagian": SECTION_LABELS[sec], "status": "kosong" if found else "tidak ditemukan"},
+            {"section": SECTION_LABELS[sec], "status": "empty" if found else "not found"},
             "aturan",
-            f"Bagian {SECTION_LABELS[sec]} {'kosong' if found else 'tidak ditemukan'} pada CV."))
+            f"The {SECTION_LABELS[sec]} section is {'empty' if found else 'missing'} in your CV."))
 
     # C: bullets without a measurable result
     if rules.unquantified:
         n, tot = len(rules.unquantified), len(rules.bullets)
         out.append(Finding(
             "C1", "capaian_tidak_terukur",
-            {"jumlah": n, "dari": tot, "contoh": [_short(b) for b in rules.unquantified[:MAX_EXAMPLES]]},
+            {"count": n, "of": tot, "examples": [_short(b) for b in rules.unquantified[:MAX_EXAMPLES]]},
             "aturan",
-            f"{n} dari {tot} poin pengalaman atau proyek belum memuat angka, persentase, atau nilai uang. "
-            f"Tambahkan hasil yang terukur, misalnya jumlah pengguna atau persentase peningkatan."))
+            f"{n} of {tot} experience or project bullet points have no number, percentage or money value. "
+            f"Add measurable results, such as the number of users or a percentage improvement."))
 
     # V: experience bullets that do not start with an action verb
     if rules.no_action_verb:
         n, tot = len(rules.no_action_verb), len(rules.experience_bullets)
         out.append(Finding(
             "V1", "tanpa_kata_kerja_aksi",
-            {"jumlah": n, "dari": tot, "contoh": [_short(b) for b in rules.no_action_verb[:MAX_EXAMPLES]]},
+            {"count": n, "of": tot, "examples": [_short(b) for b in rules.no_action_verb[:MAX_EXAMPLES]]},
             "aturan",
-            f"{n} dari {tot} poin pengalaman tidak diawali kata kerja aksi. Awali dengan kata seperti "
-            f"\"Developed\", \"Led\", atau \"Improved\"."))
+            f"{n} of {tot} experience bullet points do not start with an action verb. Start them with words "
+            f"such as \"Developed\", \"Led\" or \"Improved\"."))
 
     # A: ATS readability
     for i, issue in enumerate(rules.ats_issues, 1):
-        out.append(Finding(f"A{i}", "keterbacaan_ats", {"masalah": issue["kode"], "keterangan": issue["bukti"]},
+        out.append(Finding(f"A{i}", "keterbacaan_ats", {"issue": issue["kode"], "detail": issue["bukti"]},
                            "aturan", ATS_MESSAGES[issue["kode"]]))
 
     # L: job posting terms missing from the CV (only when a posting was pasted, F8)
@@ -109,10 +119,19 @@ def build_findings(analysis: dict, rules: RuleResult, role_display: str = "") ->
     if jm and jm.get("missing_terms"):
         terms = jm["missing_terms"]
         out.append(Finding(
-            "L1", "istilah_lowongan_kurang", {"istilah": terms, "kemiripan_lowongan": round(jm["similarity"], 3)},
+            "L1", "istilah_lowongan_kurang", {"terms": terms, "posting_similarity": round(jm["similarity"], 3)},
             "lowongan",
-            "Istilah penting dari lowongan yang belum ada pada CV: " + ", ".join(terms) + "."))
+            "Important terms from the job posting that are not in your CV: " + ", ".join(terms) + "."))
     return out
+
+
+def evidence_text(f: dict) -> str:
+    """One-line English description of a finding's evidence, for tables."""
+    parts = []
+    for k, v in f["bukti"].items():
+        v = ", ".join(map(str, v)) if isinstance(v, list) else v
+        parts.append(f"{k.replace('_', ' ')}: {v}")
+    return "; ".join(parts)
 
 
 def findings_json(findings: list[Finding]) -> str:

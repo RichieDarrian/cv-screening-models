@@ -29,25 +29,25 @@ DEFAULT_MODEL = "gpt-4o-mini"
 MAX_CV_CHARS = 6000
 TIMEOUT_S = 25
 
-SYSTEM_PROMPT = """Kamu adalah asisten yang menulis umpan balik CV untuk pelamar kerja di Indonesia.
-Kamu HANYA boleh memakai temuan yang diberikan. Jangan menambah saran yang tidak didukung temuan, jangan
-menilai peluang lolos, dan jangan menyebut nama, kontak, atau data pribadi.
+SYSTEM_PROMPT = """You write CV feedback for job applicants.
+You may ONLY use the findings you are given. Do not add advice that no finding supports, do not judge the
+chance of being selected, and do not mention names, contact details or other personal data.
 
-Aturan:
-1. Tulis dalam bahasa Indonesia yang singkat dan jelas. Istilah dan kata kunci dari CV tetap ditulis seperti aslinya.
-2. Setiap butir WAJIB mencantumkan ID temuan yang menjadi dasarnya pada field "id_temuan", misalnya ["K1"].
-   Satu butir boleh menggabungkan beberapa temuan sejenis, misalnya ["K1", "K2", "K3"].
-3. Jadikan setiap butir saran yang dapat ditindaklanjuti. Bila memungkinkan, beri contoh kalimat perbaikan
-   yang memakai isi CV, tanpa mengarang angka atau pengalaman baru (pakai penanda seperti [angka]).
-4. Maksimal 8 butir, urutkan dari yang paling berpengaruh.
+Rules:
+1. Write in clear, concise English.
+2. Every item MUST list the IDs of the findings it is based on in the field "id_temuan", for example ["K1"].
+   One item may combine several findings of the same kind, for example ["K1", "K2", "K3"].
+3. Make every item an actionable suggestion. Where possible, give an example rewrite that uses the CV's own
+   content, without inventing numbers or experience (use placeholders such as [number]).
+4. At most 8 items, ordered from the most to the least important.
 
-Jawab hanya dengan JSON: {"butir": [{"id_temuan": ["..."], "teks": "..."}]}"""
+Answer with JSON only: {"butir": [{"id_temuan": ["..."], "teks": "..."}]}"""
 
 
 def build_messages(findings: list[Finding], resume_anon: str, job_description: str) -> list[dict]:
-    user = (f"Deskripsi pekerjaan:\n{job_description.strip()}\n\n"
-            f"Teks CV (sudah dianonimkan):\n{resume_anon.strip()[:MAX_CV_CHARS]}\n\n"
-            f"Temuan terstruktur (JSON):\n{findings_json(findings)}")
+    user = (f"Job description:\n{job_description.strip()}\n\n"
+            f"CV text (anonymised):\n{resume_anon.strip()[:MAX_CV_CHARS]}\n\n"
+            f"Structured findings (JSON):\n{findings_json(findings)}")
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}]
 
 
@@ -144,7 +144,7 @@ class FeedbackWriter:
             return FeedbackResult(items=[], used_llm=False)
         if not self.available:
             return FeedbackResult(items=template_feedback(findings), used_llm=False,
-                                  error="OPENAI_API_KEY belum diatur")
+                                  error="OPENAI_API_KEY is not set")
         try:
             raw = self.call(build_messages(findings, resume_anon, job_description))
         except Exception as e:  # timeout, network, quota, invalid JSON ...
@@ -153,7 +153,7 @@ class FeedbackWriter:
         kept, dropped = traceability_filter(raw, {f.id for f in findings})
         if not kept:  # nothing traceable: show the findings themselves
             return FeedbackResult(items=template_feedback(findings), used_llm=True, n_total=len(raw),
-                                  n_traceable=0, dropped=dropped, error="tidak ada butir yang dapat ditelusuri",
+                                  n_traceable=0, dropped=dropped, error="no traceable items",
                                   model=self.model)
         for k in kept:
             k["sumber"] = "llm"
