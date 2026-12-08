@@ -37,13 +37,13 @@ class CVAnalyzer:
     def load(cls, artifact_dir: str = "artifacts", embedder=None) -> "CVAnalyzer":
         d = Path(artifact_dir)
         bundle = joblib.load(d / "model_bundle.joblib")  # {"model": Pipeline, "background": DataFrame}
-        roles = json.loads((d / "role_catalog.json").read_text())
-        standards = json.loads((d / "industry_standards.json").read_text())
-        meta = json.loads((d / "metadata.json").read_text())
+        roles = json.loads((d / "role_catalog.json").read_text(encoding="utf-8"))
+        standards = json.loads((d / "industry_standards.json").read_text(encoding="utf-8"))
+        meta = json.loads((d / "metadata.json").read_text(encoding="utf-8"))
         meta["_artifacts_dir"] = str(d.resolve())
         ex_path = d / "excluded_terms.json"
         if ex_path.exists():
-            ex = json.loads(ex_path.read_text())
+            ex = json.loads(ex_path.read_text(encoding="utf-8"))
             meta["excluded_terms"] = sorted(set(ex["label_pure"]) | set(ex["reviewed"]) | set(ex.get("leaked_names", [])))
         shap_module = ShapModule(bundle["model"], bundle["background"])
         return cls(bundle["model"], shap_module, roles, standards, meta, embedder)

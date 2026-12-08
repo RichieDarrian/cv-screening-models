@@ -96,4 +96,4 @@ CATEGORY = {**{w: "K1" for w in TEMPLATE_RESIDUE}, **{w: "K2" for w in PERSONA_L
 import json as _json
 from pathlib import Path as _Path
 
-LEAKED_NAMES = frozenset(_json.loads((_Path(__file__).with_name("leaked_names.json")).read_text()))
+LEAKED_NAMES = frozenset(_json.loads((_Path(__file__).with_name("leaked_names.json")).read_text(encoding="utf-8")))
