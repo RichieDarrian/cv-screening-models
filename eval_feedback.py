@@ -2,6 +2,10 @@
 
     py eval_feedback.py                 # needs OPENAI_API_KEY (and cache/ from the notebook)
     py eval_feedback.py --n 40 --seed 42
+    py eval_feedback.py --pause 6 --retries 4      # free LLM tiers: wait between CVs, retry on 429/503
+
+A run can be repeated: CVs whose LLM call already succeeded with the same model are reused from
+results/feedback_eval/llm_runs/, so only the failed ones are sent again.
 
 Steps
 1. Rebuild the test split exactly as eval_full.py (seed 42) and draw 40 CVs, 20 select and 20 reject.
@@ -21,6 +25,8 @@ Then run review_feedback.py.
 import argparse
 import json
 import os
+import re
+import time
 import warnings
 
 import pandas as pd
@@ -43,10 +49,48 @@ def test_split():
     return te.reset_index(drop=True)
 
 
+TRANSIENT = re.compile(r"429|500|502|503|504|RateLimit|InternalServer|ServiceUnavailable|Timeout|Connection|overloaded",
+                       re.I)
+DAILY = re.compile(r"per.?day|PerDay|daily", re.I)
+
+
+def run_one(analyzer, row, writer, cv_id, args):
+    """Analyse one CV; reuse a successful earlier LLM run, retry transient errors with growing waits."""
+    cache = f"{OUT}/llm_runs/{cv_id}.json"
+    if os.path.exists(cache):
+        old = json.load(open(cache, encoding="utf-8"))
+        if old["feedback_meta"]["used_llm"] and old["feedback_meta"]["model"] == writer.model \
+                and old["role"] == row.role:
+            return old
+    wait = max(args.pause, 10.0)
+    for attempt in range(args.retries + 1):
+        res = analyze_cv(analyzer, row.resume_clean, row.role, writer=writer)
+        meta = res["feedback_meta"]
+        err = meta["error"] or ""
+        if meta["used_llm"] or not writer.available:
+            break
+        if DAILY.search(err):
+            raise SystemExit(f"{cv_id}: kuota harian LLM habis ({err[:120]}). Jalankan lagi besok; "
+                             "CV yang sudah berhasil tidak akan diulang.")
+        if not TRANSIENT.search(err) or attempt == args.retries:
+            break
+        print(f"{cv_id}: {err[:60]} -> coba lagi dalam {wait:.0f} detik")
+        time.sleep(wait)
+        wait *= 2
+    keep = {k: res[k] for k in ("role", "role_display", "resume_anon", "findings", "feedback", "feedback_meta")}
+    with open(cache, "w", encoding="utf-8") as f:
+        json.dump(keep, f, ensure_ascii=False)
+    if writer.available:
+        time.sleep(args.pause)
+    return keep
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=40)
     ap.add_argument("--seed", type=int, default=SEED)
+    ap.add_argument("--pause", type=float, default=4.0, help="seconds to wait between LLM calls")
+    ap.add_argument("--retries", type=int, default=4, help="retries per CV on 429/5xx/timeout errors")
     ap.add_argument("--allow-fallback", action="store_true",
                     help="run without an API key (template sentences only, for checking the script)")
     args = ap.parse_args()
@@ -61,12 +105,13 @@ def main():
                         te[te.y == 0].sample(args.n - half, random_state=args.seed)]).reset_index(drop=True)
     analyzer = CVAnalyzer.load("artifacts")
     os.makedirs(f"{OUT}/cv_texts", exist_ok=True)
+    os.makedirs(f"{OUT}/llm_runs", exist_ok=True)
 
     per_cv, all_items, rating_rows = [], [], []
     with open(f"{OUT}/findings.jsonl", "w", encoding="utf-8") as fj:
         for i, row in sample.iterrows():
             cv_id = f"cv_{i + 1:02d}"
-            res = analyze_cv(analyzer, row.resume_clean, row.role, writer=writer)
+            res = run_one(analyzer, row, writer, cv_id, args)
             meta = res["feedback_meta"]
             fj.write(json.dumps({"cv_id": cv_id, "role": row.role, "label": int(row.y),
                                  "findings": res["findings"]}, ensure_ascii=False) + "\n")
