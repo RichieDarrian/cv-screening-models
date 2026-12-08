@@ -128,12 +128,23 @@ class FeedbackWriter:
     def available(self) -> bool:
         return self.client is not None
 
-    def call(self, messages: list[dict]) -> list:
+    def _complete(self, messages: list[dict]) -> str:
         resp = self.client.chat.completions.create(
             model=self.model, messages=messages, temperature=0,
             response_format={"type": "json_object"})
-        content = resp.choices[0].message.content or ""
-        data = json.loads(content)
+        return resp.choices[0].message.content or ""
+
+    def call(self, messages: list[dict]) -> list:
+        content = self._complete(messages)
+        try:
+            data = json.loads(content)
+        except json.JSONDecodeError as e:
+            # At temperature 0 the same request returns the same broken JSON, so ask once for a corrected
+            # version instead of repeating the request. The items are still checked for traceability.
+            fix = messages + [{"role": "assistant", "content": content},
+                              {"role": "user", "content": f"That was not valid JSON ({e.msg}). Return the same "
+                                                          "answer again as valid JSON only, in the required format."}]
+            data = json.loads(self._complete(fix))
         items = data.get("butir") if isinstance(data, dict) else data
         if not isinstance(items, list):
             raise ValueError("LLM response has no 'butir' list")
