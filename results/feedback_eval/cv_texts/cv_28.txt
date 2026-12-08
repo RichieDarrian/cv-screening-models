@@ -1,0 +1,61 @@
+Posisi: Product Manager
+
+[NAMA]
+contact information:
+
+* email: [EMAIL]
+* phone: [TELEPON]
+* linkedin: [URL]
+
+summary:
+results-driven product manager with 5+ years of experience in developing and launching successful products. proven track record of driving business growth through data-driven decision making, user-centric design, and effective stakeholder management. skilled in product strategy, agile methodologies, and data analysis.
+
+professional experience:
+
+product manager, abc inc. (2018 - present)
+
+* developed and executed product strategies that resulted in 25% increase in revenue growth
+* led cross-functional teams to design, develop, and launch new features, resulting in 90% customer satisfaction ratings
+* conducted market analysis and user research to inform product roadmap and prioritize features
+* collaborated with stakeholders to define product requirements and ensure alignment with business goals
+* conducted a/b testing and analyzed data to inform product decisions and optimize user experience
+
+senior product manager, def company ([TELEPON])
+
+* managed a team of product managers and designers to develop and launch multiple products simultaneously
+* created and maintained product roadmaps, ensuring alignment with business objectives and stakeholder expectations
+* conducted user research and analysis to inform product design and development
+* collaborated with engineering teams to ensure successful product launches and iterate on existing products
+* developed and managed project plans, ensuring timely and within-budget delivery of products
+
+education:
+
+* master of business administration (mba), stanford graduate school of business (2015)
+* bachelor of science in computer science, university of california, berkeley (2010)
+
+skills:
+
+* product strategy
+* agile methodologies
+* user stories
+* market analysis
+* stakeholder management
+* product roadmap
+* a/b testing
+* data analysis
+* user research
+* project management
+
+achievements:
+
+* winner, "product manager of the year" award at abc inc. (2020)
+* featured speaker, "product management best practices" at a leading industry conference (2019)
+* published article, "the importance of user research in product development" in a leading industry publication (2018)
+
+certifications:
+
+* certified scrum master (csm)
+* certified product manager (cpm)
+
+references:
+available upon request.

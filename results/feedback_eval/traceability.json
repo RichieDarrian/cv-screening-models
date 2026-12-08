@@ -1,0 +1,398 @@
+{
+ "n_cv": 40,
+ "n_llm_items": 53,
+ "n_traceable": 53,
+ "faithfulness_rate": 100.0,
+ "cv_without_llm": [
+  "cv_01",
+  "cv_09",
+  "cv_16",
+  "cv_17",
+  "cv_18",
+  "cv_19",
+  "cv_20",
+  "cv_21",
+  "cv_22",
+  "cv_23",
+  "cv_24",
+  "cv_25",
+  "cv_26",
+  "cv_27",
+  "cv_28",
+  "cv_29",
+  "cv_30",
+  "cv_31",
+  "cv_32",
+  "cv_33",
+  "cv_34",
+  "cv_35",
+  "cv_36",
+  "cv_37",
+  "cv_38",
+  "cv_39",
+  "cv_40"
+ ],
+ "model": "gemini-3.5-flash",
+ "per_cv": [
+  {
+   "cv_id": "cv_01",
+   "role": "data analyst",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "APITimeoutError: Request timed out."
+  },
+  {
+   "cv_id": "cv_02",
+   "role": "software engineer",
+   "used_llm": true,
+   "n_total": 3,
+   "n_traceable": 3,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_03",
+   "role": "data scientist",
+   "used_llm": true,
+   "n_total": 3,
+   "n_traceable": 3,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_04",
+   "role": "product manager",
+   "used_llm": true,
+   "n_total": 4,
+   "n_traceable": 4,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_05",
+   "role": "ui engineer",
+   "used_llm": true,
+   "n_total": 3,
+   "n_traceable": 3,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_06",
+   "role": "ui engineer",
+   "used_llm": true,
+   "n_total": 4,
+   "n_traceable": 4,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_07",
+   "role": "ui engineer",
+   "used_llm": true,
+   "n_total": 5,
+   "n_traceable": 5,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_08",
+   "role": "ui engineer",
+   "used_llm": true,
+   "n_total": 5,
+   "n_traceable": 5,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_09",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "InternalServerError: Error code: 503"
+  },
+  {
+   "cv_id": "cv_10",
+   "role": "ui engineer",
+   "used_llm": true,
+   "n_total": 6,
+   "n_traceable": 6,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_11",
+   "role": "product manager",
+   "used_llm": true,
+   "n_total": 4,
+   "n_traceable": 4,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_12",
+   "role": "data scientist",
+   "used_llm": true,
+   "n_total": 4,
+   "n_traceable": 4,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_13",
+   "role": "software engineer",
+   "used_llm": true,
+   "n_total": 3,
+   "n_traceable": 3,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_14",
+   "role": "software engineer",
+   "used_llm": true,
+   "n_total": 4,
+   "n_traceable": 4,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_15",
+   "role": "product manager",
+   "used_llm": true,
+   "n_total": 5,
+   "n_traceable": 5,
+   "faithfulness": 100.0,
+   "error": null
+  },
+  {
+   "cv_id": "cv_16",
+   "role": "data scientist",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "APITimeoutError: Request timed out."
+  },
+  {
+   "cv_id": "cv_17",
+   "role": "software engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "APITimeoutError: Request timed out."
+  },
+  {
+   "cv_id": "cv_18",
+   "role": "product manager",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_19",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "APITimeoutError: Request timed out."
+  },
+  {
+   "cv_id": "cv_20",
+   "role": "data scientist",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_21",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_22",
+   "role": "ui engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_23",
+   "role": "ui designer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_24",
+   "role": "product manager",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_25",
+   "role": "software engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_26",
+   "role": "data scientist",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_27",
+   "role": "mobile app developer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_28",
+   "role": "product manager",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_29",
+   "role": "data analyst",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_30",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_31",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_32",
+   "role": "ui engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_33",
+   "role": "data scientist",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_34",
+   "role": "ui engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_35",
+   "role": "data analyst",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_36",
+   "role": "software engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_37",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_38",
+   "role": "data engineer",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_39",
+   "role": "data scientist",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  },
+  {
+   "cv_id": "cv_40",
+   "role": "data scientist",
+   "used_llm": false,
+   "n_total": 0,
+   "n_traceable": 0,
+   "faithfulness": null,
+   "error": "RateLimitError: Error code: 429"
+  }
+ ]
+}

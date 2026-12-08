@@ -1,0 +1,37 @@
+Posisi: Software Engineer
+
+[NAMA] [NAMA]
+software engineer candidate
+
+as a highly motivated and detail-oriented software engineer, i am excited to apply for the software engineer role at [company name]. with a solid foundation in software development, algorithms, and data structures, i am confident in my ability to design, develop, and deploy high-quality software solutions that meet the needs of your organization.
+
+technical skills:
+
+* programming languages: c, [NAMA], [NAMA], python
+* development frameworks: spring, hibernate, django
+* database management: mysql, postgresql, mongodb
+* version control: git, svn
+* operating systems: windows, linux, [NAMA] web development: html, css, javascript, react
+
+relevant domain experience:
+
+as a software engineer with experience in e-commerce, i have worked on several projects that have allowed me to develop a deep understanding of the industry's specific needs and challenges. my experience with e-commerce platforms has given me a unique perspective on designing scalable and efficient solutions that meet the demands of online shopping. additionally, my expertise in banking and financial services has provided me with a solid understanding of the importance of security, compliance, and data management in these industries.
+
+noteworthy achievements:
+
+* successfully developed and deployed a scalable e-commerce platform using spring and hibernate, resulting in a 30% increase in sales for one of my previous clients.
+* designed and implemented a data warehousing solution using mongodb and python, which improved data analysis and reporting efficiency by 50% for a financial services company.
+* collaborated with a team to develop a banking application using [NAMA] and android, which resulted in a 25% increase in customer engagement.
+
+enthusiasm to contribute:
+
+i am excited about the opportunity to join [company name] and contribute my skills and experience to the team. i am a strong believer in the importance of collaboration, continuous learning, and innovation in software development. i am eager to work with a talented team of engineers to design, develop, and deploy high-quality software solutions that meet the needs of the organization and its customers.
+
+potential to excel and grow:
+
+i am a fast learner, and i thrive in environments where i can learn and grow. i am excited about the opportunity to work with a talented team of engineers and contribute to the success of the organization. i am confident that my skills, experience, and enthusiasm make me an ideal candidate for this role, and i look forward to discussing my application with you further.
+
+education:
+
+* bachelor's degree in computer science from [university name]
+* relevant coursework: data structures, algorithms, computer systems, software engineering, and database management

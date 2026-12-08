@@ -1,0 +1,257 @@
+﻿cv_id,id_temuan,teks,traceable,sumber
+cv_01,K1,"The keyword ""actionable"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_01,K2,"The keyword ""concepts"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_01,K3,"The keyword ""analyzing"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_01,K4,"The keyword ""analyze"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_01,K5,"The keyword ""rates"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_01,B1,The Summary section is missing in your CV.,True,temuan
+cv_01,B2,The Education section is missing in your CV.,True,temuan
+cv_01,B3,The Experience section is missing in your CV.,True,temuan
+cv_01,B4,The Skills section is missing in your CV.,True,temuan
+cv_01,B5,The Projects section is missing in your CV.,True,temuan
+cv_01,B6,The Certifications section is missing in your CV.,True,temuan
+cv_01,A1,"The section headings of your CV were not recognised. Use standard headings such as Summary, Experience, Education and Skills so an ATS can split the content.",True,temuan
+cv_02,C1,"Quantify your achievements by adding measurable metrics and numbers. For example, rewrite 'implemented algorithms and data structures to optimize system performance and reduce latency' to 'implemented algorithms and data structures to optimize system performance, reducing latency by [number]%.'",True,llm
+cv_02,V1,"Replace weak phrases like 'participated in' or 'worked with' with strong action verbs. For example, change 'worked with the qa team to identify and fix bugs' to 'Partnered with the QA team to identify and resolve [number] bugs.'",True,llm
+cv_02,K1 K2 K3 K4 K5,"Incorporate relevant missing keywords such as 'algorithm', 'django', 'csm', 'commerce', and 'cicd' into your skills summary or project descriptions where applicable.",True,llm
+cv_03,C1 V1,"Incorporate strong action verbs and quantifiable metrics into your bullet points for the Data Scientist role at DEF Startup and Data Analyst role at GHI Inc. For example, rewrite a bullet point under DEF Startup as: 'Engineered and deployed machine learning models using scikit-learn, improving predictive accuracy by [number]%.'",True,llm
+cv_03,B1,"Add a dedicated 'Certifications' section to clearly showcase your professional credentials. For example, move your 'Certified Data Scientist (2018)' entry out of Achievements into its own 'Certifications' section.",True,llm
+cv_03,K1 K2 K3 K4 K5,"Integrate key missing data science terms—such as 'statistics', 'libraries', 'mining', 'networks', and 'prices'—into your skills or work experience descriptions. For instance, revise your Technical Skills to list 'Machine learning frameworks and libraries' or reference statistical methods and data mining in your project descriptions.",True,llm
+cv_04,K1 K2 K3,"Incorporate key industry terms such as 'competitor', 'roadmap', and 'innovation' throughout your summary and experience bullet points. For example, mention conducting competitor analysis or driving product innovation to align with key Product Manager requirements.",True,llm
+cv_04,C1,"Add measurable metrics and quantified outcomes to bullet points that currently lack them (6 out of 9 bullets). For example, revise 'conducted market research and analysis to inform product decisions and drive business growth' to 'conducted market research and analysis to inform product decisions, driving a [number]% increase in business growth.'",True,llm
+cv_04,V1,"Replace weak or passive phrasing with strong action verbs at the start of your bullet points. For example, rewrite 'assisted in the development of product roadmaps and feature prioritization' to 'Co-developed product roadmaps and prioritized features across [number] products.'",True,llm
+cv_04,B1,"Include a dedicated 'Projects' section to showcase specific key product launches, side projects, or major cross-functional initiatives.",True,llm
+cv_05,B1,"Add a dedicated 'Projects' section to showcase key UI engineering work, portfolio pieces, or practical case studies.",True,llm
+cv_05,C1,"Quantify achievements in your professional experience bullet points that currently lack metrics. For example, rewrite 'collaborated with the design team to ensure ui/ux consistency across the application' to 'collaborated with the design team to ensure UI/UX consistency across the application, reducing design QA revisions by [number]%.'",True,llm
+cv_05,K1 K2 K3 K4 K5,"Incorporate relevant missing technical keywords—such as 'angular', 'webpack', 'libraries', 'es6', and 'code'—into your technical skills or professional experience sections where applicable.",True,llm
+cv_06,K2 K5,"Integrate key UI design keywords such as 'wireframing' and 'uiux' into your professional summary or technical skills sections. For example, update your summary to: 'Proficient in UI/UX design principles, wireframing, and front-end component development using React and CSS3.'",True,llm
+cv_06,K1 K3 K4,"Incorporate missing front-end keywords such as 'es6', 'libraries', and 'accessible' across your technical skills and project descriptions. For example, update your Technical Skills section to highlight: 'JavaScript (ES6+), component libraries, and building accessible UI features.'",True,llm
+cv_06,C1,"Quantify the outcomes in your projects and work experience sections where numerical impact is missing. For example, update your Responsive Dashboard project entry to: 'Designed and developed a responsive React dashboard, increasing active user engagement by [number]%.'",True,llm
+cv_06,V1,"Ensure all experience entries, such as your Front-end Developer position at DEF Agency, consistently begin with strong action verbs. For example, rewrite a bullet point to: 'Engineered responsive front-end features for web applications, including a single-page application and a progressive web app.'",True,llm
+cv_07,C1,"Add quantifiable metrics to your accomplishment statements to show measurable impact. For example, rewrite 'Designed and developed responsive and interactive user interfaces for web applications using React, Angular, and Vue.js' to 'Designed and developed [number] responsive user interfaces using React, Angular, and Vue.js, increasing user engagement by [number]%.'",True,llm
+cv_07,K1 K2,"Incorporate accessibility concepts into your summary and work experience. For example, update your summary to state: 'Proficient in designing accessible, visually appealing, and user-friendly web interfaces following web accessibility standards.'",True,llm
+cv_07,K3 K5,"Explicitly mention your wireframing and UI/UX skills in your summary and experience sections. For example, rewrite a bullet point to: 'Collaborated with UI/UX designers to convert wireframing prototypes into functional React components.'",True,llm
+cv_07,K4,"Add ES6 to your list of programming languages to highlight modern JavaScript experience. For example, update your skills section to: 'Programming Languages: JavaScript (ES6+), HTML5, CSS3.'",True,llm
+cv_07,V1,"Replace weak action verbs like 'Assisted in' and 'Participated in' with direct, active verbs. For example, rewrite 'Assisted in designing and developing responsive web applications' to 'Co-designed and built responsive web applications using CSS3 and JavaScript.'",True,llm
+cv_08,K1 K2,"Add essential technical keywords such as 'Webpack' and 'ES6' to your skills list to better match UI Engineer requirements. For example, update your skills to include: 'JavaScript (ES6+), Webpack, React, CSS3'.",True,llm
+cv_08,K3,"Explicitly include 'wireframing' in your technical skills or professional experience sections. For example, list 'Wireframing' under UI/UX design or write: 'Utilized Figma and Sketch for wireframing, interactive prototyping, and UI design.'",True,llm
+cv_08,C1,"Quantify your achievements by adding measurable results to bullet points that currently lack metrics. For example, rewrite 'Designed and developed multiple web applications...' to 'Designed and developed [number] web applications, boosting user engagement by [number]%.'",True,llm
+cv_08,V1,"Replace passive phrasing with direct, impact-driven action verbs. For example, change 'Participated in code reviews...' to 'Conducted code reviews to enforce quality standards across [number] repositories.'",True,llm
+cv_08,K4 K5,"Incorporate missing terms like 'creating' and 'concepts' into your experience summaries. For example, write: 'Responsible for creating design concepts and transforming them into reusable UI component libraries.'",True,llm
+cv_09,K1,"The keyword ""deployed"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_09,K2,"The keyword ""platform"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_09,K3,"The keyword ""processing"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_09,K4,"The keyword ""deploy"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_09,K5,"The keyword ""latency"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_09,B1,The Summary section is missing in your CV.,True,temuan
+cv_09,B2,The Education section is missing in your CV.,True,temuan
+cv_09,B3,The Skills section is missing in your CV.,True,temuan
+cv_09,B4,The Projects section is missing in your CV.,True,temuan
+cv_09,B5,The Certifications section is missing in your CV.,True,temuan
+cv_09,C1,"3 of 3 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_09,V1,"3 of 3 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_09,A1,"The section headings of your CV were not recognised. Use standard headings such as Summary, Experience, Education and Skills so an ATS can split the content.",True,temuan
+cv_10,C1,"Quantify your achievements in the work experience section by adding measurable results. For example, rewrite ""design and develop responsive, accessible, and high-performance user interfaces for web applications"" to ""Design and develop responsive, accessible user interfaces for web applications, improving site performance by [number]%.""",True,llm
+cv_10,K4,"Include the missing keyword ""wireframing"" in your technical skills or professional experience. For example, rewrite a bullet point to: ""Conducted user research, wireframing, and usability testing using Sketch and Figma to inform design decisions.""",True,llm
+cv_10,K1 K2 K3,"Incorporate key technical terms such as ""es6"", ""libraries"", and ""angular"" into your skills or summary section if you have experience with them. For example: ""Proficient in JavaScript (ES6+), React libraries, component design, and Angular.""",True,llm
+cv_10,K5,"Integrate the keyword ""creating"" into your project or experience descriptions. For example, update your project description to: ""Creating a frontend testing framework using Jest, Enzyme, and Cypress to increase test coverage by [number]%.""",True,llm
+cv_10,V1,"Start all experience bullet points with strong action verbs. For example, rephrase ""participate in code reviews and contribute to improving code quality and best practices"" to ""Direct code reviews to enforce best practices and elevate overall code quality.""",True,llm
+cv_10,B1,"Add a dedicated ""Certifications"" section to clearly highlight your credentials, moving items like ""certification in ui/ux design, general assembly (2016)"" out of the Education section.",True,llm
+cv_11,C1,"Quantify your achievements across your work experience bullet points by adding specific metrics. For example, rewrite descriptive duties to: 'Conducted market research, competitor analysis, and customer feedback to inform product direction, resulting in a [number]% increase in feature adoption.'",True,llm
+cv_11,K1 K2 K3,"Incorporate key industry action words and terms such as 'strategies', 'prioritizing', and 'driving' into your experience section. For example: 'Responsible for prioritizing product backlogs and driving go-to-market strategies across engineering and design teams.'",True,llm
+cv_11,B1,"Add a dedicated 'Projects' section to showcase key product launches or major features you managed, detailing their scope, metrics, and outcomes.",True,llm
+cv_11,B2,Create a distinct 'Certifications' section to highlight your professional credentials—such as your Senior-level Product Management certification—making them easily identifiable to hiring managers.,True,llm
+cv_12,C1 V1,"Revise the Data Analyst role at DEF Startups to begin with strong action verbs and include measurable metrics. For example, rewrite duties to: 'Executed A/B testing and experiments to optimize marketing campaigns, increasing conversion rates by [number]%.'",True,llm
+cv_12,K1 K2 K3 K4,"Integrate missing industry keywords such as 'networks', 'libraries', 'statistics', and 'rates' into your skills or bullet points. For example: 'Leveraged Python libraries and advanced statistics to build neural networks that analyzed customer churn rates.'",True,llm
+cv_12,B1,Include a standard 'Projects' section heading to properly categorize and showcase your independent data science projects.,True,llm
+cv_12,B2,Add a dedicated 'Certifications' section to highlight relevant technical certifications or completed coursework credentials.,True,llm
+cv_13,K1 K2 K3 K4 K5,"Incorporate key industry terms such as 'code', 'algorithm', 'csm', 'cicd', and 'deploying' into your bullet points. For example, highlight experience with 'deploying clean code and optimized algorithms using CI/CD pipelines'.",True,llm
+cv_13,B1 B2 B3,"Add dedicated sections for 'Summary', 'Projects', and 'Certifications' to clearly structure your application, showcase hands-on work, and highlight formal professional credentials.",True,llm
+cv_13,C1 V1,"Replace passive domain experience descriptions with strong action verbs and measurable metrics. For example, rewrite passive statements to: 'Architected scalable e-commerce platforms across [number] projects, improving transaction throughput by [number]%.'",True,llm
+cv_14,C1,"Quantify your accomplishments across your work experience descriptions to demonstrate impact. For example, rewrite 'Designed and developed scalable, RESTful APIs for multiple microservices using Node.js, Express.js, and GraphQL' to 'Designed and developed scalable RESTful APIs for [number] microservices using Node.js, Express.js, and GraphQL, improving response times by [number]%.'",True,llm
+cv_14,V1,"Replace passive language with strong action verbs to emphasize your active role. For example, update 'Participated in code reviews, ensuring adherence to coding standards and best practices' to 'Conducted code reviews for a team of [number] engineers, ensuring strict adherence to coding standards and best practices.'",True,llm
+cv_14,B1,"Add a dedicated 'Projects' section to highlight significant technical work, architectural achievements, or personal software development projects.",True,llm
+cv_14,K1 K2 K3 K4 K5,"Incorporate relevant missing keywords such as 'platform', 'algorithm', 'django', 'commerce', and 'deploying' into your summary and work experience descriptions where applicable (for example, explicitly detailing your experience in deploying applications or building platform features).",True,llm
+cv_15,C1,"Quantify your contributions in experience entries that currently lack concrete outcomes. For example, revise 'Conducted market research and analysis to inform product development and launch strategy' to 'Conducted market research and analysis to inform product development and launch strategy, resulting in a [number]% boost in market reach.'",True,llm
+cv_15,V1,"Replace passive verbs with stronger action verbs to emphasize leadership. For example, change 'Worked with engineering teams to develop and iterate on product features' to 'Collaborated with engineering teams to develop and iterate on product features.'",True,llm
+cv_15,K1 K2 K3,"Incorporate key product management terminology such as 'strategies', 'competitor', and 'prioritizing'. For instance, describe your role as 'Analyzing competitor offerings and prioritizing feature roadmaps to align with market strategies.'",True,llm
+cv_15,K4 K5,"Integrate industry impact terms such as 'driving' and 'innovation' into your job bullet points or technical skills to emphasize proactive ownership (e.g., 'Driving product innovation through continuous user research').",True,llm
+cv_15,B1,"Add a dedicated 'Certifications' section to list relevant professional certifications in Agile, Scrum, or Product Management.",True,llm
+cv_16,K1,"The keyword ""deployed"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_16,K2,"The keyword ""networks"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_16,K3,"The keyword ""prices"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_16,K4,"The keyword ""libraries"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_16,K5,"The keyword ""mining"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_16,C1,"8 of 10 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_16,V1,"1 of 7 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_17,K1,"The keyword ""platform"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_17,K2,"The keyword ""algorithm"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_17,K3,"The keyword ""django"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_17,K4,"The keyword ""csm"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_17,K5,"The keyword ""commerce"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_17,B1,The Certifications section is missing in your CV.,True,temuan
+cv_17,C1,"12 of 13 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_17,V1,"3 of 10 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_18,K1,"The keyword ""strategies"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_18,K2,"The keyword ""competitor"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_18,K3,"The keyword ""prioritizing"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_18,K4,"The keyword ""roadmap"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_18,K5,"The keyword ""innovation"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_18,B1,The Projects section is missing in your CV.,True,temuan
+cv_18,C1,"2 of 2 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_18,V1,"2 of 2 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_19,K1,"The keyword ""cassandra"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_19,K2,"The keyword ""beam"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_19,K3,"The keyword ""platform"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_19,K4,"The keyword ""amazon"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_19,K5,"The keyword ""deploy"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_19,B1,The Summary section is missing in your CV.,True,temuan
+cv_19,B2,The Education section is missing in your CV.,True,temuan
+cv_19,B3,The Projects section is missing in your CV.,True,temuan
+cv_19,C1,"3 of 3 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_19,V1,"3 of 3 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_20,K1,"The keyword ""prices"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_20,K2,"The keyword ""predict"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_20,K3,"The keyword ""libraries"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_20,K4,"The keyword ""rates"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_20,K5,"The keyword ""model"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_20,B1,The Projects section is missing in your CV.,True,temuan
+cv_20,B2,The Certifications section is missing in your CV.,True,temuan
+cv_20,C1,"1 of 1 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_20,V1,"1 of 1 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_21,K1,"The keyword ""cassandra"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_21,K2,"The keyword ""services"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_21,K3,"The keyword ""deployed"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_21,K4,"The keyword ""platform"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_21,K5,"The keyword ""technologies"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_21,C1,"3 of 3 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_21,V1,"1 of 1 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_22,K1,"The keyword ""accessibility"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_22,K2,"The keyword ""accessible"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_22,K3,"The keyword ""uiux"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_22,K4,"The keyword ""libraries"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_22,K5,"The keyword ""es6"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_22,B1,The Certifications section is missing in your CV.,True,temuan
+cv_22,C1,"11 of 11 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_22,V1,"1 of 8 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_23,K1,"The keyword ""prototyping"" often appears in selected UI Designer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_23,K2,"The keyword ""gaming"" often appears in selected UI Designer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_23,K3,"The keyword ""designs"" often appears in selected UI Designer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_23,K4,"The keyword ""rates"" often appears in selected UI Designer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_23,K5,"The keyword ""engagement"" often appears in selected UI Designer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_23,B1,The Projects section is missing in your CV.,True,temuan
+cv_23,C1,"1 of 1 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_23,V1,"1 of 1 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_24,K1,"The keyword ""competitor"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_24,K2,"The keyword ""prioritizing"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_24,K3,"The keyword ""innovation"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_24,B1,The Projects section is missing in your CV.,True,temuan
+cv_24,C1,"8 of 9 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_24,V1,"1 of 9 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_25,K1,"The keyword ""platform"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_25,K2,"The keyword ""django"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_25,K3,"The keyword ""commerce"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_25,K4,"The keyword ""cicd"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_25,K5,"The keyword ""reducing"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_25,C1,"7 of 9 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_25,V1,"2 of 7 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_26,K1,"The keyword ""predictive"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_26,K2,"The keyword ""deployed"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_26,K3,"The keyword ""models"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_26,K4,"The keyword ""networks"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_26,K5,"The keyword ""libraries"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_26,B1,The Certifications section is missing in your CV.,True,temuan
+cv_26,V1,"2 of 2 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_27,K1,"The keyword ""deploying"" often appears in selected Mobile App Developer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_27,K2,"The keyword ""deployed"" often appears in selected Mobile App Developer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_27,K3,"The keyword ""performance"" often appears in selected Mobile App Developer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_27,K4,"The keyword ""apple"" often appears in selected Mobile App Developer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_27,K5,"The keyword ""deployment"" often appears in selected Mobile App Developer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_27,C1,"7 of 7 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_27,V1,"1 of 5 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_28,K1,"The keyword ""competitor"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_28,K2,"The keyword ""prioritizing"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_28,K3,"The keyword ""innovation"" often appears in selected Product Manager CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_28,B1,The Projects section is missing in your CV.,True,temuan
+cv_28,C1,"8 of 10 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_29,K1,"The keyword ""actionable"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_29,K2,"The keyword ""healthcare"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_29,K3,"The keyword ""concepts"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_29,K4,"The keyword ""creating"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_29,K5,"The keyword ""analyzing"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_29,B1,The Projects section is missing in your CV.,True,temuan
+cv_29,C1,"8 of 10 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_30,K1,"The keyword ""beam"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_30,K2,"The keyword ""services"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_30,K3,"The keyword ""warehousing"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_30,K4,"The keyword ""platform"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_30,K5,"The keyword ""amazon"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_30,B1,The Projects section is missing in your CV.,True,temuan
+cv_30,C1,"6 of 8 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_30,V1,"2 of 8 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_31,K1,"The keyword ""warehousing"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_31,K2,"The keyword ""nosql"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_31,C1,"7 of 11 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_32,K1,"The keyword ""accessibility"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_32,K2,"The keyword ""webpack"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_32,K3,"The keyword ""uiux"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_32,K4,"The keyword ""es6"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_32,K5,"The keyword ""wireframing"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_32,B1,The Certifications section is missing in your CV.,True,temuan
+cv_32,C1,"13 of 13 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_32,V1,"2 of 10 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_33,K1,"The keyword ""deployed"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_33,K2,"The keyword ""prices"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_33,K3,"The keyword ""predict"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_33,K4,"The keyword ""libraries"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_33,K5,"The keyword ""mining"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_33,B1,The Projects section is missing in your CV.,True,temuan
+cv_33,B2,The Certifications section is missing in your CV.,True,temuan
+cv_33,C1,"1 of 2 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_33,V1,"2 of 2 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_34,K1,"The keyword ""angular"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_34,K2,"The keyword ""accessible"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_34,K3,"The keyword ""libraries"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_34,K4,"The keyword ""es6"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_34,K5,"The keyword ""wireframing"" often appears in selected UI Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_34,B1,The Projects section is missing in your CV.,True,temuan
+cv_34,C1,"9 of 10 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_34,V1,"2 of 10 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_35,K1,"The keyword ""healthcare"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_35,K2,"The keyword ""visualization"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_35,K3,"The keyword ""concepts"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_35,K4,"The keyword ""creating"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_35,K5,"The keyword ""analyzing"" often appears in selected Data Analyst CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_35,B1,The Projects section is missing in your CV.,True,temuan
+cv_35,C1,"1 of 1 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_35,V1,"1 of 1 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_36,K1,"The keyword ""platform"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_36,K2,"The keyword ""algorithm"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_36,K3,"The keyword ""django"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_36,K4,"The keyword ""csm"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_36,K5,"The keyword ""commerce"" often appears in selected Software Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_36,C1,"11 of 12 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_36,V1,"3 of 9 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_37,K1,"The keyword ""beam"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_37,K2,"The keyword ""services"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_37,K3,"The keyword ""platform"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_37,K4,"The keyword ""technologies"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_37,K5,"The keyword ""amazon"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_37,C1,"13 of 13 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_37,V1,"2 of 10 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_38,K1,"The keyword ""cassandra"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_38,K2,"The keyword ""platform"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_38,K3,"The keyword ""deploy"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_38,K4,"The keyword ""nosql"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_38,K5,"The keyword ""deploying"" often appears in selected Data Engineer CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_38,B1,The Projects section is missing in your CV.,True,temuan
+cv_38,C1,"8 of 9 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_39,K1,"The keyword ""networks"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_39,K2,"The keyword ""statistics"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_39,C1,"4 of 4 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan
+cv_39,V1,"1 of 1 experience bullet points do not start with an action verb. Start them with words such as ""Developed"", ""Led"" or ""Improved"".",True,temuan
+cv_40,K1,"The keyword ""prices"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_40,K2,"The keyword ""predict"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_40,K3,"The keyword ""mining"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_40,K4,"The keyword ""rates"" often appears in selected Data Scientist CVs but is not in your CV. Add it if it matches your experience.",True,temuan
+cv_40,C1,"4 of 4 experience or project bullet points have no number, percentage or money value. Add measurable results, such as the number of users or a percentage improvement.",True,temuan

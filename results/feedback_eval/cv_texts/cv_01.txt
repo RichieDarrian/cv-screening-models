@@ -1,0 +1,24 @@
+Posisi: Data Analyst
+
+[NAMA]: data analyst with proven expertise in business intelligence
+
+[NAMA] is a results-driven data analyst with a solid foundation in key skills such as data visualization, sql, statistics, excel/spreadsheet analysis, and business intelligence (bi) tools. with a strong background in finance and healthcare, he is well-equipped to drive business growth through data-driven insights.
+
+key strengths:
+
+* data visualization: skilled in creating interactive and informative dashboards using tableau, power bi, and d3.js, enabling stakeholders to make data-driven decisions.
+* sql and database management: experienced in designing and querying databases using sql, ensuring efficient data management and extraction.
+* statistics and data modeling: proficient in statistical modeling, hypothesis testing, and regression analysis, with a strong understanding of data distribution and relationships.
+* excel/spreadsheet analysis: highly skilled in data analysis, visualization, and modeling using excel, with expertise in advanced formulas, pivot tables, and macros.
+* business intelligence (bi) tools: proficient in using bi tools such as power bi, tableau, and qlikview to create reports, dashboards, and data visualizations.
+* domain experience: proven experience in finance, with a strong understanding of financial markets, instruments, and regulations. additionally, experience in healthcare, with a focus on medical research and data analysis.
+
+noteworthy achievements:
+
+* successful project: led a team to develop a data analytics platform for a leading financial institution, resulting in a 25% increase in sales conversions and a 30% reduction in customer churn.
+* past roles: held senior data analyst positions in finance and healthcare, where he successfully implemented data-driven initiatives that improved business outcomes and informed strategic decisions.
+* certifications: holds certifications in data science, business intelligence, and sql, demonstrating commitment to continuous learning and professional development.
+
+potential to excel and grow:
+
+[NAMA] is a motivated and enthusiastic individual with a passion for data analysis and business intelligence. he is eager to contribute to a dynamic organization and is confident in his ability to excel in the role of data analyst. with his strong foundation in key skills and relevant domain experience, he is well-positioned to drive business growth and success. his potential to grow and develop within the organization is high, and he is excited about the opportunity to take on new challenges and responsibilities.

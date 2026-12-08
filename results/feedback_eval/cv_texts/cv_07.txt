@@ -1,0 +1,57 @@
+Posisi: UI Engineer
+
+[NAMA]
+
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+
+Summary:
+Highly skilled UI Engineer with expertise in Frontend Frameworks, Responsive Design, and Animation Libraries. Proficient in designing and implementing visually appealing and user-friendly interfaces for web applications. Profound knowledge of HTML5, CSS3, and JavaScript, with experience in popular libraries and frameworks such as React, Angular, and Vue.js.
+
+Technical Skills:
+
+* Frontend Frameworks: React, Angular, Vue.js
+* Responsive Design: Mobile-first approach, Media Queries, CSS Grid
+* Animation Libraries: Greensock, AnimeJS, Velocity.js
+* Programming Languages: JavaScript, [NAMA], CSS3
+* Version Control: Git, SVN
+* Build Tools: Webpack, Rollup
+* Design Tools: Sketch, Figma, Adobe XD
+
+Professional Experience:
+
+UI Engineer, ABC Company (2018-Present)
+
+* Designed and developed responsive and interactive user interfaces for web applications using React, Angular, and Vue.js
+* Implemented animations and micro-interactions using Greensock, AnimeJS, and Velocity.js
+* Collaborated with cross-functional teams to ensure seamless integration with backend services and APIs
+* Developed and maintained front-end codebase using Webpack and [NAMA]
+* Participated in code reviews and ensured adherence to coding standards and best practices
+
+Junior UI Engineer, DEF Startups ([TELEPON])
+
+* Assisted in designing and developing responsive web applications using [NAMA], CSS3, and JavaScript
+* Implemented responsive design using Media Queries and CSS Grid
+* Created animations and micro-interactions using Greensock and Velocity.js
+* Contributed to the development of front-end codebase using Webpack and Rollup
+* Collaborated with designers to ensure visual consistency and design integrity
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University ([TELEPON])
+
+Certifications:
+
+* Certified Frontend Developer, Frontend Masters (2016)
+* Certified UI Engineer, UI Engineer Certification Board (2018)
+
+Personal Projects:
+
+* Developed a responsive and interactive website using React and Greensock for a personal project (2019)
+* Created a mobile application using Vue.js and AnimeJS for a hackathon (2017)
+
+References:
+Available upon request.

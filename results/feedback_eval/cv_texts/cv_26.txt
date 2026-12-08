@@ -1,0 +1,52 @@
+Posisi: Data Scientist
+
+[NAMA]
+Contact Information:
+
+* Address: 123 [NAMA], Anytown, USA 12345
+* Phone: [TELEPON]
+* Email: [EMAIL]
+* LinkedIn: [URL]
+
+Objective:
+To obtain a challenging role in Data Science where I can apply my analytical skills and knowledge to drive business growth.
+
+Education:
+
+* Bachelor of Science in Mathematics, XYZ University (20XX-20XX)
+	+ Coursework: Statistics, [NAMA], Data Mining, and Linear Algebra
+	+ GPA: 3.6/4.0
+* Data Science Bootcamp, ABC Institute (20XX)
+	+ Coursework: Python, R, SQL, and Data Visualization
+
+Projects:
+
+* Predicting House Prices: Built a linear regression model to predict house prices using features such as number of bedrooms, square footage, and location. Achieved a correlation coefficient of 0.85 with actual prices. (Github: [[URL]
+* Customer Segmentation: Applied clustering algorithms to segment customers based on their purchasing behavior. Identified 3 distinct clusters with a silhouette score of 0.6. (Github: [[URL]
+
+Competition Performance:
+
+* Kaggle: Participated in 5 competitions, achieving a median ranking of 3.6/10.
+	+ Titanic Survival Prediction: Ranked 4th out of 1000 participants with an accuracy of 85%.
+	+ House Prices: Ranked 2nd out of 500 participants with an RMSE of 0.15.
+	+ Customer Segmentation: Ranked 1st out of 200 participants with a silhouette score of 0.6.
+
+Skills:
+
+* Programming languages: Python, R, SQL
+* Data analysis and visualization tools: [NAMA], NumPy, [NAMA], Seaborn, Tableau
+* Machine learning algorithms: Linear Regression, Decision Trees, Random Forest, Clustering
+* Operating Systems: Windows, Linux
+
+Experience:
+
+* Data Analyst, ABC Company (20XX-20XX)
+	+ Collected and cleaned data from various sources
+	+ Built reports and dashboards using Tableau
+	+ Analyzed data to identify trends and opportunities for growth
+* Intern, DEF Company (Summer 20XX)
+	+ Assisted in data collection and cleaning
+	+ Built a simple machine learning model to predict customer churn
+
+References:
+Available upon request.

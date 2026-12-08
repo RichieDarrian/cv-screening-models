@@ -1,0 +1,52 @@
+Posisi: Mobile App Developer
+
+[NAMA]
+Mobile App Developer
+
+Objective:
+To obtain a challenging and dynamic position as a Mobile App Developer where I can utilize my technical skills to design and develop innovative mobile applications.
+
+Experience Summary:
+Highly motivated and detail-oriented Mobile App Developer with 1 year of experience in designing and developing mobile applications for both Android and iOS platforms. Proficient in Kotlin and Swift programming languages, with a strong understanding of UI/UX design principles. Proven track record of delivering high-quality applications that meet client requirements.
+
+Technical Skills:
+
+* Programming languages: Kotlin, Swift
+* Mobile app development frameworks: Android SDK, iOS SDK
+* UI/UX design tools: Sketch, [NAMA] Agile development methodologies: Scrum
+* Operating Systems: Windows, macOS
+* Familiarity with cloud-based services: Firebase, AWS
+
+Professional Experience:
+
+Mobile App Developer, [Previous Company Name] (20XX-20XX)
+
+* Designed and developed mobile applications for both Android and iOS platforms using Kotlin and Swift programming languages
+* Created UI/UX designs for mobile applications using Sketch and Adobe XD
+* Collaborated with cross-functional teams to ensure timely and quality delivery of projects
+* Participated in code reviews and ensured adherence to coding standards
+* Conducted unit testing and debugging to ensure high-quality application releases
+
+Education:
+
+* [Degree], [Field of Study], [University Name] (20XX-20XX)
+
+Certifications:
+
+* [Certification], [Issuing Organization] (20XX)
+
+Personal Projects:
+
+* Developed a personal mobile application using Kotlin and Android SDK
+* Designed and developed a mobile game using Swift and iOS SDK
+
+References:
+Available upon request.
+
+Note:
+
+* I've used a standard font (Calibri) and font size (10.5) for ease of readability.
+* The resume is concise, yet still highlights the candidate's core skills and experience.
+* I've used action verbs (e.g. "Designed", "Developed", "Collaborated") to describe the candidate's experience.
+* I've kept the education and certifications section brief, as the candidate has limited experience.
+* The personal projects section showcases the candidate's initiative and creativity.

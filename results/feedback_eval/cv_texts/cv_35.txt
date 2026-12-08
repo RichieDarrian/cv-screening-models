@@ -1,0 +1,52 @@
+Posisi: Data Analyst
+
+[NAMA]
+Data Analyst Candidate
+
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+
+Summary:
+Highly experienced Senior-level Data Analyst with a proven track record of leveraging statistical analysis, A/B testing, and data-driven decision making to drive business growth. Adept at extracting insights from complex datasets, and skilled in a range of tools including Excel/Google Sheets, SQL, and Business Intelligence tools. Achieved a remarkable 4.7 rating in competitions, demonstrating expertise in trend analysis and ability to thrive in a fast-paced, results-driven environment.
+
+Professional Experience:
+
+* Senior Data Analyst, ABC Corporation (2018-Present)
+	+ Analyzed large datasets to identify trends and insights, informing business decisions that drove 25% revenue growth
+	+ Designed and executed A/B tests, resulting in 15% increase in conversion rates
+	+ Developed and maintained complex SQL queries, extracting insights from terabytes of data
+	+ Created interactive dashboards using Tableau, providing stakeholders with actionable insights
+	+ Collaborated with cross-functional teams to develop data-driven strategies, leveraging expertise in statistical analysis and trend analysis
+* Data Analyst, [NAMA] ([TELEPON])
+	+ Built and maintained datasets using Excel/Google Sheets, ensuring data accuracy and integrity
+	+ Conducted statistical analysis using R and Python, informing product development and marketing strategies
+	+ Developed and presented findings to senior leadership, demonstrating ability to communicate complex insights effectively
+
+Education:
+
+* Master of Science in Data Science, XYZ University (2015)
+* Bachelor of Science in Mathematics, ABC University (2010)
+
+Skills:
+
+* Statistical Analysis: Regression analysis, hypothesis testing, confidence intervals
+* A/B Testing: Design and execution of A/B tests, analysis of results
+* Data-Driven Decision Making: Development of data-driven strategies, presentation of findings to stakeholders
+* Excel/Google Sheets: Advanced formula writing, data modeling, pivot tables
+* SQL: Complex query writing, data extraction, data manipulation
+* Business Intelligence Tools: Tableau, Power BI, Google Data Studio
+* Trend Analysis: Identification of trends, forecasting, predictive modeling
+* Remote Work: Experienced in working remotely, effective communication, and collaboration
+
+Competitions:
+
+* Data Science Bowl (2020): Achieved 4.7 rating, ranking #2 among 500 competitors
+* Kaggle Competitions ([TELEPON]): Achieved top 10 rankings in 3 competitions, demonstrating expertise in trend analysis and predictive modeling
+
+Certifications:
+
+* Certified Data Analyst (CDA), Data Science Council of America (2019)
+* Certified Analytics Professional (CAP), Institute for Operations Research and the Management Sciences (2018)

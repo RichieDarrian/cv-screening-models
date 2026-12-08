@@ -1,0 +1,57 @@
+Posisi: Data Engineer
+
+[NAMA]
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+
+Summary:
+Results-driven data professional with 4.6 years of experience in data engineering. Proven track record of delivering high-quality data solutions with expertise in data pipelines, data warehousing, and data visualization.
+
+Technical Skills:
+
+* Programming languages: Python, [NAMA], SQL
+* Data engineering tools: Apache Beam, Apache NiFi, [NAMA]
+* Data warehousing: Amazon Redshift, Google BigQuery
+* Data visualization: Tableau, Power BI
+* Operating Systems: Linux, Windows
+* Agile methodologies: Scrum, Kanban
+
+Professional Experience:
+
+* Data Engineer, ABC Corporation (2018-Present)
+	+ Designed and developed data pipelines for customer data integration, resulting in a 30% reduction in data latency
+	+ Created and maintained data warehouses for business intelligence and analytics
+	+ Developed data visualizations for business stakeholders, increasing insights by 25%
+* Junior Data Engineer, DEF Start-up ([TELEPON])
+	+ Assisted in the development of data pipelines for market research, increasing data quality by 20%
+	+ Set up and managed data warehouses for marketing analytics
+	+ Worked with cross-functional teams to deliver data-driven insights
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University (2016)
+	+ Coursework: Data Structures, Algorithms, Database Systems, Computer Networks
+
+Competitions and Certifications:
+
+* Hadoop Certification, Hadoop University (2017)
+	+ Score: 4.6/5
+* Data Science Certification, Data Science Council of America (2019)
+	+ Score: 4.5/5
+* Apache Beam Certification, Apache Beam University (2020)
+	+ Score: 4.8/5
+
+Projects:
+
+* Data Pipeline for IoT Sensor Data
+	+ Designed and developed a data pipeline for IoT sensor data, using Apache Beam and Apache Kafka
+	+ Result: 20% reduction in data processing time
+* Data Warehouse for E-commerce Analytics
+	+ Created and maintained a data warehouse for e-commerce analytics, using Amazon Redshift and Tableau
+	+ Result: 30% increase in sales insights
+
+References:
+Available upon request.

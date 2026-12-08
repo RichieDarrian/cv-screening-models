@@ -1,0 +1,59 @@
+Posisi: UI Engineer
+
+[NAMA] Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+* GitHub: [URL]
+
+Summary:
+Highly motivated and detail-oriented UI Engineer with 5+ years of experience in designing and developing user interfaces for web and mobile applications. Skilled in front-end technologies such as React, Angular, and Vue.js. Proficient in creating responsive, accessible, and scalable UI components. Strong understanding of human-centered design principles and ability to work collaboratively with cross-functional teams.
+
+Technical Skills:
+
+* Front-end frameworks: React, Angular, Vue.js
+* Programming languages: JavaScript, HTML/CSS, TypeScript
+* UI libraries: Material-UI, Bootstrap, Tailwind CSS
+* State management: [NAMA], MobX
+* Testing frameworks: Jest, Enzyme
+* Agile methodologies: Scrum, Kanban
+* Operating Systems: Windows, macOS, Linux
+
+Professional Experience:
+
+Senior UI Engineer, ABC Corporation (2018-Present)
+
+* Designed and developed UI components for multiple web applications, including a complex e-commerce platform and a mobile banking app
+* Collaborated with product managers and designers to define product requirements and create user stories
+* Implemented responsive and accessible UI components using React and Material-UI
+* Conducted code reviews and ensured adherence to coding standards and best practices
+* Mentored junior engineers on front-end development best practices and techniques
+
+UI Engineer, DEF Startups ([TELEPON])
+
+* Developed UI components for multiple web applications, including a social media platform and a ride-sharing app
+* Worked with designers to create high-fidelity prototypes and design specs
+* Implemented UI components using Angular and Bootstrap
+* Conducted unit testing and integration testing using Jest and Enzyme
+* Participated in daily stand-ups and sprint planning meetings to ensure project goals were met
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University (2015)
+
+Achievements:
+
+* Successfully led a team of 3 engineers to deliver a complex web application within a 6-month timeline
+* Improved code quality and efficiency by 30% through code refactoring and optimization
+* Developed a reusable UI component library that reduced development time by 50%
+* Received a "Best Engineer of the Quarter" award for outstanding contributions to the team
+
+Projects:
+
+* Personal Project: Todo List App - A simple todo list app built using React and Redux, showcasing my skills in building scalable and maintainable front-end applications.
+* Open-Source Contribution: Material-UI Calendar - Contributed to the development of a calendar component for Material-UI, improving its stability and performance.
+* Hackathon Project: Web-Based Chatbot - Built a web-based chatbot using Node.js and React, showcasing my skills in building conversational interfaces.
+
+References:
+Available upon request.

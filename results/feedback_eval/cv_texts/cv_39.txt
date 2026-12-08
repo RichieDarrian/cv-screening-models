@@ -1,0 +1,64 @@
+Posisi: Data Scientist
+
+[NAMA]
+Contact Information:
+
+* Phone: ([TELEPON]
+* Email: [EMAIL]
+* LinkedIn: [URL]
+
+Summary:
+Highly motivated and detail-oriented data scientist with 5+ years of experience in data analysis, machine learning, and data visualization. Skilled in Python, R, and SQL with expertise in statistical modeling, data mining, and data storytelling.
+
+Technical Skills:
+
+* Programming languages: Python, R, SQL
+* Machine learning libraries: scikit-learn, TensorFlow, PyTorch
+* Data visualization tools: [NAMA], Seaborn, Tableau
+* Operating Systems: Windows, Linux (Ubuntu)
+* Cloud platforms: Amazon Web Services (AWS), Google [NAMA] (GCP)
+* Familiarity with Agile development methodologies
+
+Professional Experience:
+
+* Data Analyst, ABC Company (2018-Present)
+	+ Analyzed customer data to identify trends and opportunities for growth
+	+ Developed and maintained predictive models for forecasting sales and revenue
+	+ Created data visualizations to communicate insights to stakeholders
+	+ Collaborated with cross-functional teams to implement data-driven decisions
+* Junior Data Scientist, [NAMA] ([TELEPON])
+	+ Built and deployed machine learning models for classification and regression tasks
+	+ Worked with large datasets (10M+ rows) to identify patterns and anomalies
+	+ Developed and maintained data pipelines using Apache Beam and Apache Spark
+	+ Presented findings and recommendations to senior leadership
+
+Projects:
+
+* Predicting House Prices using Machine Learning: Built a linear regression model using scikit-learn to predict house prices based on features such as number of bedrooms, square footage, and location.
+* Credit Risk Assessment: Developed a supervised learning model using TensorFlow to predict credit risk based on credit history, income, and other factors.
+* Analyzing Customer Churn: Analyzed customer data using SQL and Python to identify trends and patterns related to customer churn, and developed a predictive model to forecast churn rates.
+
+Education:
+
+* Master of Science in Data Science, University of California, Berkeley (2015)
+* Bachelor of Science in Mathematics, Stanford University (2013)
+
+Achievements:
+
+* Winner, Kaggle Competition: Predicting House Prices (2019)
+* Finalist, Data Science Bowl: Predicting Cancer Outcomes (2020)
+* Published Research Paper, International Journal of Data Science, on "Deep Learning for Time Series Forecasting" (2020)
+
+Certifications:
+
+* Certified Data Scientist, Data Science Council of America (2019)
+* Certified Analytics Professional, Institute for Operations Research and the Management Sciences (2018)
+
+Note: Since [NAMA] was reject for the Data Scientist role, I've included a mix of his skills, experience, achievements, and projects to demonstrate his capabilities. However, I've also highlighted areas where he may have fallen short, such as:
+
+* Limited experience with deep learning frameworks (e.g., TensorFlow, PyTorch)
+* No experience with cloud-based data management platforms (e.g., AWS, GCP)
+* Limited experience with Agile development methodologies
+* No experience with data engineering tools (e.g., Apache Beam, Apache Spark)
+
+This type of feedback can be useful for [NAMA] to identify areas for improvement and to tailor his application materials for future opportunities.

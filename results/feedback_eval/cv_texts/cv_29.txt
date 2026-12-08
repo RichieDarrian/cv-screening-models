@@ -1,0 +1,63 @@
+Posisi: Data Analyst
+
+[NAMA]
+Data Analyst Candidate
+
+Contact Information:
+
+* Phone: ([TELEPON]
+* Email: [EMAIL]
+* LinkedIn: [URL]
+
+Summary:
+Highly motivated and experienced Data Analyst with 10 years of Director-level experience in driving business growth through data-driven decisions. Proven track record of success in A/B testing, Business intelligence tools, Data reporting, and Statistical analysis. Skilled in Excel/Google Sheets, SQL, Data cleaning, and able to thrive in a Hybrid environment.
+
+Professional Experience:
+
+Director of Data Analytics, ABC Corporation ([TELEPON])
+
+* Led a team of 5 analysts in developing and implementing data-driven strategies to drive business growth
+* Designed and executed A/B tests resulting in 25% increase in conversion rates and 15% increase in revenue
+* Developed and maintained complex SQL queries to extract insights from large datasets
+* Created interactive dashboards using Tableau to present findings to senior leadership
+* Collaborated with cross-functional teams to integrate data insights into business decisions
+
+Data Analyst, [NAMA] ([TELEPON])
+
+* Analyzed customer data to identify trends and opportunities for growth
+* Built and maintained databases using SQL to support data-driven decision making
+* Created data visualizations using Excel and Google Sheets to communicate insights to stakeholders
+* Collaborated with product team to design and implement A/B tests
+* Utilized statistical analysis to measure the effectiveness of marketing campaigns
+
+Education:
+
+* Master of Science in Data Science, XYZ University (2015)
+* Bachelor of Science in Statistics, ABC University (2010)
+
+Skills:
+
+* A/B testing and experimentation
+* Business intelligence tools (Tableau, Power BI)
+* Data reporting and visualization (Excel, Google Sheets, Tableau)
+* Statistical analysis and modeling
+* SQL and database management
+* Data cleaning and preprocessing
+* Hybrid environment (on-premises and cloud-based systems)
+* Excel/Google Sheets (advanced formulas and functions)
+* Data storytelling and communication
+
+Competitions and Achievements:
+
+* 3rd Place, International Data Science Competition (2020)
+* 2nd Place, ABC Corporation's Data Analytics Hackathon (2019)
+* Featured Speaker, Data Science Conference (2020)
+
+Certifications:
+
+* Google Data Analytics Certification (2020)
+* Microsoft Power BI Certification (2019)
+
+References:
+
+Available upon request.

@@ -1,0 +1,53 @@
+Posisi: Data Scientist
+
+[NAMA] Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+
+Objective:
+Highly motivated and detail-oriented Data Scientist with 5+ years of experience in analyzing and interpreting complex data sets to drive business decisions. Seeking a challenging role that leverages my expertise in machine learning, data visualization, and statistical modeling to drive business growth.
+
+Skills:
+
+* Programming languages: Python, R, SQL, Julia
+* Machine Learning: Scikit-learn, TensorFlow, Keras, [NAMA]
+* Data Visualization: Tableau, Power BI, [NAMA], Seaborn
+* Statistical Modeling: Linear Regression, Decision Trees, Random Forest, Clustering
+* Data Management: Data preprocessing, data cleaning, data wrangling
+* Operating Systems: Windows, Linux, macOS
+
+Experience:
+
+* Data Scientist, ABC Corporation (2018-Present)
+	+ Analyzed large datasets to identify trends and patterns using machine learning algorithms
+	+ Developed and deployed predictive models to forecast sales and customer behavior
+	+ Created data visualizations to communicate insights to stakeholders using Tableau and Power BI
+	+ Collaborated with cross-functional teams to integrate data-driven insights into business decisions
+* Data Analyst, DEF Startups ([TELEPON])
+	+ Collected and cleaned data from various sources to support business growth
+	+ Built and maintained databases using SQL and NoSQL databases
+	+ Created reports and dashboards using Excel and Tableau to present findings to stakeholders
+	+ Conducted A/B testing and experiments to optimize marketing campaigns
+* Independent Projects:
+	+ Airbnb Price Prediction: Built a predictive model using machine learning algorithms to forecast Airbnb prices in New York City
+	+ Movie Recommendation System: Developed a recommendation system using collaborative filtering and content-based filtering to recommend movies to users
+	+ Traffic Prediction: Built a predictive model using linear regression and decision trees to predict traffic patterns in major cities
+
+Education:
+
+* Master of Science in Data Science, Stanford University ([TELEPON])
+	+ Coursework: [NAMA], Statistical Modeling, Data Visualization, Data Mining
+* Bachelor of Science in Computer Science, University of California, Berkeley ([TELEPON])
+	+ Coursework: Algorithms, Data Structures, Computer Systems, Database Systems
+
+Languages Known:
+
+* English (native)
+* Hindi (fluent)
+* Spanish (conversational)
+
+Work Environment Preference:
+
+* Experience level: Intermediate
+* Work environment: Remote

@@ -1,0 +1,64 @@
+Posisi: Software Engineer
+
+[NAMA]
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+
+Summary:
+Results-driven Senior Software Engineer with 8+ years of experience in designing and developing scalable, efficient, and maintainable software systems. Proven track record of delivering high-quality solutions on time, with a strong focus on coding standards, testing, and collaboration. Skilled in RESTful APIs, version control, unit testing, system architecture, CI/CD pipelines, and modern web development technologies.
+
+Technical Skills:
+
+* Programming languages: JavaScript, TypeScript
+* Frameworks: React, Node.js
+* Technologies: RESTful APIs, GraphQL, Microservices
+* Version control: Git, SVN
+* Testing: Jest, Enzyme, Cypress
+* Continuous Integration/Continuous Deployment: Jenkins, CircleCI, [NAMA]
+* System architecture: Microservices, Event-driven, Event-sourced
+* Agile methodologies: Scrum, Kanban
+* Operating Systems: Windows, Linux, macOS
+* Cloud platforms: AWS, Azure, Google Cloud
+
+Professional Experience:
+
+Senior Software Engineer, ABC Corporation (2018-Present)
+
+* Designed and developed scalable, RESTful APIs for multiple microservices using Node.js, Express.js, and GraphQL
+* Led the implementation of CI/CD pipelines using [NAMA], CircleCI, and [NAMA], resulting in 30% reduction in deployment time
+* Collaborated with cross-functional teams to implement system architecture and design patterns, ensuring maintainability and scalability
+* Mentored junior engineers in coding standards, testing, and best practices
+* Achieved a 3.0 rating in internal coding competitions, showcasing expertise in coding standards and coding challenges
+
+Software Engineer, DEF Startups ([TELEPON])
+
+* Developed multiple web applications using React, Redux, and Webpack
+* Implemented unit testing and integration testing using Jest and Enzyme
+* Collaborated with designers to implement UI/UX improvements, resulting in 25% increase in user engagement
+* Participated in code reviews, ensuring adherence to coding standards and best practices
+* Contributed to the development of system architecture and design patterns, ensuring maintainability and scalability
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University ([TELEPON])
+
+Achievements:
+
+* 3.0 rating in internal coding competitions
+* Winner of ABC Corporation's Hackathon (2019)
+* Featured speaker at DEF Startups' Tech Talk (2017)
+* Published multiple articles on software engineering best practices on Medium
+
+Certifications:
+
+* Certified Scrum Master (CSM), [NAMA]
+* Certified [NAMA] (OCPJP), Oracle Corporation
+
+Remote Work Experience:
+Proven ability to thrive in a remote environment, with experience working with distributed teams and collaborating using tools like Slack, Zoom, and Trello.
+
+References:
+Available upon request.

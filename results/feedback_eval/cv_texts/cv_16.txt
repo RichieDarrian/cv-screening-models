@@ -1,0 +1,55 @@
+Posisi: Data Scientist
+
+[NAMA]
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+
+Summary:
+Highly motivated and detail-oriented Data Scientist with extensive experience in applying statistical and machine learning techniques to extract insights from complex data sets. Skilled in Python, statistics, and probability, with a strong background in Natural Language Processing (NLP) and data visualization.
+
+Technical Skills:
+
+* Programming Languages: Python (NumPy, [NAMA], [NAMA], Scikit-learn, TensorFlow), R
+* Statistics and Probability: Hypothesis testing, confidence intervals, Bayesian inference, [NAMA] chains
+* NLP: Text preprocessing, tokenization, sentiment analysis, topic modeling (Latent Dirichlet Allocation)
+* Data Visualization: [NAMA], Seaborn, Bokeh, Tableau
+* Machine Learning: Supervised and unsupervised learning, linear regression, decision trees, clustering
+* Database Management: MySQL, PostgreSQL
+
+Professional Experience:
+
+Data Scientist, ABC Analytics (2018-Present)
+
+* Worked with clients to extract insights from large datasets using statistical and machine learning techniques
+* Developed and implemented NLP models for text classification and sentiment analysis
+* Created interactive dashboards using Tableau for data visualization and storytelling
+* Collaborated with cross-functional teams to integrate data science insights into business decisions
+
+Research Assistant, XYZ University ([TELEPON])
+
+* Conducted research in machine learning and NLP, publishing papers in top-tier conferences
+* Developed and taught courses on data science and statistics for undergraduate students
+* Collaborated with faculty members on research projects, applying statistical and machine learning techniques to real-world problems
+
+Education:
+
+* Ph.D. in Statistics, XYZ University (2015)
+* M.S. in Statistics, ABC University (2012)
+* B.S. in Mathematics, DEF University (2010)
+
+Certifications:
+
+* Certified Data Scientist, Data Science Council of America (2019)
+* Certified Analytics Professional, Institute for Operations Research and the Management Sciences (2018)
+
+Projects:
+
+* Text Classification using Deep Learning: Developed a deep learning model for text classification using TensorFlow and [NAMA], achieving an accuracy of 95%.
+* Topic Modeling for Financial News: Applied Latent Dirichlet Allocation to financial news articles, extracting topics and analyzing their evolution over time.
+* Predicting Customer Churn: Built a predictive model using logistic regression and decision trees to predict customer churn, resulting in a 20% reduction in churn rate.
+
+References:
+Available upon request.

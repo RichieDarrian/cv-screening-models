@@ -1,0 +1,56 @@
+Posisi: UI Engineer
+
+Name: [NAMA]
+Title: UI Engineer
+LinkedIn: [URL]
+Phone: [TELEPON]
+Email: [EMAIL]
+
+Summary:
+Highly skilled UI Engineer with 8+ years of experience in designing and developing user-centered experiences. Proficient in web technologies, with a passion for crafting intuitive and visually appealing interfaces. Proven track record of delivering high-quality products with cross-functional teams.
+
+Technical Skills:
+
+* Front-end development: [NAMA], CSS3, JavaScript, React, Angular, Vue.js
+* UI/UX design: Sketch, Figma, Adobe XD, InVision
+* Version control: Git, SVN
+* Agile methodologies: Scrum, Kanban
+* Operating Systems: Windows, macOS, Linux
+* Familiarity with cloud platforms: AWS, [NAMA], Microsoft Azure
+
+Professional Experience:
+
+UI Engineer, XYZ Corporation (2018-Present)
+
+* Designed and developed multiple web applications, including a responsive e-commerce platform and a mobile-first chatbot
+* Collaborated with cross-functional teams to prioritize features and implement design solutions
+* Participated in code reviews, ensuring high-quality code and adhering to coding standards
+* Implemented accessibility features, including ARIA attributes and semantic HTML, to ensure compliance with WCAG 2.1
+
+Senior [NAMA], ABC Agency ([TELEPON])
+
+* Led the design of a responsive website for a Fortune 500 company, resulting in a 25% increase in conversions
+* Conducted user research and usability testing to inform design decisions
+* Developed and maintained design systems, including style guides and component libraries
+* Mentored junior designers and provided guidance on design principles and best practices
+
+Education:
+
+* Bachelor of Fine Arts in Graphic Design, [University Name] ([TELEPON])
+
+Achievements:
+
+* Recipient of the 2020 UI Engineer of the Year award at XYZ Corporation
+* Published article on "Accessibility in UI Design" in the 2020 Design Systems Conference
+* Featured speaker at the 2019 UX Design Conference, presenting on "Designing for Inclusive User Experiences"
+
+Projects:
+
+* Accessible Design System: Developed a customizable design system with accessibility features, including high contrast mode and screen reader support. (GitHub repository: [[URL]
+* Responsive E-commerce Platform: Designed and developed a responsive e-commerce platform with a mobile-first approach, resulting in a 30% increase in mobile sales. (GitHub repository: [[URL]
+* [NAMA]: Developed a mobile-first chatbot interface with natural language processing, resulting in a 25% increase in customer engagement. (GitHub repository: [[URL]
+
+Certifications:
+
+* Certified Scrum Master (CSM)
+* Certified UX Designer (CUXD)

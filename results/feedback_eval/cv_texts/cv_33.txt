@@ -1,0 +1,54 @@
+Posisi: Data Scientist
+
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+* GitHub: [URL]
+
+Objective:
+To leverage my analytical mindset and passion for data-driven insights to secure a Data Scientist role in a dynamic organization where I can contribute to driving business growth through data-driven decision-making.
+
+Skills:
+
+* Programming languages: Python, R, SQL
+* Machine Learning: Linear Regression, Decision Trees, Random Forest, Neural Networks
+* Data Preprocessing: Data Cleaning, Feature Engineering, Data Visualization
+* Statistical Analysis: Hypothesis Testing, Confidence Intervals, Regression Analysis
+* Data Visualization: Tableau, Power BI, [NAMA], Seaborn
+* Operating Systems: Windows, Linux, macOS
+* Familiarity with cloud platforms: AWS, [NAMA], Azure
+
+Experience:
+
+* Junior Data Analyst, ABC Consulting ([TELEPON])
+	+ Worked on multiple projects involving data analysis, visualization, and interpretation
+	+ Developed skills in Python, R, and SQL for data manipulation and analysis
+	+ Collaborated with cross-functional teams to create data-driven insights and recommendations
+	+ Opportunities for improvement: Improve proficiency in machine learning algorithms and develop expertise in deep learning techniques.
+* Data Science Intern, DEF Inc. (Summer 2019)
+	+ Assisted in data collection, cleaning, and preprocessing for various projects
+	+ Contributed to the development of predictive models using [NAMA] and R
+	+ Presented findings and insights to senior management
+	+ Opportunities for improvement: Improve presentation skills and develop expertise in storytelling with data.
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University ([TELEPON])
+	+ Coursework: Data Structures, Algorithms, Computer Systems, Database Management Systems
+	+ Project: Developed a recommendation system using collaborative filtering and matrix factorization
+	+ Opportunities for improvement: Develop a deeper understanding of statistics and probability.
+
+Work Environment Preference:
+
+* Hybrid: I prefer a hybrid work environment that allows me to collaborate with colleagues in-person while also having flexibility to work remotely.
+
+Experience Level:
+
+* Intermediate: I have 1-3 years of experience in data analysis and science, and I'm eager to take on more complex projects and responsibilities.
+
+References:
+Available upon request.
+
+Note that this is a constructive resume, highlighting areas for improvement and opportunities for growth. It showcases [NAMA]'s skills, experience, and education, while also demonstrating his willingness to learn and improve.

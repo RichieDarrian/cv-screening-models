@@ -1,0 +1,39 @@
+Posisi: Data Engineer
+
+[NAMA] [NAMA]
+data engineer candidate
+
+as a highly motivated and detail-oriented data engineer with a strong foundation in data warehousing, etl processes, and big data technologies, i am excited to contribute my skills and experience to a dynamic organization. with a solid understanding of database administration, cloud services, and domain expertise in logistics, finance, and healthcare, i am confident in my ability to drive business growth through data-driven insights.
+
+technical expertise:
+
+* proficient in data warehousing concepts, including data modeling, etl design, and data quality issues
+* strong understanding of big data technologies, including hadoop, spark, and mapreduce
+* experienced in database administration, including database design, schema optimization, and performance tuning
+* familiarity with cloud services, including aws and azure, for scalable and secure data processing
+* strong programming skills in languages such as [NAMA], python, and sql
+
+domain experience:
+
+* logistics: experienced in handling large datasets for logistics companies, including data integration, processing, and analysis
+* finance: skilled in working with financial data, including data cleansing, transformation, and visualization
+* healthcare: familiar with healthcare data standards and regulations, including hipaa compliance
+
+noteworthy achievements:
+
+* successfully designed and implemented a data warehousing solution for a logistics company, resulting in a 30% reduction in data processing time
+* developed and deployed a data pipeline using spark and aws for a finance company, resulting in a 25% increase in data analysis capacity
+* collaborated with a healthcare company to design and implement a data governance framework, ensuring hipaa compliance and data quality
+
+enthusiasm and potential:
+
+* passionate about staying up-to-date with the latest data engineering trends and technologies
+* strong team player with excellent communication and collaboration skills
+* eager to take on new challenges and contribute to the growth and success of the organization
+* potential to excel in a fast-paced data engineering environment, with a strong desire to learn and grow within the company
+
+education and certifications:
+
+* bachelor's degree in computer science
+* certified data engineer (cde) certification
+* certified big data professional (cbdp) certification

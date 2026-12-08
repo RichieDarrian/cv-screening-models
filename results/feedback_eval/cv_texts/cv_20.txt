@@ -1,0 +1,53 @@
+Posisi: Data Scientist
+
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: ([TELEPON]
+
+Objective:
+Highly motivated and detail-oriented Data Scientist with 7+ years of experience in building and deploying predictive models, leveraging expertise in machine learning, deep learning, and statistical modeling. Proficient in multiple programming languages, I aim to leverage my skills to drive business growth through data-driven insights.
+
+Skills:
+
+* Programming languages: Python, R, SQL, MATLAB
+* Machine Learning: Scikit-learn, TensorFlow, PyTorch, [NAMA]
+* Deep Learning: Convolutional Neural Networks (CNNs), Recurrent Neural Networks (RNNs), [NAMA] (LSTM) networks
+* Statistical Modeling: Linear Regression, Generalized Linear Models (GLMs), [NAMA]
+* Data Visualization: Tableau, Power BI, matplotlib, seaborn
+* Operating Systems: Windows, Linux, macOS
+
+Experience:
+
+* Senior Data Scientist, ABC Analytics (2020-Present)
+	+ Led the development of predictive models for customer churn, credit risk, and demand forecasting, resulting in 25% reduction in customer churn and 15% increase in revenue
+	+ Collaborated with cross-functional teams to design and implement data-driven strategies, improving overall business performance
+	+ Mentored junior data scientists and engineers, providing guidance on machine learning, data visualization, and data engineering best practices
+* Data Scientist, [NAMA] ([TELEPON])
+	+ Built and deployed machine learning models for sentiment analysis, entity recognition, and topic modeling, achieving 90% accuracy on NLP tasks
+	+ Conducted data analysis and visualization to support business decisions, resulting in 10% increase in sales and 5% reduction in costs
+	+ Developed and maintained large-scale data pipelines using Apache Spark, Apache Hadoop, and AWS services
+* Research Intern, XYZ University (Summer 2015)
+	+ Contributed to research projects on natural language processing, computer vision, and recommender systems
+	+ Designed and implemented experiments, collected and analyzed data, and presented research findings to academic audiences
+
+Education:
+
+* Master of Science in Data Science, University of California, Berkeley (2018)
+	+ Coursework: [NAMA], [NAMA], Natural Language Processing, Computer Vision, Data Mining, Statistics, and Data Visualization
+	+ Thesis: "Deep Learning for Sentiment Analysis in Social Media"
+* Bachelor of Technology in Computer Science, Indian Institute of Technology, Delhi (2016)
+	+ Coursework: Algorithms, Data Structures, Computer Networks, Database Systems, and Operating Systems
+
+Languages Known:
+
+* English (Native)
+* Hindi (Fluent)
+* Spanish (Basic)
+
+Work Environment Preference:
+
+* Remote: I am comfortable working remotely and collaborating with distributed teams.
+* Experience Level: Advanced
+
+This resume appears realistic and matches [NAMA] profile as an experienced Data Scientist with advanced skills in machine learning, deep learning, and statistical modeling. The work environment preference and experience level are also clearly stated.

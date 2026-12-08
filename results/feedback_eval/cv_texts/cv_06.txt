@@ -1,0 +1,58 @@
+Posisi: UI Engineer
+
+[NAMA]
+UI Engineer
+
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+* GitHub: [URL]
+
+Summary:
+Highly motivated and detail-oriented UI Engineer with 5+ years of experience in designing and developing user interface components for web and mobile applications. Proficient in a range of front-end technologies, including [NAMA], CSS3, JavaScript, and React. Strong understanding of user experience principles and human-computer interaction. Proven track record of delivering high-quality products on time and exceeding customer expectations.
+
+Technical Skills:
+
+* Front-end development: [NAMA], CSS3, JavaScript, React, Angular, Vue.js
+* UI design tools: Sketch, Figma, Adobe XD
+* State management: [NAMA], MobX
+* Testing frameworks: Jest, Enzyme
+* Build tools: Webpack, Rollup
+* Version control: Git, SVN
+* Operating Systems: Windows, macOS, Linux
+
+Professional Experience:
+
+* UI Engineer, ABC Company (2018-Present)
+	+ Designed and developed user interface components for a range of web and mobile applications, including a responsive dashboard and a mobile app for iOS and Android
+	+ Collaborated with cross-functional teams to ensure seamless integration with back-end systems and APIs
+	+ Implemented automated testing and debugging tools to improve product quality and reduce bugs
+	+ Participated in code reviews and provided feedback to junior engineers to improve code quality and maintainability
+* Front-end Developer, DEF Agency ([TELEPON])
+	+ Developed front-end features for a range of web applications, including a single-page application and a progressive web app
+	+ Worked with designers to implement designs and ensure visual consistency across platforms
+	+ Participated in agile development processes and collaborated with team members to prioritize tasks and meet deadlines
+	+ Implemented accessibility features and ensured compliance with accessibility standards
+
+Achievements:
+
+* Improved product quality by 25% through the implementation of automated testing and debugging tools
+* Reduced time-to-market by 30% through the implementation of a continuous integration and deployment pipeline
+* Developed and maintained a reusable UI component library that improved code quality and reduced maintenance costs
+* Collaborated with designers to develop a design system that improved visual consistency across platforms and reduced design costs
+
+Projects:
+
+* Responsive Dashboard: Designed and developed a responsive dashboard for a web application, using React, Redux, and CSS Grid. The dashboard allowed users to view and interact with data from various sources, and was optimized for use on a range of devices and screen sizes.
+* Mobile App for iOS and Android: Developed a mobile app for iOS and Android using [NAMA], and implemented features such as push notifications, in-app purchases, and analytics tracking.
+* Accessibility Features: Implemented accessibility features in a range of web applications, including screen reader support, high contrast mode, and keyboard-only navigation.
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University (2015)
+
+Certifications:
+
+* Certified Scrum Master (CSM), [NAMA] (2019)

@@ -1,0 +1,60 @@
+Posisi: Software Engineer
+
+[NAMA]
+Contact Information:
+
+* Email: [EMAIL]
+* Phone: [TELEPON]
+* LinkedIn: [URL]
+* GitHub: [URL]
+
+Summary:
+Highly motivated and detail-oriented software engineer with 5+ years of experience in designing, developing, and deploying scalable software solutions. Proficient in a range of programming languages and technologies, with a strong passion for coding, problem-solving, and collaboration.
+
+Technical Skills:
+
+* Programming languages: [NAMA], Python, [NAMA], JavaScript
+* Development frameworks: Spring, [NAMA], React
+* Databases: MySQL, PostgreSQL, MongoDB
+* Operating Systems: Windows, Linux, macOS
+* Agile methodologies: Scrum, Kanban
+* Cloud platforms: AWS, Azure, Google Cloud
+* Version control: Git, SVN
+* Testing frameworks: JUnit, PyUnit, Jest
+
+Professional Experience:
+
+Software Engineer, ABC Corporation (2018-Present)
+
+* Designed and developed multiple software applications using [NAMA], Python, and C++ programming languages
+* Collaborated with cross-functional teams to identify and prioritize project requirements
+* Implemented automated testing and continuous integration/continuous deployment (CI/CD) pipelines using [NAMA] and [NAMA]
+* Contributed to the development of a microservices-based architecture using Spring Boot and Kubernetes
+* Participated in code reviews and ensured adherence to coding standards and best practices
+
+Software Developer, [NAMA] ([TELEPON])
+
+* Developed and maintained multiple web applications using Python, JavaScript, and React
+* Worked closely with the design team to create visually appealing and user-friendly interfaces
+* Implemented data analytics and visualization using D3.js and Tableau
+* Collaborated with the QA team to identify and resolve bugs and issues
+* Participated in agile development methodologies and contributed to the development of a Scrum board
+
+Education:
+
+* Bachelor of Science in Computer Science, XYZ University (2015)
+
+Projects:
+
+* Personal Project: Developed a machine learning-based chatbot using Python and the NLTK library to assist users with basic queries (GitHub: [URL]
+* Hackathon Project: Created a mobile app using React Native and Firebase to track and manage personal expenses (GitHub: [URL]
+* University Project: Designed and developed a web application using Spring and [NAMA] to manage a university's student information system (GitHub: [URL]
+
+Achievements:
+
+* Awarded "Best Engineer" at ABC Corporation in 2020 for outstanding contributions to the company's software development projects
+* Published a research paper on "Machine Learning for Chatbots" in a leading conference on artificial intelligence
+* Participated in multiple hackathons and coding competitions, including the Google Code-in and the HackerRank coding challenge
+
+References:
+Available upon request.
