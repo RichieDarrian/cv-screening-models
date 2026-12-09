@@ -79,6 +79,7 @@ class SearchResult:
     cv_mean: float
     cv_std: float
     seconds: float
+    fold_scores: list = field(default_factory=list)  # macro F1 of the best setting on each CV fold
     calibration: dict = field(default_factory=dict)
     model: Pipeline | None = None
 
@@ -118,6 +119,7 @@ def run_search(
         cv_mean=float(search.cv_results_["mean_test_score"][i]),
         cv_std=float(search.cv_results_["std_test_score"][i]),
         seconds=time.time() - t0,
+        fold_scores=[float(search.cv_results_[f"split{k}_test_score"][i]) for k in range(CV_FOLDS)],
     )
 
 

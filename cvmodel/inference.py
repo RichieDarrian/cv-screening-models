@@ -19,7 +19,7 @@ from .term_review import SENSE_CHECK
 from .embedding import SbertEmbedder, cosine_rows
 from .explain import ShapModule
 from .features import columns_for
-from .preprocessing import preprocess_single, tfidf_text
+from .preprocessing import display_term, preprocess_single, tfidf_text
 
 
 class CVAnalyzer:
@@ -88,13 +88,14 @@ class CVAnalyzer:
         present = local["present_terms"] - wrong_sense
         missing = [s["term"] for s in self.standards.get(role, []) if s["term"] not in present]
 
+        show = lambda items: [{**d, "term": display_term(d["term"])} for d in items]   # "cplusplus" -> "C++"
         out = {
             "probability_select": proba,                                    # F3
             "label": "select" if proba >= 0.5 else "reject",
             "sbert_similarity": sim,                                        # F4
-            "shap_up": local["up"], "shap_down": local["down"],             # F6
-            "missing_keywords": missing,                                    # F5 (kata kunci kurang)
-            "industry_standard": self.standards.get(role, []),
+            "shap_up": show(local["up"]), "shap_down": show(local["down"]),             # F6
+            "missing_keywords": [display_term(t) for t in missing],                                    # F5 (kata kunci kurang)
+            "industry_standard": show(self.standards.get(role, [])),
             "limited_data": bool(info["limited_data"]),                     # F2 / skenario 7
             "resume_anon": pre["resume_anon"],                              # for the LLM module (anonymised)
         }
