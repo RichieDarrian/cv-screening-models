@@ -119,23 +119,27 @@ Open `01_training_models.ipynb` and run all cells.
 - `QUICK_MODE = False` is the full experiment in the report. The RF and XGBoost searches take a few hours on a
   laptop CPU. Anonymisation and SBERT embeddings are cached in `cache/`, so a re-run after a crash is faster.
 
-The report's numbers came from the same protocol split into scripts: run the notebook once to build `cache/`,
-then `py run_full.py` (saves each model to `results/` and resumes if interrupted) and `py eval_full.py`.
-Random seed 42 everywhere.
+The fitted searches are saved in `results/`. With `REUSE_SEARCH = True` the notebook loads them instead of
+searching again, so a full run takes about 10 minutes. Random seed 42 everywhere.
 
 ## Results on the test set (534 CVs)
 
 | Model | Macro F1 CV (5-fold) | Macro F1 test | ROC-AUC test |
 |---|---|---|---|
-| Logistic Regression, R1 (final) | 0.676 ± 0.024 | 0.659 | 0.757 |
-| Logistic Regression, R2 | 0.675 ± 0.027 | 0.660 | 0.758 |
-| Linear SVM, R1 | 0.671 ± 0.024 | 0.654 | 0.752 |
-| Random Forest, R1 | 0.686 ± 0.019 | 0.643 | 0.756 |
-| XGBoost, R1 | 0.687 ± 0.021 | 0.644 | 0.767 |
+| Logistic Regression, R1 (final) | 0.638 ± 0.029 | 0.631 | 0.728 |
+| Logistic Regression, R2 | 0.638 ± 0.033 | 0.632 | 0.732 |
+| Linear SVM, R1 | 0.640 ± 0.026 | 0.595 | 0.718 |
+| Random Forest, R1 | 0.657 ± 0.034 | 0.620 | 0.720 |
+| XGBoost, R1 | 0.669 ± 0.005 | 0.612 | 0.735 |
 
-- RQ1: no model differs significantly from LR (McNemar p = 1.00, 0.33, 0.60).
-- RQ2: adding SBERT similarity (R2) does not help (p = 0.72), so the dashboard uses R1 and shows the SBERT
+- Model choice: the simplest model that is not significantly worse than the best CV score (corrected resampled
+  t-test on the 5 CV folds, training data only). LR vs XGBoost gives p = 0.24, so LR is used.
+- RQ1: on the test set no model differs significantly from LR either (McNemar p = 0.09, 0.79, 0.47).
+- RQ2: adding SBERT similarity (R2) does not help (p = 1.00), so the dashboard uses R1 and shows the SBERT
   similarity separately (F4).
+- The model input drops the generator's template text (section headings, persona paragraphs, notes about the
+  resume, placeholders), and anonymisation no longer masks tools such as Java or Docker as names. Both lowered
+  the scores compared with the first run (test macro F1 0.659), because part of that signal was template text.
 - Analysing one CV takes about 0.4 seconds on 2 CPU cores (preprocessing, SBERT, prediction and SHAP).
 
 ## Data decisions

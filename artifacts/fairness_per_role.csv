@@ -1,0 +1,23 @@
+role,n_test,macro_f1,accuracy,limited_data,n_train
+content writer,1,0.0,0.0,True,4
+machine learning engineer,1,0.0,0.0,True,12
+ui/ux designer,1,0.0,0.0,True,6
+cybersecurity specialist,2,0.3333333333333333,0.5,True,7
+mobile app developer,2,0.3333333333333333,0.5,True,5
+database administrator,4,0.3333333333333333,0.5,True,5
+system administrator,2,0.3333333333333333,0.5,True,3
+cloud architect,2,0.3333333333333333,0.5,True,6
+digital marketing specialist,4,0.42857142857142855,0.75,True,10
+product manager,83,0.4849290780141844,0.4939759036144578,False,351
+network engineer,1,0.5,1.0,True,15
+devops engineer,1,0.5,1.0,True,15
+software engineer,104,0.5554165363361485,0.6057692307692307,False,336
+data engineer,71,0.5872093023255813,0.6056338028169014,False,340
+ui engineer,68,0.6021668472372698,0.6029411764705882,False,211
+ai engineer,3,0.6666666666666666,0.6666666666666666,True,10
+project manager,8,0.6666666666666667,0.75,False,47
+data scientist,102,0.6964285714285714,0.7058823529411765,False,399
+data analyst,38,0.8848484848484849,0.9473684210526315,False,131
+ui designer,26,0.8916666666666666,0.9230769230769231,False,120
+human resources specialist,2,1.0,1.0,True,10
+software developer,8,1.0,1.0,False,58
