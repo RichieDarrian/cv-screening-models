@@ -57,3 +57,18 @@ def test_rules_and_findings():
                 "job_match": {"similarity": 0.6, "missing_terms": ["power bi"]}}
     ids = [f.id for f in build_findings(analysis, r, "Data Analyst")]
     assert ids == ["K1", "K2", "B1", "B2", "C1", "V1", "A1", "A2", "L1"]
+
+
+def test_industry_standard_terms_do_not_repeat_each_other():
+    from cvmodel.explain import overlaps
+    assert overlaps("ai models", ["ai"]) and overlaps("ai", ["ai models"])
+    assert overlaps("model", ["models"])
+    assert not overlaps("data quality", ["data pipeline"])
+
+
+def test_specific_bigram_replaces_its_word_when_close():
+    from cvmodel.explain import select_terms
+    cand = [("a", "incident", 1.0), ("b", "incident response", 0.9), ("c", "security", 0.5), ("d", "deploying incident", 0.85)]
+    assert select_terms(cand, 3) == ["b", "c"]
+    cand = [("a", "ai", 1.0), ("b", "ai models", 0.5), ("c", "networks", 0.4)]
+    assert select_terms(cand, 2) == ["a", "c"]
