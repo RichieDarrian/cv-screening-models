@@ -1,12 +1,12 @@
 # Tinjauan Inkremen 2
 
-Tinjauan internal oleh tim (subbab 3.3.10, Tabel 3.10). Inkremen 2 lanjut ke Inkremen 3 hanya bila ketiga
+Tinjauan internal oleh tim. Inkremen 2 lanjut ke Inkremen 3 hanya bila ketiga
 kriteria terpenuhi.
 
 | Kriteria | Batas | Sumber batas |
 |---|---|---|
-| Tingkat keterlacakan (Persamaan 2.22) | minimal 90% | ditetapkan tim |
-| Cohen's kappa dua penilai (Persamaan 2.25) | minimal 0,61 | kesepakatan substansial (Landis & Koch, 1977) |
+| Tingkat keterlacakan (faithfulness rate) | minimal 90% | ditetapkan tim |
+| Cohen's kappa dua penilai | minimal 0,61 | kesepakatan substansial (Landis & Koch, 1977) |
 | Proporsi butir yang benar sesuai isi CV | minimal 80% | ditetapkan tim |
 
 ## Langkah
@@ -37,9 +37,9 @@ kriteria terpenuhi.
    py review_feedback.py --resolved
    ```
 
-5. Salin hasil `review_summary.json` ke log iterasi di bawah dan ke subbab 4.2 laporan.
+5. Salin hasil `review_summary.json` ke log iterasi di bawah dan ke bagian hasil di laporan.
 
-## Log iterasi (Tabel 3.11)
+## Log iterasi
 
 | Inkremen/iterasi | Tanggal | Artefak yang ditinjau | Peninjau dan cara tinjauan | Temuan | Keputusan |
 |---|---|---|---|---|---|

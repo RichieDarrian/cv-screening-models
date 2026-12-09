@@ -10,7 +10,7 @@ results/feedback_eval/llm_runs/, so only the failed ones are sent again.
 Steps
 1. Rebuild the test split exactly as eval_full.py (seed 42) and draw 40 CVs, 20 select and 20 reject.
 2. Run the full pipeline (model, SHAP, rule checks, LLM) on each CV.
-3. Faithfulness rate (Persamaan 2.22) over all items the LLM returned, before untraceable items are dropped.
+3. Faithfulness rate (Persamaan 2.23) over all items the LLM returned, before untraceable items are dropped.
 4. Write the shown items to two identical rating sheets, one per rater, plus the CV texts to check against.
 
 Output in results/feedback_eval/:

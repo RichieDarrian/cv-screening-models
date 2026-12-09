@@ -1,0 +1,7 @@
+# Everything in requirements.txt plus what the notebook, the evaluation scripts and the tests need.
+# Install with:  py -m pip install -r requirements-dev.txt
+-r requirements.txt
+ipykernel==7.4.0
+jupyter
+openpyxl==3.1.5      # rating sheets of eval_feedback.py
+pytest==9.1.1

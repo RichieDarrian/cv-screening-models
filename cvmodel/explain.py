@@ -28,6 +28,53 @@ def _bases(clf):
     return [clf]
 
 
+
+def _words(term: str) -> set:
+    # singular form so that "model" and "models" count as the same word
+    return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in term.split()}
+
+
+def overlaps(term: str, chosen) -> bool:
+    """True if `term` and a chosen term are one inside the other, word by word ("ai" and "ai models",
+    "model" and "models")."""
+    w = _words(term)
+    return any(w <= _words(c) or _words(c) <= w for c in chosen)
+
+
+# a bigram replaces the word it contains when its mean SHAP is at least this share of the word's
+BIGRAM_KEEP_RATIO = 0.8
+
+
+def select_terms(candidates, top_k, ratio=BIGRAM_KEEP_RATIO):
+    """Pick up to `top_k` non-overlapping terms from `candidates` = [(key, term, score)] sorted by score.
+
+    A term that overlaps an earlier pick (see overlaps) is skipped, with one exception: a longer term that
+    contains the earlier pick replaces it when its score is at least `ratio` times the pick's score, because
+    the longer term is the more specific advice ("incident response" instead of "incident").
+    Returns the chosen keys, highest score first."""
+    slots = []        # [key, term, score]
+    covered = {}      # every term seen in a slot -> slot index
+    for key, term, score in candidates:
+        hits = {j for t, j in covered.items() if overlaps(term, [t])}
+        if not hits:
+            if len(slots) == top_k:
+                break
+            covered[term] = len(slots)
+            slots.append([key, term, score])
+            continue
+        if len(hits) == 1:
+            j = hits.pop()
+            cur = slots[j]
+            if _words(cur[1]) < _words(term) and score >= ratio * cur[2]:
+                slots[j] = [key, term, score]
+                covered[term] = j
+    return [k for k, _, _ in sorted(slots, key=lambda x: -x[2])]
+
+
+def _distinct(indices, terms, scores, top_k):
+    """Local explanation: same rule as the industry standards (select_terms)."""
+    return select_terms([(j, str(terms[j]), abs(float(scores[j]))) for j in indices], top_k)
+
 class ShapModule:
     """ModulSHAP in the class diagram: explains ModelKlasifikasi."""
 
@@ -93,6 +140,10 @@ class ShapModule:
         In the other CVs the word is treated as absent: its SHAP value is not counted and it does not count
         towards the document share.
 
+        A word and a bigram that contains it are not both listed (select_terms): the bigram takes the word's place
+        when its mean SHAP is at least 80% of the word's ("incident response" instead of "incident"), otherwise
+        the word stays and the next eligible term fills the list.
+
         Returns ({role: [{term, mean_shap, doc_share}, ...top_k]}, long DataFrame).
         """
         sel = np.asarray(y) == 1
@@ -127,14 +178,15 @@ class ShapModule:
         terms = self.terms[self.tfidf_mask]
         if exclude_terms:
             ex = set(exclude_terms)
-            # a bigram is excluded too if any of its words is excluded
-            eligible &= ~np.array([any(w in ex for w in t.split()) for t in terms])[None, :]
+            # a bigram is excluded when it is listed itself or any of its words is excluded
+            eligible &= ~np.array([t in ex or any(w in ex for w in t.split()) for t in terms])[None, :]
         standards, rows = {}, []
         for r, i in idx.items():
             score = np.where(eligible[i], means[i], -np.inf)
             order = np.argsort(-score)
-            top = [(str(terms[j]), float(means[i, j]), float(share[i, j]))
-                   for j in order[:top_k] if np.isfinite(score[j]) and means[i, j] > 0]
+            cand = [(j, str(terms[j]), float(means[i, j])) for j in order
+                    if np.isfinite(score[j]) and means[i, j] > 0]
+            top = [(str(terms[j]), float(means[i, j]), float(share[i, j])) for j in select_terms(cand, top_k)]
             standards[r] = [{"term": t, "mean_shap": v, "doc_share": d} for t, v, d in top]
             rows += [{"role": r, "rank": k + 1, "term": t, "mean_shap": v, "doc_share": d, "n_select": int(counts[i])}
                      for k, (t, v, d) in enumerate(top)]
@@ -149,10 +201,12 @@ class ShapModule:
         present = self.tfidf_mask & (x > 0)
         if exclude_terms:
             ex = set(exclude_terms)
-            present &= ~np.array([any(w in ex for w in t.split()) for t in self.terms])
+            present &= ~np.array([t in ex or any(w in ex for w in t.split()) for t in self.terms])
         cand = np.where(present)[0]
         order = cand[np.argsort(-sv[cand])]
-        up = [{"term": str(self.terms[j]), "shap": float(sv[j])} for j in order[:top_k] if sv[j] > 0]
-        down = [{"term": str(self.terms[j]), "shap": float(sv[j])} for j in order[::-1][:top_k] if sv[j] < 0]
+        up = _distinct([j for j in order if sv[j] > 0], self.terms, sv, top_k)
+        down = _distinct([j for j in order[::-1] if sv[j] < 0], self.terms, sv, top_k)
+        up = [{"term": str(self.terms[j]), "shap": float(sv[j])} for j in up]
+        down = [{"term": str(self.terms[j]), "shap": float(sv[j])} for j in down]
         other = {self.feature_names[j]: float(sv[j]) for j in np.where(~self.tfidf_mask)[0] if x[j] != 0}
         return {"up": up, "down": down, "non_text": other, "present_terms": {str(t) for t in self.terms[self.tfidf_mask & (x > 0)]}}

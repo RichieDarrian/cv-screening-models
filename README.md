@@ -7,28 +7,28 @@ AoL Software Engineering, Kelompok 9 (LA09), BINUS University.
 - **Increment 2**: rule checks on the CV, structured findings, LLM feedback with a traceability check, and the
   evaluation kit (faithfulness rate, two-rater correctness with Cohen's kappa).
 - **Increment 3**: the Streamlit dashboard CVCheck (F1-F8), PDF report, black-box test sheet and UAT scoring.
-Section numbers (3.3.x, Tabel 4.x, Persamaan x.y) refer to the group report.
 
 ## Repository layout
 
 ```
 cvmodel/                    the package
-  preprocessing.py          3.3.2: cleaning, non-CV filter, templated-reason filter, role normalisation,
-                            anonymisation (regex, spaCy, names from the CV header), TF-IDF text
+  preprocessing.py          cleaning, non-CV filter, templated-reason filter, role normalisation,
+                            anonymisation (regex, spaCy checked against a name lexicon, names from the CV header),
+                            template cleaning, TF-IDF text
   embedding.py              SBERT all-MiniLM-L6-v2, 254-token chunks + mean pooling, cosine similarity
-  features.py               R1 = TF-IDF + one-hot position, R2 = R1 + SBERT similarity (Persamaan 3.1)
-  training.py               LR / Linear SVM / RF / XGBoost, search spaces (Tabel 3.6), Brier-based calibration
+  features.py               R1 = TF-IDF + one-hot position, R2 = R1 + SBERT similarity
+  training.py               LR / Linear SVM / RF / XGBoost, search spaces, Brier-based calibration
   evaluation.py             macro F1 and supporting metrics, McNemar, macro F1 per position
-  explain.py                SHAP: industry standards per position (Persamaan 3.2) and local explanations
-  term_review.py            words removed from advice after review (Tabel 4.12) and the "excel" sense check
+  explain.py                SHAP: industry standards per position (mean SHAP over selected CVs) and local explanations
+  term_review.py            words removed from advice after review and the "excel" sense check
   inference.py              CVAnalyzer: loads artifacts/ and analyses one CV (F3-F6, F8)
   leaked_names.json         person names still in the TF-IDF vocabulary (removed from advice)
-  rules.py                  3.3.7: section segmentation and rule checks (empty sections, measurable results,
+  rules.py                  section segmentation and rule checks (empty sections, measurable results,
                             action verbs, ATS readability)
   findings.py               structured findings with ID, jenis, bukti, sumber
-  llm_feedback.py           LLM feedback writer, traceability filter, faithfulness rate (Persamaan 2.22)
+  llm_feedback.py           LLM feedback writer, traceability filter, faithfulness rate
   pipeline.py               analyze_cv(): model + SHAP + rules + LLM in one call
-  agreement.py              Cohen's kappa (Persamaan 2.25) and the Increment 2 review criteria
+  agreement.py              Cohen's kappa and the Increment 2 review criteria
   document.py               reads uploaded PDF/DOCX and the layout signals for the ATS check
   report.py                 PDF report (F7)
 app.py                      Streamlit dashboard CVCheck
@@ -37,41 +37,53 @@ assets/style.css            dashboard style
 eval_feedback.py            Increment 2: traceability on 40 test CVs and the rating sheets
 review_feedback.py          Increment 2: kappa, correct items and the review decision
 tests/                      pytest suite and tests/fixtures/make_fixtures.py (sample files for black-box tests)
-uat/                        UAT questionnaire and score_uat.py (SUS, Persamaan 2.23, and feedback items)
+uat/                        UAT questionnaire and score_uat.py (SUS and feedback items)
 01_training_models.ipynb    the whole experiment end to end
 run_full.py                 resumable full search (uses the cache the notebook builds)
 eval_full.py                test-set evaluation, McNemar, fairness, standards, artifacts, latency
-figures.py                  Gambar 4.1-4.5
-term_evidence.txt           evidence for the word review (Tabel 4.12)
+figures.py                  result charts for the report
+term_evidence.txt           evidence for the word review
 dataset.csv                 Resume-Screening-Dataset (AzharAli05, Hugging Face)
 all-MiniLM-L6-v2/           SBERT model, saved with sentence-transformers 6.3.0
 artifacts/                  final model and files for the dashboard
 results/                    the five trained models, final_results.json, figures
-diagrams/                   TikZ sources of Gambar 3.7 and 3.8
+diagrams/                   TikZ sources of the method and preprocessing diagrams
 docs/                       increment review notes and the black-box test sheet
 ```
 
 ## Setup (Windows)
 
 ```bat
-py -m pip install -r requirements.txt
-py -m spacy download en_core_web_sm
+py -m pip install -r requirements-dev.txt
 py -c "import nltk; nltk.download('stopwords')"
 ```
 
-`requirements.txt` pins the exact versions used in the report. Keep scikit-learn at 1.9.1: the `.joblib`
-models may not load in another version.
+- `requirements.txt` holds what the app needs and is what Streamlit Cloud installs. It includes the spaCy
+  model `en_core_web_sm` and the CPU build of PyTorch.
+- `requirements-dev.txt` adds the notebook, evaluation and test packages.
+- Both pin the exact versions used for the experiment. Keep scikit-learn at 1.9.1: the `.joblib` models may not
+  load in another version.
 
 ## Run the dashboard
 
 ```bat
 copy .streamlit\secrets.toml.example .streamlit\secrets.toml
-rem edit .streamlit\secrets.toml and fill in OPENAI_API_KEY
+rem edit .streamlit\secrets.toml and fill in your Gemini API key
 py -m streamlit run app.py
 ```
 
 Without an API key the dashboard still works: the feedback then shows the findings' own sentences.
 Uploaded CVs are processed in memory only and never written to disk.
+
+## Deploy on Streamlit Community Cloud
+
+1. Sign in at https://share.streamlit.io with the GitHub account that owns the repo.
+2. **Create app**, then **Deploy a public app from GitHub**: repository `RichieDarrian/cv-screening-models`,
+   branch `main`, main file `app.py`.
+3. **Advanced settings**: Python 3.13, and paste the three lines of `.streamlit/secrets.toml.example` into
+   **Secrets** with your own Gemini key. Never commit the key.
+4. **Deploy**. The first build installs `requirements.txt` and takes a few minutes. NLTK stopwords are
+   downloaded on the first run.
 
 ## Increment 2 evaluation
 
@@ -116,7 +128,7 @@ Hugging Face.
 Open `01_training_models.ipynb` and run all cells.
 
 - `QUICK_MODE = True` runs a small search (about 10 minutes) to check the setup.
-- `QUICK_MODE = False` is the full experiment in the report. The RF and XGBoost searches take a few hours on a
+- `QUICK_MODE = False` is the full experiment. The RF and XGBoost searches take a few hours on a
   laptop CPU. Anonymisation and SBERT embeddings are cached in `cache/`, so a re-run after a crash is faster.
 
 The fitted searches are saved in `results/`. With `REUSE_SEARCH = True` the notebook loads them instead of

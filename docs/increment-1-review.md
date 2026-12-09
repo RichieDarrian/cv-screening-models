@@ -1,7 +1,7 @@
 # Tinjauan Inkremen 1
 
-Catatan wawancara tinjauan Inkremen 1 (subbab 3.3.10, Tabel 3.10). Isi kolom masukan selama atau segera setelah
-sesi, lalu ringkas hasilnya ke subbab 4.3.2 laporan dan baris 1.1 log iterasi (Tabel 3.11).
+Catatan wawancara tinjauan Inkremen 1. Isi kolom masukan selama atau segera setelah sesi, lalu ringkas hasilnya
+ke bagian evaluasi subjektif di laporan dan ke baris 1.1 log iterasi.
 
 - Tanggal: Kamis, 17 Desember 2026, pukul 15.00 WIB
 - Narasumber: Bapak Jeffrey, dosen dari sisi model
@@ -13,11 +13,12 @@ sesi, lalu ringkas hasilnya ke subbab 4.3.2 laporan dan baris 1.1 log iterasi (T
 
 ## Materi yang disiapkan
 
-- Tabel 4.3-4.4: penyaringan data dan bukti label template (macro F1 0,503 pada baris template, 0,673 pada baris spesifik)
-- Tabel 4.6-4.8 dan Gambar 4.2: kinerja empat model dan uji McNemar
-- Tabel 4.9: perbandingan R1 dan R2 (SBERT)
-- Tabel 4.10 dan Gambar 4.4: macro F1 per posisi
-- Tabel 4.11-4.12 dan Gambar 4.5: standar industri dan kata yang dikeluarkan
+- Penyaringan data dan bukti label template (macro F1 0,501 pada baris template, 0,630 pada baris spesifik)
+- Perbaikan anonimisasi nama alat dan pembersihan teks template generator
+- Kinerja empat model, pemilihan model dengan uji t pada cross-validation, dan uji McNemar
+- Perbandingan R1 dan R2 (SBERT)
+- Macro F1 per posisi
+- Standar industri dan kata yang dikeluarkan
 - Dashboard CVCheck yang sudah berjalan, untuk demo singkat bila diminta
 
 ## Ringkasan yang dibacakan
@@ -66,7 +67,7 @@ tidak tahu bagian CV yang perlu diperbaiki.
 |---|---|---|
 | | | |
 
-## Baris log iterasi (salin ke Tabel 3.11)
+## Baris log iterasi (salin ke log iterasi di laporan)
 
 | Inkremen/iterasi | Tanggal | Artefak yang ditinjau | Peninjau dan cara tinjauan | Temuan | Keputusan |
 |---|---|---|---|---|---|

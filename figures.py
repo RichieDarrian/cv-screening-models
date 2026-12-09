@@ -16,8 +16,12 @@ from cvmodel import SEED
 from cvmodel import preprocessing as prep
 
 R, FIG = "results", "results/fig"
-RES = json.load(open(f"{R}/final_results.json"))
-M = RES["models"]
+A = "artifacts"   # written by 01_training_models.ipynb
+META = json.load(open(f"{A}/metadata.json"))
+_all = pd.read_csv(f"{A}/results_all_models.csv")
+M = {f"{r.model}_{r.rep}": r._asdict() for r in _all.itertuples()}
+RES = {"best": META["best_model"], "final_rep": META["representation"],
+       "fairness": pd.read_csv(f"{A}/fairness_per_role.csv").to_dict("records")}
 MODELS = ["LR", "LinearSVM", "RF", "XGBoost"]
 LABEL = {"LR": "LR", "LinearSVM": "Linear SVM", "RF": "RF", "XGBoost": "XGBoost"}   # same as Tabel 4.7
 
@@ -131,10 +135,10 @@ ax.text(overall, len(f) - 0.3, f" keseluruhan {num(overall)}", fontsize=11.5, co
 fig.savefig(f"{FIG}/fairness.png"); plt.close(fig)
 
 # Gambar 4.5 ------------------------------------------------------------------------------
-long = pd.read_csv(f"{R}/industry_standards.csv")
+long = pd.read_csv(f"{A}/industry_standards.csv")
 s5 = long[long.role == "data scientist"].sort_values("mean_shap", ascending=False)
 top3 = s5.term.iloc[:3].tolist()
-fig, ax = frame(5.6, f"Kata teknis seperti “{top3[0]}” paling menaikkan peluang lolos Data Scientist",
+fig, ax = frame(5.6, f"“{top3[0]}”, “{top3[1]}”, dan “{top3[2]}” paling menaikkan peluang lolos",
                 f"Rata-rata nilai SHAP pada {int(s5.n_select.iloc[0])} CV select Data Scientist di data latih (Persamaan 3.2)",
                 [("tiga kata teratas", BLUE), ("kata standar industri lainnya", GREY)], left=1.45)
 hbars(ax, s5.term.tolist(), s5.mean_shap.values, [t in top3 for t in s5.term], lambda v: num(v, 3), s5.mean_shap.max() * 1.15)

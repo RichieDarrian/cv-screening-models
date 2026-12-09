@@ -1,6 +1,6 @@
-# Lembar Black-Box Testing (Tabel 3.9)
+# Lembar Black-Box Testing
 
-Dijalankan oleh minimal lima mahasiswa di luar tim (subbab 3.3.9). Satu lembar per penguji.
+Dijalankan oleh minimal lima mahasiswa di luar tim. Satu lembar per penguji.
 
 - Nama penguji:
 - Tanggal:

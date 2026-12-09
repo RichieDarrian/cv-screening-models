@@ -1,6 +1,6 @@
 """Correctness rating of the feedback by two team members and the internal review of Increment 2.
 
-    kappa = (p_o - p_e) / (1 - p_e)                                  (Persamaan 2.25)
+    kappa = (p_o - p_e) / (1 - p_e)                                  (Persamaan 2.26)
 
 p_o is the share of items both raters judged the same, p_e the agreement expected by chance
 (sum over categories of the product of both raters' category shares).

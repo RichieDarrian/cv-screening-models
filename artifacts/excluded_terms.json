@@ -35,6 +35,18 @@
    "category": "K1",
    "reason": "placeholder tanggal (“20XX-20XX”)"
   },
+  "accuracy collaborated": {
+   "category": "K3",
+   "reason": "akhir satu kalimat dan awal kalimat berikutnya"
+  },
+  "analysis business": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "assisted planning": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "based": {
    "category": "K3",
    "reason": "potongan “cloud-based”"
@@ -55,9 +67,21 @@
    "category": "K2",
    "reason": "“to bring my …” (93% select)"
   },
+  "campaigns drive": {
+   "category": "K3",
+   "reason": "akhir satu kalimat dan awal kalimat berikutnya"
+  },
+  "clients ensuring": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "com": {
    "category": "K1",
    "reason": "sisa alamat email atau URL"
+  },
+  "conducted regular": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "confident": {
    "category": "K2",
@@ -71,13 +95,61 @@
    "category": "K2",
    "reason": "“to contribute to” (83% select)"
   },
+  "coordinated team": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "created edited": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "delhi": {
    "category": "K3",
    "reason": "nama tempat"
   },
+  "designed implemented": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "designer year": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "developed deployed": {
+   "category": "K3",
+   "reason": "dua kata kerja dari satu kalimat (“developed and deployed”)"
+  },
+  "developer leverage": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "developer web": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "developer years": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "developing deploying": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "developing user": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "development": {
    "category": "K3",
    "reason": "kata umum (“the development of”)"
+  },
+  "driven insights": {
+   "category": "K3",
+   "reason": "potongan “data-driven insights”"
+  },
+  "dynamic team": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "effective": {
    "category": "K2",
@@ -87,6 +159,10 @@
    "category": "K3",
    "reason": "potongan “front-end”/“back-end”"
   },
+  "engineer company": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "english": {
    "category": "K1",
    "reason": "bagian “Languages Known: English, Hindi” yang ditambahkan generator (89 dari 94 CV berlabel select)"
@@ -94,6 +170,10 @@
   "ensure": {
    "category": "K3",
    "reason": "kata umum (“to ensure”)"
+  },
+  "ensuring timely": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "environment": {
    "category": "K1",
@@ -111,6 +191,14 @@
    "category": "K2",
    "reason": "“I am excited about” (94% select)"
   },
+  "experience devops": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "experience stakeholder": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "experiences": {
    "category": "K3",
    "reason": "ambigu: lebih sering “own experiences” (kalimat generator) daripada “user experiences”"
@@ -123,9 +211,17 @@
    "category": "K1",
    "reason": "placeholder nama perusahaan (“GHI Inc.”)"
   },
+  "goals conducted": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "graduation": {
    "category": "K1",
    "reason": "placeholder (“insert graduation date”)"
+  },
+  "growth improve": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "high": {
    "category": "K3",
@@ -135,6 +231,34 @@
    "category": "K2",
    "reason": "“highly motivated”, kata keterangan penilaian"
   },
+  "implemented content": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "implemented managed": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "implemented monitoring": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "implemented responsive": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "implementing maintaining": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "including project": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "increase user": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "independently": {
    "category": "K2",
    "reason": "“work independently”"
@@ -143,25 +267,65 @@
    "category": "K1",
    "reason": "placeholder (“insert phone”, “insert address”)"
   },
+  "issues implemented": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "java cplusplus": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "key": {
    "category": "K1",
    "reason": "judul bagian template (“key strengths”, “key skills”)"
+  },
+  "languages javascript": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "level": {
    "category": "K1",
    "reason": "kolom template “experience level”"
   },
+  "limited present": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "low": {
    "category": "K3",
    "reason": "potongan “low-fidelity”"
+  },
+  "macos agile": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "make": {
    "category": "K2",
    "reason": "“to make a”, “make me” (91% select)"
   },
+  "managed multiple": {
+   "category": "K3",
+   "reason": "potongan “managed multiple projects”"
+  },
+  "materials including": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "modeling proficient": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "mongodb collaborated": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "native": {
    "category": "K3",
    "reason": "potongan “React Native”/“cloud-native”"
+  },
+  "needs business": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "new": {
    "category": "K3",
@@ -170,6 +334,10 @@
   "object": {
    "category": "K3",
    "reason": "potongan “object-oriented”/“object detection”"
+  },
+  "opportunities improvement": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "organization": {
    "category": "K2",
@@ -191,9 +359,25 @@
    "category": "K1",
    "reason": "kolom template “work environment preference”"
   },
+  "present conducted": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "present managed": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "projects time": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "proven": {
    "category": "K2",
    "reason": "“proven track record”"
+  },
+  "pytorch resulting": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "realistic": {
    "category": "K1",
@@ -202,6 +386,10 @@
   "red": {
    "category": "K3",
    "reason": "potongan “Red Hat”"
+  },
+  "requirements developed": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "scale": {
    "category": "K3",
@@ -215,6 +403,10 @@
    "category": "K3",
    "reason": "potongan “data sets”"
   },
+  "skilled developing": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "solving": {
    "category": "K3",
    "reason": "potongan “problem-solving”"
@@ -223,9 +415,29 @@
    "category": "K3",
    "reason": "potongan “full-stack”"
   },
+  "store google": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "strong": {
    "category": "K2",
    "reason": "“a strong foundation/background”"
+  },
+  "studio present": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "svn cloud": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "systems including": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "teams integrate": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "todo": {
    "category": "K1",

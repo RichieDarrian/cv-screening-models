@@ -1,7 +1,7 @@
 # Kuesioner User Acceptance Testing
 
-Untuk Google Forms. Responden: mahasiswa tingkat akhir dan lulusan baru di luar tim, minimal 30 orang
-(subbab 3.3.9). Responden mencoba CVCheck dengan CV masing-masing sebelum mengisi.
+Untuk Google Forms. Responden: mahasiswa tingkat akhir dan lulusan baru di luar tim, minimal 30 orang.
+Responden mencoba CVCheck dengan CV masing-masing sebelum mengisi.
 
 ## Bagian 1: Persetujuan
 
