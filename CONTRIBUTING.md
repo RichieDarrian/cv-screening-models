@@ -10,7 +10,8 @@ git config --global user.name "Nama Lengkap"
 git config --global user.email "email-akun-github@contoh.com"
 git clone https://github.com/RichieDarrian/cv-screening-models.git
 cd cv-screening-models
-py -m pip install -r requirements.txt
+py -m pip install -r requirements-dev.txt
+py -c "import nltk; nltk.download('stopwords')"
 ```
 
 Pakai email akun GitHub supaya commit tercatat di profil masing-masing.
