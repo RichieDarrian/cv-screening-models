@@ -1,1 +1,53 @@
-{"best_model": "LR", "representation": "R1", "sbert_model": "all-MiniLM-L6-v2", "seed": 42}
+{
+  "best_model": "LR",
+  "selection_rule": "highest CV macro F1, simplest model within one CV std",
+  "representation": "R1",
+  "specific_reasons_only": true,
+  "template_log": {
+    "rows_before_template_filter": 9668,
+    "rows_templated_reason": 6998,
+    "rows_after_template_filter": 2670,
+    "roles_before": 37,
+    "roles_after": 25,
+    "roles_dropped": [
+      "ai researcher",
+      "ar/vr developer",
+      "blockchain developer",
+      "cloud engineer",
+      "cybersecurity analyst",
+      "data architect",
+      "e-commerce specialist",
+      "full stack developer",
+      "it support specialist",
+      "qa engineer",
+      "robotics engineer",
+      "ux designer"
+    ],
+    "select_rate_after": 0.5853932584269663
+  },
+  "seed": 42,
+  "quick_mode": false,
+  "sbert_model": "all-MiniLM-L6-v2",
+  "threshold": 0.5,
+  "clean_log": {
+    "rows_raw": 10174,
+    "rows_after_empty": 10174,
+    "rows_after_dedup": 10174,
+    "rows_after_short_filter": 10171,
+    "non_cv_select_rate": 0.0019880715705765406,
+    "rows_after_non_cv_filter": 9668,
+    "n_roles_raw": 45,
+    "n_roles_normalized": 37
+  },
+  "n_train": 2136,
+  "n_test": 534,
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "spacy": "3.8.18"
+  },
+  "test_macro_f1": 0.6313737196589488,
+  "created": "2026-12-09 18:54"
+}

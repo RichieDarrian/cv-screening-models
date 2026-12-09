@@ -1,6 +1,6 @@
 """LLM feedback writer with a traceability check (subbab 3.3.7, langkah 4-5; Persamaan 2.22).
 
-The findings, the anonymised CV text and the job description are sent to an LLM (GPT-4o-mini by default)
+The findings, the anonymised CV text and the job description are sent to an LLM (Gemini 3.5 Flash-Lite by default)
 with temperature 0. The prompt requires every feedback item to cite the IDs of the findings it is based on.
 Items without an ID, or citing an ID that does not exist, are dropped before they are shown.
 
@@ -9,9 +9,10 @@ The faithfulness rate is computed on the items the LLM returned, before dropping
     FR = n_lacak / n_total * 100%                                   (Persamaan 2.22)
 
 Configuration (environment variables or Streamlit secrets):
-    OPENAI_API_KEY    API key; without it the writer falls back to the findings' own sentences
-    OPENAI_BASE_URL   optional, any OpenAI-compatible endpoint
-    CV_LLM_MODEL      model name, default "gpt-4o-mini"
+    OPENAI_API_KEY    API key (a Gemini key); without it the writer falls back to the findings' own sentences
+    OPENAI_BASE_URL   OpenAI-compatible endpoint, default Gemini's
+    CV_LLM_MODEL      model name, default "gemini-3.5-flash-lite"
+The names start with OPENAI_ because the openai client library is used; Gemini offers an OpenAI-compatible endpoint.
 
 If the LLM cannot be reached or returns something unusable, the writer returns the fallback sentences of the
 findings (black-box scenario 8): probability, similarity and findings are still shown, only without LLM text.
@@ -25,7 +26,8 @@ from dataclasses import dataclass, field
 
 from .findings import Finding, findings_json
 
-DEFAULT_MODEL = "gpt-4o-mini"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
 MAX_CV_CHARS = 6000
 TIMEOUT_S = 25
 
@@ -120,8 +122,8 @@ class FeedbackWriter:
             if not key:
                 return None
             from openai import OpenAI
-            base = _setting("OPENAI_BASE_URL")
-            self._client = OpenAI(api_key=key, base_url=base or None, timeout=self.timeout, max_retries=1)
+            base = _setting("OPENAI_BASE_URL", DEFAULT_BASE_URL)
+            self._client = OpenAI(api_key=key, base_url=base, timeout=self.timeout, max_retries=1)
         return self._client
 
     @property
