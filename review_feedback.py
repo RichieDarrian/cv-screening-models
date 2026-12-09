@@ -4,7 +4,7 @@
     py review_feedback.py --resolved            # after the disagreements were decided together
 
 1. Reads results/feedback_eval/rating_rater1.xlsx and rating_rater2.xlsx (column "benar": 1/0 or ya/tidak).
-2. Cohen's kappa between the two raters (Persamaan 2.25), before any discussion.
+2. Cohen's kappa between the two raters (Persamaan 2.26), before any discussion.
 3. Writes disagreements.xlsx with an empty column "keputusan_bersama". Decide those items together, fill
    the column, then run again with --resolved.
 4. Proportion of correct items from the final ratings and the decision against the three criteria

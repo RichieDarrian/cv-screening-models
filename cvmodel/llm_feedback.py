@@ -1,4 +1,4 @@
-"""LLM feedback writer with a traceability check (subbab 3.3.7, langkah 4-5; Persamaan 2.22).
+"""LLM feedback writer with a traceability check (subbab 3.3.7, langkah 4-5; Persamaan 2.23).
 
 The findings, the anonymised CV text and the job description are sent to an LLM (Gemini 3.5 Flash-Lite by default)
 with temperature 0. The prompt requires every feedback item to cite the IDs of the findings it is based on.
@@ -6,7 +6,7 @@ Items without an ID, or citing an ID that does not exist, are dropped before the
 
 The faithfulness rate is computed on the items the LLM returned, before dropping:
 
-    FR = n_lacak / n_total * 100%                                   (Persamaan 2.22)
+    FR = n_lacak / n_total * 100%                                   (Persamaan 2.23)
 
 Configuration (environment variables or Streamlit secrets):
     OPENAI_API_KEY    API key (a Gemini key); without it the writer falls back to the findings' own sentences
@@ -54,7 +54,7 @@ def build_messages(findings: list[Finding], resume_anon: str, job_description: s
 
 
 def faithfulness_rate(n_traceable: int, n_total: int) -> float:
-    """Persamaan 2.22. Returns a percentage; 100 when there are no items."""
+    """Persamaan 2.23. Returns a percentage; 100 when there are no items."""
     return 100.0 * n_traceable / n_total if n_total else 100.0
 
 

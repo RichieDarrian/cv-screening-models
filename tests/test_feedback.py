@@ -1,4 +1,4 @@
-"""LLM feedback: traceability filter (Persamaan 2.22) and fallback when the LLM fails (scenario 8)."""
+"""LLM feedback: traceability filter (Persamaan 2.23) and fallback when the LLM fails (scenario 8)."""
 import json
 
 from cvmodel.findings import Finding
