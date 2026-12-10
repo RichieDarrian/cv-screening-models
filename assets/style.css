@@ -60,7 +60,7 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
 .terms { text-align: center; font-size: 13px; color: var(--muted); margin: 8px 0 26px 0; }
 
 /* feature tiles */
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 10px 0 38px 0; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 10px 0 38px 0; }
 .tile { background: var(--green-pale); border-radius: 6px; height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 14px; font-size: 15px; color: #222; }
 .tile svg { flex: none; }
 
@@ -103,3 +103,14 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
   .steps { grid-template-columns: 1fr; }
   .nav { display: none; }
 }
+
+/* system findings: evidence as bullet points */
+.findings { width: 100%; border-collapse: collapse; background: #fff; font-size: 14px; }
+.findings th { text-align: left; background: var(--green-pale); color: var(--ink); font-weight: 500; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.findings td { vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.findings td:first-child { white-space: nowrap; }
+.findings ul { margin: 0; padding-left: 18px; }
+.findings ul ul { margin-top: 2px; }
+
+/* chart title with colour-coded words instead of a legend */
+.chart-title { font-size: 16px; font-weight: 700; color: var(--ink); margin: 4px 0 6px 0; }

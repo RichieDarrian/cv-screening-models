@@ -77,8 +77,8 @@ def build_findings(analysis: dict, rules: RuleResult, role_display: str = "") ->
             f"K{i}", "kata_kunci_kurang",
             {"keyword": term, "position": pos, "mean_shap": round(float(std.get(term, {}).get("mean_shap", 0)), 4)},
             "shap",
-            f"The keyword \"{term}\" often appears in selected {pos} CVs but is not in your CV. "
-            f"Add it if it matches your experience."))
+            f"Selected {pos} CVs often mention \"{term}\", but your CV does not. If you have related experience, "
+            f"describe it in your experience or projects."))
 
     # B: missing or empty sections
     for i, sec in enumerate(rules.empty_sections, 1):
@@ -125,13 +125,42 @@ def build_findings(analysis: dict, rules: RuleResult, role_display: str = "") ->
     return out
 
 
+EVIDENCE_LABELS = {
+    "keyword": "Keyword",
+    "mean_shap": "Average effect for this position",
+    "section": "Section",
+    "status": "Status",
+    "count": "Lines affected",
+    "examples": "Examples",
+    "issue": "Issue",
+    "detail": "Detail",
+    "terms": "Terms",
+    "posting_similarity": "Job posting similarity",
+}
+EVIDENCE_HIDDEN = {"position", "of"}  # the position is already on the page, "of" is shown with "count"
+
+
+def evidence_items(f: dict) -> list[tuple[str, str | list[str]]]:
+    """A finding's evidence as (label, value) pairs; a list value is shown as sub-bullets."""
+    b = f["bukti"]
+    out = []
+    for k, v in b.items():
+        if k in EVIDENCE_HIDDEN:
+            continue
+        label = EVIDENCE_LABELS.get(k, k.replace("_", " ").capitalize())
+        if k == "count" and "of" in b:
+            v = f"{v} of {b['of']}"
+        elif k == "mean_shap":
+            v = f"{float(v):+.3f}"
+        elif isinstance(v, list):
+            v = [str(x) for x in v]
+        out.append((label, v if isinstance(v, list) else str(v)))
+    return out
+
+
 def evidence_text(f: dict) -> str:
-    """One-line English description of a finding's evidence, for tables."""
-    parts = []
-    for k, v in f["bukti"].items():
-        v = ", ".join(map(str, v)) if isinstance(v, list) else v
-        parts.append(f"{k.replace('_', ' ')}: {v}")
-    return "; ".join(parts)
+    """One-line English description of a finding's evidence."""
+    return "; ".join(f"{k}: {', '.join(v) if isinstance(v, list) else v}" for k, v in evidence_items(f))
 
 
 def findings_json(findings: list[Finding]) -> str:

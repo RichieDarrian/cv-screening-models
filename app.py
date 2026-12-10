@@ -15,13 +15,15 @@ import pandas as pd
 import streamlit as st
 
 from cvmodel.document import DocumentError, read_upload
-from cvmodel.findings import TYPE_LABELS, evidence_text
+from cvmodel.findings import TYPE_LABELS, evidence_items
 from cvmodel.inference import CVAnalyzer
 from cvmodel.pipeline import analyze_cv, describe_role
 from cvmodel.report import build_report
 
 ROOT = Path(__file__).parent
 GREEN, GREY, INK = "#7ED214", "#C9C8C2", "#333333"
+GREEN_TEXT, GREY_TEXT = "#4E8A0A", "#8C8A82"  # darker steps of the bar colours, readable as text
+REPO_URL = "https://github.com/RichieDarrian/cv-screening-models"
 
 st.set_page_config(page_title="CVCheck - CV Analysis", page_icon="📄", layout="wide")
 st.markdown(f"<style>{(ROOT / 'assets' / 'style.css').read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
@@ -49,16 +51,15 @@ ICON = {
 def header():
     st.markdown(
         '<div class="topbar"><a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="2" width="22" height="28" rx="3" fill="#7ED214"/><path d="M8 10h12M8 15h12M8 20h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="23" r="7" fill="#222"/><path d="M19.8 23l2.2 2.2 4-4.4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-text">CV<span>Check</span></span></a>'
-        '<div class="nav"><a href="#how-to">How to use</a><a href="#results">Results</a>'
-        '<a href="#privacy">Privacy</a><a href="#about">About</a></div></div>'
+        '</div>'
         '<div class="hero"><h1>Check Your CV\'s Chance of Selection</h1>'
-        '<p>Upload your CV, pick a position, and see your chance of selection, the reasons and how to improve.</p></div>',
+        '<p>Upload your CV, pick a position, and see your chance of selection, the reasons, and how to improve.</p></div>',
         unsafe_allow_html=True)
 
 
 def tiles():
     items = [("peluang", "Chance of selection"), ("kemiripan", "Position similarity"),
-             ("saran", "Suggestions"), ("lowongan", "Job posting match")]
+             ("saran", "Suggestions")]
     st.markdown('<div class="tiles">' + "".join(f'<div class="tile">{ICON[k]}{t}</div>' for k, t in items)
                 + "</div>", unsafe_allow_html=True)
 
@@ -71,7 +72,8 @@ def input_form(analyzer: CVAnalyzer):
     if role:
         info = analyzer.roles[role]
         desc = describe_role(info.get("job_description", ""))
-        st.caption((f"{desc} " if desc else "") + f"Training CVs for this position: {info['n_train']}.")
+        if desc:
+            st.caption(desc)
     with st.expander("Match with a job posting (optional)"):
         posting = st.text_area("Paste an English job posting", height=150, key="posting",
                                placeholder="Paste the job description here...")
@@ -95,6 +97,16 @@ def run_analysis(analyzer, up, role, posting):
 
 
 # ------------------------------------------------------------------ results
+def evidence_html(f: dict) -> str:
+    items = []
+    for label, v in evidence_items(f):
+        if isinstance(v, list):
+            items.append(f"<li>{esc(label)}:<ul>" + "".join(f"<li>{esc(x)}</li>" for x in v) + "</ul></li>")
+        else:
+            items.append(f"<li>{esc(label)}: {esc(v)}</li>")
+    return "<ul>" + "".join(items) + "</ul>"
+
+
 def shap_chart(res: dict):
     rows = [{"kata": d["term"], "shap": d["shap"], "arah": "raises"} for d in res["shap_up"][:8]]
     rows += [{"kata": d["term"], "shap": d["shap"], "arah": "lowers"} for d in res["shap_down"][:8]]
@@ -103,19 +115,23 @@ def shap_chart(res: dict):
         return
     df = pd.DataFrame(rows).sort_values("shap", ascending=False)
     top = df.iloc[0]
-    title = (f'"{top.kata}" raises your chance of selection the most' if top.shap > 0
-             else "No word in your CV raises your chance of selection")
+    up = f'<span style="color:{GREEN_TEXT}">raises</span>'
+    down = f'<span style="color:{GREY_TEXT}">lower</span>'
+    if top.shap > 0:
+        title = f'"{esc(top.kata)}" {up} your chance of selection the most, the words in grey {down} it'
+    else:
+        title = f'No word in your CV raises your chance of selection, the words in grey {down} it'
+    st.markdown(f'<div class="chart-title">{title}</div>', unsafe_allow_html=True)
     chart = (alt.Chart(df).mark_bar(size=16, cornerRadiusEnd=3)
              .encode(y=alt.Y("kata:N", sort=list(df.kata), title=None, axis=alt.Axis(labelFontSize=13, ticks=False, domain=False, labelOverlap=False, labelLimit=180)),
-                     x=alt.X("shap:Q", title="SHAP value", axis=alt.Axis(grid=False, labelColor="#777", titleColor="#777")),
+                     x=alt.X("shap:Q", title="Effect on your chance of selection", axis=alt.Axis(grid=False, labelColor="#777", titleColor="#777")),
                      color=alt.Color("arah:N", scale=alt.Scale(domain=["raises", "lowers"], range=[GREEN, GREY]), legend=None),
-                     tooltip=[alt.Tooltip("kata:N", title="Word"), alt.Tooltip("shap:Q", title="SHAP value", format=".3f")])
-             .properties(height=max(160, 30 * len(df)),
-                         title=alt.TitleParams(title, subtitle=["Green raises the probability, grey lowers it. "
-                                                                "Source: the model's SHAP values for your CV."],
-                                               anchor="start", fontSize=16, color=INK, subtitleColor="#777"))
+                     tooltip=[alt.Tooltip("kata:N", title="Word"), alt.Tooltip("shap:Q", title="Effect", format="+.3f")])
+             .properties(height=max(160, 30 * len(df)))
              .configure_view(strokeWidth=0))
     st.altair_chart(chart, width="stretch")
+    st.caption("For technical readers: the effect of each word is its SHAP value for your CV, "
+               "computed from the model that estimates the chance of selection.")
 
 
 def results(res: dict):
@@ -139,8 +155,9 @@ def results(res: dict):
         st.markdown(
             f'<div class="card"><h4>CV-position similarity</h4><div class="big">{sim:.2f}</div>'
             f'<div class="bar"><div style="width:{max(0, sim) * 100:.0f}%"></div></div>'
-            '<div class="note">Semantic similarity (SBERT) between your CV and the position description, from -1 to 1. '
-            "It is extra information and is not used to compute the chance of selection.</div></div>",
+            '<div class="note">How closely the meaning of your CV matches a typical description of this position. '
+            "Higher is closer. It is calculated with SBERT, a language model that compares meaning rather than exact words, "
+            "and it does not change your chance of selection.</div></div>",
             unsafe_allow_html=True)
 
     # F5
@@ -155,9 +172,10 @@ def results(res: dict):
     else:
         st.success("No issues found.")
     with st.expander("Show system findings"):
-        st.dataframe(pd.DataFrame([{"ID": f["id"], "Type": TYPE_LABELS.get(f["jenis"], f["jenis"]), "Evidence": evidence_text(f)}
-                               for f in res["findings"]]),
-                     hide_index=True, width="stretch")
+        st.markdown('<table class="findings"><tr><th>ID</th><th>Type</th><th>Evidence</th></tr>'
+                    + "".join(f'<tr><td>{esc(f["id"])}</td><td>{esc(TYPE_LABELS.get(f["jenis"], f["jenis"]))}</td>'
+                              f'<td>{evidence_html(f)}</td></tr>' for f in res["findings"])
+                    + "</table>", unsafe_allow_html=True)
 
     # F6
     st.markdown('<div class="section-title">Words that affect your chance</div>', unsafe_allow_html=True)
@@ -190,14 +208,14 @@ def guide():
         '<div class="steps">'
         '<div class="step"><div class="num">1</div><b>Upload your CV</b><span>Choose an English CV as a PDF or DOCX file, up to 5 MB.</span></div>'
         '<div class="step"><div class="num">2</div><b>Pick a position</b><span>Choose the position you are applying for. Paste a job posting to compare.</span></div>'
-        '<div class="step"><div class="num">3</div><b>Read the results</b><span>See your chance of selection, the words that matter and how to improve.</span></div>'
+        '<div class="step"><div class="num">3</div><b>Read the results</b><span>See your chance of selection, the words that matter, and how to improve.</span></div>'
         "</div>"
         '<div class="faq" id="privacy"><h4>Is my CV stored?</h4><p>No. Your CV is only processed during the session. '
         "Names and contact details are masked before the text is sent to the AI service that writes the suggestions.</p>"
         '<h4>How accurate is the chance of selection?</h4><p>It is an estimate from a model trained on a synthetic '
-        "English CV dataset, with a macro F1-score of 0.66 on the test data. Use it as a first check, not as the final word.</p>"
-        '<h4 id="about">Who made CVCheck?</h4><p>Group 9 LA09, Software Engineering course, BINUS University.</p></div>'
-        '<div class="footer">CVCheck 2026 · Group 9 LA09, BINUS University · Dataset: Resume-Screening-Dataset (MIT)</div>',
+        "English CV dataset. On CVs it had never seen, it was right about 65 times out of 100. Use it as a first check, not as the final word.</p>"
+        f'<h4 id="about">Who made CVCheck?</h4><p>See our team and the source code on <a href="{REPO_URL}" target="_blank">GitHub</a>.</p></div>'
+        '<div class="footer">CVCheck © 2026</div>',
         unsafe_allow_html=True)
 
 

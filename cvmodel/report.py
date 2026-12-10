@@ -12,7 +12,7 @@ from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import cm
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-from .findings import TYPE_LABELS, evidence_text
+from .findings import TYPE_LABELS, evidence_items
 
 GREEN = colors.HexColor("#7ED214")
 PALE = colors.HexColor("#EEF8E3")
@@ -32,6 +32,17 @@ CELL = ParagraphStyle("cell", parent=BODY, fontSize=9, leading=12)
 def _p(text, style=BODY):
     return Paragraph(escape(str(text)), style)
 
+
+
+def _evidence(f: dict) -> str:
+    """Evidence as bullet lines inside a table cell."""
+    out = []
+    for label, v in evidence_items(f):
+        if isinstance(v, list):
+            out.append(f"&bull; {escape(label)}:" + "".join(f"<br/>&nbsp;&nbsp;&nbsp;- {escape(x)}" for x in v))
+        else:
+            out.append(f"&bull; {escape(label)}: {escape(v)}")
+    return "<br/>".join(out)
 
 def _table(rows, widths, header=True):
     t = Table(rows, colWidths=widths, repeatRows=1 if header else 0)
@@ -63,7 +74,8 @@ def build_report(res: dict) -> bytes:
              _p("An estimate based on a research dataset, not a hiring decision."
                 + (" This position has limited training data." if res["limited_data"] else ""), CELL)],
             [_p("CV-position similarity", CELL), _p(f"{res['sbert_similarity']:.2f}", CELL),
-             _p("SBERT score from -1 to 1. Not used to compute the chance of selection.", CELL)]]
+             _p("How closely the meaning of the CV matches a typical description of the position, calculated with SBERT. "
+                "Higher is closer. It does not change the chance of selection.", CELL)]]
     jm = res.get("job_match")
     if jm:
         rows.append([_p("CV-job posting similarity", CELL), _p(f"{jm['similarity']:.2f}", CELL),
@@ -86,14 +98,14 @@ def build_report(res: dict) -> bytes:
     s.append(_p("System findings", H2))
     rows = [["ID", "Type", "Evidence"]]
     for f in res["findings"]:
-        rows.append([_p(f["id"], CELL), _p(TYPE_LABELS.get(f["jenis"], f["jenis"]), CELL), _p(evidence_text(f), CELL)])
+        rows.append([_p(f["id"], CELL), _p(TYPE_LABELS.get(f["jenis"], f["jenis"]), CELL), Paragraph(_evidence(f), CELL)])
     s.append(_table(rows, [0.08 * W, 0.24 * W, 0.68 * W]))
 
     # F6
-    s.append(_p("Words that affect the chance (SHAP values)", H2))
+    s.append(_p("Words that affect the chance", H2))
     up, down = res["shap_up"][:10], res["shap_down"][:10]
     n = max(len(up), len(down))
-    rows = [["Raises", "SHAP", "Lowers", "SHAP"]]
+    rows = [["Raises the chance", "Effect", "Lowers the chance", "Effect"]]
     for i in range(n):
         u = up[i] if i < len(up) else None
         d = down[i] if i < len(down) else None
@@ -101,6 +113,8 @@ def build_report(res: dict) -> bytes:
                      d["term"] if d else "", f"{d['shap']:+.3f}" if d else ""])
     if n:
         s.append(_table(rows, [0.32 * W, 0.18 * W, 0.32 * W, 0.18 * W]))
+    if n:
+        s.append(_p("For technical readers: the effect of each word is its SHAP value for this CV.", SMALL))
     if res["missing_keywords"]:
         s.append(Spacer(1, 6))
         s.append(_p("Industry-standard words not yet in your CV: " + ", ".join(res["missing_keywords"][:15]) + "."))
@@ -112,7 +126,7 @@ def build_report(res: dict) -> bytes:
                     + (", ".join(jm["missing_terms"]) or "none") + "."))
 
     s.append(Spacer(1, 14))
-    s.append(_p("CVCheck, Group 9 LA09, BINUS University. Your CV is not stored. The chance of selection is an estimate "
+    s.append(_p("CVCheck © 2026. Your CV is not stored. The chance of selection is an estimate "
                 "from a model trained on a synthetic English CV dataset.", SMALL))
     doc.build(s)
     return buf.getvalue()
