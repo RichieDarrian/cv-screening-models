@@ -188,7 +188,7 @@ def _mask_phone(m: re.Match) -> str:
     return "[TELEPON]" if sum(ch.isdigit() for ch in m.group(1)) >= MIN_PHONE_DIGITS else m.group(0)
 
 # bump when anonymisation or the TF-IDF text changes, so cached preprocessing is rebuilt
-PREPROCESS_VERSION = 4
+PREPROCESS_VERSION = 5
 PLACEHOLDERS = ("[NAMA]", "[EMAIL]", "[TELEPON]", "[URL]")
 
 
@@ -431,15 +431,44 @@ def strip_template(text: str) -> str:
     return _TEMPLATE_PHRASES.sub(" ", "\n".join(kept))
 
 
-def tfidf_text(text: str) -> str:
-    """Return a whitespace-joined token string ready for TfidfVectorizer(analyzer=str.split)."""
-    t = _PLACEHOLDER_RE.sub(" ", strip_template(text)).lower()
+# a new line, the end of a sentence or a bullet starts a new segment; bigrams are only built inside a segment
+_SEGMENT_BREAK = re.compile(r"\n+|(?<=[.!?;])\s+|\s*[\u2022\u25cf\u25aa]\s*")
+
+
+def _tfidf_tokens(segment: str, sw: set) -> list[str]:
+    t = segment.lower()
     for pat, rep in _PROTECTED_RE:
         t = pat.sub(f" {rep} ", t)
     t = _NON_ALNUM.sub(" ", t)
+    return [w for w in t.split() if w not in sw and w not in CONTACT_LABELS and not w.isdigit() and len(w) > 1]
+
+
+def tfidf_text(text: str) -> str:
+    """Token string for the TF-IDF features: tokens joined by spaces, one segment (line or sentence) per line.
+
+    features.make_features builds bigrams only inside a line, so the last word of one bullet and the first
+    word of the next never form a bigram. Splitting the string on whitespace still gives all tokens."""
+    t = _PLACEHOLDER_RE.sub(" ", strip_template(text))
     sw = stopwords()
-    toks = [w for w in t.split() if w not in sw and w not in CONTACT_LABELS and not w.isdigit() and len(w) > 1]
-    return " ".join(toks)
+    segments = (" ".join(_tfidf_tokens(seg, sw)) for seg in _SEGMENT_BREAK.split(t))
+    return "\n".join(seg for seg in segments if seg)
+
+
+_RAW_CHUNK = re.compile(r"[^a-z0-9 \t\-]+")
+
+
+def adjacent_bigrams(text: str) -> set[str]:
+    """Bigrams whose two words stand directly next to each other in the text, with no comma, "and", other
+    word or line break between them. A TF-IDF bigram such as "python javascript" (from "Python, JavaScript")
+    or "developed deployed" (from "developed and deployed") is not in this set, so it is not shown as advice."""
+    t = _PLACEHOLDER_RE.sub(" ", text).lower()
+    for pat, rep in _PROTECTED_RE:
+        t = pat.sub(f" {rep} ", t)
+    out = set()
+    for chunk in _RAW_CHUNK.split(t):
+        words = [w for w in re.split(r"[\s\-]+", chunk) if w]
+        out.update(f"{a} {b}" for a, b in zip(words, words[1:]))
+    return out
 
 
 # --------------------------------------------------------------------------
