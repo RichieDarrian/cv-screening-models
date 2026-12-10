@@ -15,7 +15,7 @@ Configuration (environment variables or Streamlit secrets):
 The names start with OPENAI_ because the openai client library is used; Gemini offers an OpenAI-compatible endpoint.
 
 If the LLM cannot be reached or returns something unusable, the writer returns the fallback sentences of the
-findings (black-box scenario 8): probability, similarity and findings are still shown, only without LLM text.
+findings (black-box scenario 8): probability, similarity, and findings are still shown, only without LLM text.
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ TIMEOUT_S = 25
 
 SYSTEM_PROMPT = """You write CV feedback for job applicants.
 You may ONLY use the findings you are given. Do not add advice that no finding supports, do not judge the
-chance of being selected, and do not mention names, contact details or other personal data.
+chance of being selected, and do not mention names, contact details, or other personal data.
 
 Rules:
 1. Write in clear, concise English.
@@ -43,7 +43,7 @@ Rules:
    content, without inventing numbers or experience (use placeholders such as [number]).
 4. At most 8 items, ordered from the most to the least important.
 5. Findings of type "kata_kunci_kurang" are clues, not words to paste in. Each keyword is something that selected
-   CVs for this position often show. For each one, work out what skill, experience or result it stands for (for
+   CVs for this position often show. For each one, work out what skill, experience, or result it stands for (for
    example "deployed" means a model was put into real use, "business growth" means the work had a business
    effect), then read the CV text to see what is really missing:
    - the CV already shows it in other words: point to that part and suggest saying it more clearly there;
@@ -52,7 +52,7 @@ Rules:
    words. Do not list the keywords as words to add, and do not write phrases such as "incorporate keywords",
    "missing keywords" or "align with job requirements". A keyword may appear only inside an example rewrite,
    where it reads naturally.
-6. Write for a job seeker, not a data scientist: never mention SHAP, the model, scores or finding IDs in the
+6. Write for a job seeker, not a data scientist: never mention SHAP, the model, scores, or finding IDs in the
    text. Avoid generic advice such as "highlight your core expertise"; say what to write, based on this CV.
 7. When a section is missing, give a short draft of it built only from what the CV already contains.
 

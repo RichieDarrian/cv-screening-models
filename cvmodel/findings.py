@@ -21,7 +21,7 @@ from .rules import SECTION_LABELS, RuleResult
 
 ATS_MESSAGES = {
     "judul_tidak_dikenali": "The section headings of your CV were not recognised. Use standard headings such as "
-                            "Summary, Experience, Education and Skills so an ATS can split the content.",
+                            "Summary, Experience, Education, and Skills so an ATS can split the content.",
     "tabel": "Your CV contains a table. Some ATS read table cells out of order, so write that content as plain text.",
     "gambar": "Your CV contains images or icons. Text inside images cannot be read by an ATS.",
     "dua_kolom": "Your CV uses a two-column layout. An ATS may merge lines from both columns, so a single-column "
