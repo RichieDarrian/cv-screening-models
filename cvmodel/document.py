@@ -35,14 +35,19 @@ class ExtractedDocument:
     layout: dict = field(default_factory=dict)  # signals for rules.check_ats
 
 
-def _check(name: str, data: bytes) -> str:
+def check_upload(name: str, size: int) -> str:
+    """Checks format and size from the name and byte count alone, so the app can reject a file as soon as it is added."""
     ext = ("." + name.rsplit(".", 1)[-1].lower()) if "." in name else ""
     if ext not in ALLOWED:
         raise DocumentError("format", "Unsupported file format. Please upload your CV as a PDF or DOCX file.")
-    if len(data) > MAX_BYTES:
-        mb = len(data) / 1024 / 1024
+    if size > MAX_BYTES:
+        mb = size / 1_000_000  # same unit as the size shown on the file chip
         raise DocumentError("size", f"The file is {mb:.1f} MB, which exceeds the 5 MB limit.")
     return ext[1:]
+
+
+def _check(name: str, data: bytes) -> str:
+    return check_upload(name, len(data))
 
 
 # ------------------------------------------------------------------ PDF
@@ -68,6 +73,21 @@ def _gutter(words: list[dict], width: float) -> float | None:
     return best if both / len(lines) > 0.4 else None
 
 
+def _page_text(page) -> tuple[str, bool]:
+    """Text of one page; a two-column page is read column by column so lines from both columns are not mixed."""
+    words = page.extract_words()
+    x0, top, x1, bottom = page.bbox  # pages from slides or other tools may not start at (0, 0)
+    gutter = _gutter([dict(w, x0=w["x0"] - x0, x1=w["x1"] - x0) for w in words], x1 - x0)
+    if gutter is not None:
+        try:
+            left = page.crop((x0, top, x0 + gutter, bottom)).extract_text() or ""
+            right = page.crop((x0 + gutter, top, x1, bottom)).extract_text() or ""
+            return left + "\n" + right, True
+        except ValueError:  # the crop box falls outside the page: read the page as one column
+            pass
+    return page.extract_text() or "", False
+
+
 def read_pdf(data: bytes) -> ExtractedDocument:
     import pdfplumber
     try:
@@ -76,23 +96,24 @@ def read_pdf(data: bytes) -> ExtractedDocument:
         raise DocumentError("corrupt", "The PDF file could not be opened.") from e
     texts, tables, images, empty, two_col = [], 0, 0, 0, 0
     with pdf:
-        for page in pdf.pages:
-            words = page.extract_words()
-            gutter = _gutter(words, page.width)
-            if gutter is not None:
-                two_col += 1
-                # read each column separately so lines from both columns are not mixed
-                parts = [page.crop((0, 0, gutter, page.height)).extract_text() or "",
-                         page.crop((gutter, 0, page.width, page.height)).extract_text() or ""]
-                t = "\n".join(parts)
-            else:
-                t = page.extract_text() or ""
-            if len(t.strip()) < 20:
-                empty += 1
-            texts.append(t)
-            tables += len(page.find_tables())
-            images += len(page.images)
-        n_pages = len(pdf.pages)
+        try:
+            for page in pdf.pages:
+                t, is_two_col = _page_text(page)
+                two_col += is_two_col
+                if len(t.strip()) < 20:
+                    empty += 1
+                texts.append(t)
+                try:
+                    tables += len(page.find_tables())
+                except Exception:
+                    pass
+                images += len(page.images)
+            n_pages = len(pdf.pages)
+        except DocumentError:
+            raise
+        except Exception as e:
+            raise DocumentError("corrupt", "The PDF file could not be read. Export it again from a word "
+                                           "processor and upload it again.") from e
     text = "\n".join(texts)
     garbled = len(re.findall(r"\(cid:\d+\)", text))
     text = re.sub(r"\(cid:\d+\)", "", text)

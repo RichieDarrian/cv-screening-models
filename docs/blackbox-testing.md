@@ -23,9 +23,9 @@ kunci yang salah) agar layanan LLM tidak merespons.
 |---|---|---|---|---|---|---|
 | 1 | F1 | Unggah berkas, pilih posisi Data Analyst, klik Analyze | `cv_valid.pdf` | Teks terbaca dan analisis berjalan | | |
 | 2 | F1 | Sama seperti no. 1 | `cv_valid.docx` | Teks terbaca dan analisis berjalan | | |
-| 3 | F1 | Unggah berkas, pilih posisi, klik Analyze | `cv_notes.txt` | Pesan kesalahan format ditampilkan | | |
+| 3 | F1 | Unggah berkas | `cv_notes.txt` | Pesan kesalahan format langsung tampil dan tombol Analyze tidak aktif | | |
 | 4 | F1 | Unggah berkas, pilih posisi, klik Analyze | `cv_scanned.pdf` | Pesan bahwa teks tidak dapat dibaca | | |
-| 5 | F1 | Unggah berkas, pilih posisi, klik Analyze | `cv_large.pdf` (lebih dari 5 MB) | Pesan batas ukuran ditampilkan | | |
+| 5 | F1 | Unggah berkas | `cv_large.pdf` (lebih dari 5 MB) | Pesan batas ukuran langsung tampil dan tombol Analyze tidak aktif | | |
 | 6 | F2 | Unggah `cv_valid.pdf` tanpa memilih posisi | - | Tombol Analyze tidak aktif | | |
 | 7 | F2, F3 | Pilih posisi bertanda "(limited data)", misalnya DevOps Engineer, klik Analyze | `cv_valid.pdf` | Hasil tampil dengan penanda "limited data" | | |
 | 8 | F5 | Jalankan aplikasi tanpa kunci LLM, analisis CV | `cv_valid.pdf` | Probabilitas, skor kemiripan, dan temuan tetap tampil tanpa kalimat LLM | | |

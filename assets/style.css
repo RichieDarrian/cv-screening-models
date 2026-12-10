@@ -1,5 +1,5 @@
 /* Dashboard style: a plain, white, utility page with one green accent, square input and button,
-   pale green tiles and a numbered three-step guide. */
+   and a numbered three-step guide. */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
 
 :root {
@@ -57,12 +57,7 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
 .stButton > button[kind="primary"]:hover, .stDownloadButton > button:hover { background: var(--green-dark) !important; }
 .stButton > button[kind="primary"]:disabled { background: #CFE9AE !important; color: #fff !important; }
 
-.terms { text-align: center; font-size: 13px; color: var(--muted); margin: 8px 0 26px 0; }
-
-/* feature tiles */
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 10px 0 38px 0; }
-.tile { background: var(--green-pale); border-radius: 6px; height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 14px; font-size: 15px; color: #222; }
-.tile svg { flex: none; }
+.terms { text-align: center; font-size: 13px; color: var(--muted); margin: 8px 0 38px 0; }
 
 /* section headings */
 .section-title { font-size: 22px; font-weight: 700; color: var(--ink); margin: 34px 0 6px 0; }
@@ -99,7 +94,6 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
 .footer { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 16px; color: var(--muted); font-size: 13px; text-align: center; }
 
 @media (max-width: 700px) {
-  .tiles { grid-template-columns: repeat(2, 1fr); }
   .steps { grid-template-columns: 1fr; }
   .nav { display: none; }
 }
@@ -114,3 +108,6 @@ html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select
 
 /* chart title with colour-coded words instead of a legend */
 .chart-title { font-size: 16px; font-weight: 700; color: var(--ink); margin: 4px 0 6px 0; }
+
+/* one CV at a time: hide the "+" button, a new CV is chosen after removing the current one with x */
+[data-testid="stFileUploader"] button[aria-label="Add files"] { display: none !important; }

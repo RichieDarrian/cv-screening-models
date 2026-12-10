@@ -14,7 +14,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from cvmodel.document import DocumentError, read_upload
+from cvmodel.document import DocumentError, read_upload, check_upload
 from cvmodel.findings import TYPE_LABELS, evidence_items
 from cvmodel.inference import CVAnalyzer
 from cvmodel.pipeline import analyze_cv, describe_role
@@ -40,14 +40,6 @@ def esc(s) -> str:
     return html.escape(str(s))
 
 
-ICON = {
-    "peluang": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5FA80C" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
-    "kemiripan": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5FA80C" stroke-width="2"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>',
-    "saran": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5FA80C" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>',
-    "lowongan": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5FA80C" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V4h8v3"/></svg>',
-}
-
-
 def header():
     st.markdown(
         '<div class="topbar"><a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="2" width="22" height="28" rx="3" fill="#7ED214"/><path d="M8 10h12M8 15h12M8 20h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="23" r="7" fill="#222"/><path d="M19.8 23l2.2 2.2 4-4.4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-text">CV<span>Check</span></span></a>'
@@ -57,15 +49,15 @@ def header():
         unsafe_allow_html=True)
 
 
-def tiles():
-    items = [("peluang", "Chance of selection"), ("kemiripan", "Position similarity"),
-             ("saran", "Suggestions")]
-    st.markdown('<div class="tiles">' + "".join(f'<div class="tile">{ICON[k]}{t}</div>' for k, t in items)
-                + "</div>", unsafe_allow_html=True)
-
-
 def input_form(analyzer: CVAnalyzer):
     up = st.file_uploader("Upload your CV (PDF or DOCX, max 5 MB)", type=None, key="cv_file")
+    if up is not None:
+        try:  # reject a wrong format or a file over 5 MB as soon as it is added, not after Analyze
+            check_upload(up.name, up.size)
+        except DocumentError as e:
+            st.error(e.message + " Remove it with the x button and choose another file.")
+            st.session_state.pop("result", None)
+            up = None
     roles = analyzer.role_options()
     role = st.selectbox("Position you are applying for", roles, index=None, placeholder="Choose a position",
                         format_func=lambda r: analyzer.roles[r]["display"] + ("  (limited data)" if analyzer.roles[r]["limited_data"] else ""))
@@ -223,7 +215,6 @@ def main():
     header()
     analyzer = get_analyzer()
     up, role, posting, clicked = input_form(analyzer)
-    tiles()
     if clicked:
         run_analysis(analyzer, up, role, posting)
     if "result" in st.session_state:
