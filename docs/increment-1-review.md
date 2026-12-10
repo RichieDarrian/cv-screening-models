@@ -25,22 +25,23 @@ ke bagian evaluasi subjektif di laporan dan ke baris 1.1 log iterasi.
 
 Sistem analisis CV ini berorientasi pada pelamar. Pengguna mengunggah CV dan memilih posisi, lalu sistem memberi
 probabilitas kelolosan dan saran perbaikan yang dapat ditelusuri ke temuan model dan aturan. Survei tim terhadap
-53 responden menunjukkan 56% dari 43 responden yang pernah melamar pernah ditolak tanpa tahu alasannya, dan 55%
+53 responden menunjukkan 56% dari 43 responden yang pernah melamar pernah ditolak tanpa tahu alasannya dan 55%
 tidak tahu bagian CV yang perlu diperbaiki.
 
 | Aspek | Hasil Inkremen 1 |
 |---|---|
 | Data | 10.174 baris, setelah penyaringan 2.670 baris dari 25 posisi (2.136 latih, 534 uji) |
 | Data yang dibuang | 503 teks bukan CV (99,8% reject) dan 6.998 baris beralasan template (72,4%) |
-| Pemilihan model | Model paling sederhana yang tidak signifikan lebih buruk dari skor CV tertinggi (corrected resampled t-test, LR vs XGBoost p = 0,241) |
-| Model terbaik | LR, macro F1 CV 0,638, macro F1 uji 0,631, ROC-AUC 0,728 |
-| Uji McNemar terhadap LR | Tidak ada yang signifikan (p 0,090-0,793) |
-| SBERT (RQ2) | Macro F1 0,631 menjadi 0,632, p = 1,000, sehingga dashboard memakai R1 |
+| Pemilihan model | Model paling sederhana yang tidak signifikan lebih buruk dari skor CV tertinggi (corrected resampled t-test, LR vs XGBoost p = 0,114) |
+| Model terbaik | LR, macro F1 CV 0,642, macro F1 uji 0,630, ROC-AUC 0,728 |
+| Uji McNemar terhadap LR | Tidak ada yang signifikan (p 0,283-0,545) |
+| SBERT (RQ2) | Macro F1 0,630 menjadi 0,620 (p = 0,441) sehingga dashboard memakai R1 |
+| Ambang keputusan | 0,53 dari cross-validation pada data latih. Macro F1 uji tetap 0,629, recall reject naik dari 0,484 menjadi 0,561 |
 | Waktu analisis satu CV | Rata-rata 0,39 detik, paling lama 0,51 detik |
-| Standar industri | 54 kata dikeluarkan setelah peninjauan manual, ditambah 17 kata artefak kemurnian kelas |
+| Standar industri | 57 kata dan 61 bigram dikeluarkan setelah peninjauan manual, ditambah 17 kata artefak kemurnian kelas. Bigram hanya dibentuk di dalam satu baris atau kalimat |
 | Anonimisasi | CV yang masih memuat nama turun dari 693 menjadi 45. Nama alat seperti Java dan Docker tidak lagi dianggap nama orang (token [NAMA] turun dari 51.082 menjadi 14.464) |
 | Pembersihan template | Judul bagian, paragraf persona generator, catatan tentang resume, dan placeholder dibuang dari input model |
-| Posisi terlemah | Product Manager, macro F1 0,485 |
+| Posisi terlemah | UI Engineer (0,526) dan Product Manager (0,542). Sebagian besar kesalahannya berasal dari CV dengan alasan keputusan pendek seperti "experience" atau "cultural fit" yang tidak tampak pada teks CV |
 
 ## Pertanyaan dan masukan
 
@@ -50,10 +51,10 @@ tidak tahu bagian CV yang perlu diperbaiki.
 | 2 | Apakah empat algoritma (LR, Linear SVM, RF, XGBoost) dengan TF-IDF sudah cukup, atau ada algoritma atau representasi lain yang sebaiknya dicoba, dengan target web memberi hasil di bawah 30 detik? | Perlukah transformer yang di-fine-tune atau bigram pada TF-IDF? | |
 | 3 | Apakah macro F1-score tepat sebagai metrik utama, atau perlu metrik tambahan seperti PR-AUC atau MCC? | Karena dashboard menampilkan probabilitas, perlukah Brier score dilaporkan sebagai metrik utama? | |
 | 4 | Apakah satu kali pembagian data 80/20 dengan satu seed dan data uji 534 CV sudah memadai, atau sebaiknya memakai repeated CV atau beberapa seed? | XGBoost unggul di cross-validation (0,687) tetapi tidak di data uji (0,644). Bagaimana melaporkannya? | |
-| 5 | Apakah menghapus 72% baris berlabel noise dapat dipertanggungjawabkan secara metodologis, dan bagaimana sebaiknya kami melaporkannya? | Perlukah hasil model pada data sebelum penyaringan dilaporkan sebagai pembanding? | |
-| 6 | Semua uji McNemar tidak signifikan, sehingga kami memilih LR karena paling sederhana dan mudah ditafsirkan. Apakah kesimpulan ini tepat, atau perlu uji lain? | Perlukah interval kepercayaan bootstrap atau uji 5x2cv (Dietterich, 1998)? | |
-| 7 | Apakah pendekatan standar industri dari rata-rata nilai SHAP dengan filter dan peninjauan manual ini wajar, dan adakah cara yang lebih sistematis? | Perlukah peninjauan manual dilakukan lebih dari satu orang? | |
-| 8 | Apa satu kelemahan terbesar yang harus kami perbaiki sebelum lanjut ke Inkremen 2, dan apakah kami boleh lanjut? | Perbaikan mana yang wajib sebelum Inkremen 2, dan mana yang boleh paralel? | |
+| 5 | Apakah menghapus 72% baris berlabel noise dapat dipertanggungjawabkan secara metodologis dan bagaimana sebaiknya kami melaporkannya? | Perlukah hasil model pada data sebelum penyaringan dilaporkan sebagai pembanding? | |
+| 6 | Uji t pada cross-validation dan uji McNemar pada data uji sama-sama tidak signifikan sehingga kami memilih LR karena paling sederhana dan mudah ditafsirkan. Apakah kesimpulan ini tepat, atau perlu uji lain? | Perlukah interval kepercayaan bootstrap atau uji 5x2cv (Dietterich, 1998)? | |
+| 7 | Apakah pendekatan standar industri dari rata-rata nilai SHAP dengan filter dan peninjauan manual ini wajar dan adakah cara yang lebih sistematis? | Perlukah peninjauan manual dilakukan lebih dari satu orang? | |
+| 8 | Apa satu kelemahan terbesar yang harus kami perbaiki sebelum lanjut ke Inkremen 2 dan apakah kami boleh lanjut? | Perbaikan mana yang wajib sebelum Inkremen 2 dan mana yang boleh paralel? | |
 
 ## Keputusan
 

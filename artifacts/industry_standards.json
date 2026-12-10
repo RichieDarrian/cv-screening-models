@@ -2,1925 +2,1925 @@
   "ai engineer": [
     {
       "term": "ai",
-      "mean_shap": 0.21275159416019623,
+      "mean_shap": 0.20444668425484203,
       "doc_share": 1.0
     },
     {
       "term": "networks",
-      "mean_shap": 0.13876860176704514,
+      "mean_shap": 0.153223382544844,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "classification",
-      "mean_shap": 0.07449636228879317,
+      "mean_shap": 0.08070701239758493,
       "doc_share": 1.0
     },
     {
+      "term": "neural",
+      "mean_shap": 0.06713257479255778,
+      "doc_share": 0.8571428571428571
+    },
+    {
       "term": "models",
-      "mean_shap": 0.05375240489292752,
+      "mean_shap": 0.058023049914937126,
       "doc_share": 1.0
     },
     {
       "term": "drive innovation",
-      "mean_shap": 0.05349830905799596,
-      "doc_share": 0.8571428571428571
-    },
-    {
-      "term": "neural",
-      "mean_shap": 0.05348509256750137,
+      "mean_shap": 0.05636836212670561,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "deployed",
-      "mean_shap": 0.051223738798174094,
+      "mean_shap": 0.05208172817210044,
       "doc_share": 1.0
     },
     {
       "term": "deploying",
-      "mean_shap": 0.039836888393871187,
+      "mean_shap": 0.0422107651221161,
       "doc_share": 1.0
     },
     {
       "term": "existing",
-      "mean_shap": 0.03726565420352173,
+      "mean_shap": 0.038323354819682576,
       "doc_share": 0.5714285714285714
     },
     {
       "term": "deployment",
-      "mean_shap": 0.03238413870366017,
+      "mean_shap": 0.030995763310897366,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "processing",
-      "mean_shap": 0.02336837040569669,
+      "mean_shap": 0.02480394330065639,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "training",
-      "mean_shap": 0.022599974963054652,
+      "mean_shap": 0.02406235570391822,
       "doc_share": 0.2857142857142857
     },
     {
       "term": "expertise",
-      "mean_shap": 0.021388708035283116,
+      "mean_shap": 0.022377043102498644,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "nlp",
-      "mean_shap": 0.018029628587370616,
+      "mean_shap": 0.019639419081459532,
       "doc_share": 0.5714285714285714
     },
     {
       "term": "detection",
-      "mean_shap": 0.017756623708515645,
+      "mean_shap": 0.01945296720157553,
       "doc_share": 0.42857142857142855
     }
   ],
   "business analyst": [
     {
       "term": "documentation",
-      "mean_shap": 0.08099308668922083,
+      "mean_shap": 0.08765778757536617,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "business",
-      "mean_shap": 0.060031884622986344,
+      "mean_shap": 0.06343994408971597,
       "doc_share": 1.0
     },
     {
       "term": "plans",
-      "mean_shap": 0.0481048915452587,
+      "mean_shap": 0.05006978309240335,
       "doc_share": 1.0
     },
     {
-      "term": "relationships",
-      "mean_shap": 0.0441774534468699,
-      "doc_share": 0.8333333333333334
-    },
-    {
       "term": "identify opportunities",
-      "mean_shap": 0.041533341866061495,
+      "mean_shap": 0.04918408936652833,
       "doc_share": 0.6666666666666666
     },
     {
-      "term": "stakeholder communication",
-      "mean_shap": 0.03855655913505626,
+      "term": "relationships",
+      "mean_shap": 0.04458879081853217,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "including",
-      "mean_shap": 0.03849688920891874,
+      "mean_shap": 0.040626414260854234,
+      "doc_share": 0.8333333333333334
+    },
+    {
+      "term": "stakeholder communication",
+      "mean_shap": 0.03767930688429918,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "actionable",
-      "mean_shap": 0.03048255236471638,
+      "mean_shap": 0.032214320399788464,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "significant",
-      "mean_shap": 0.028412268124215784,
-      "doc_share": 0.3333333333333333
-    },
-    {
-      "term": "enhance",
-      "mean_shap": 0.027328576104413704,
+      "mean_shap": 0.030348047780367694,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "process models",
-      "mean_shap": 0.026748922193677308,
+      "mean_shap": 0.02983468171558522,
       "doc_share": 0.5
     },
     {
       "term": "drive revenue",
-      "mean_shap": 0.026687966062078017,
+      "mean_shap": 0.02958514103417687,
+      "doc_share": 0.3333333333333333
+    },
+    {
+      "term": "enhance",
+      "mean_shap": 0.028032447117663204,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "outcomes",
-      "mean_shap": 0.023539953738614675,
+      "mean_shap": 0.024980006805647898,
+      "doc_share": 0.5
+    },
+    {
+      "term": "analyzing",
+      "mean_shap": 0.020898698533423854,
       "doc_share": 0.5
     },
     {
       "term": "ability",
-      "mean_shap": 0.021135600584689957,
+      "mean_shap": 0.020740147265978757,
       "doc_share": 0.8333333333333334
-    },
-    {
-      "term": "analyzing",
-      "mean_shap": 0.020756083803708265,
-      "doc_share": 0.5
     }
   ],
   "cloud architect": [
     {
       "term": "cloud security",
-      "mean_shap": 0.13588434515398706,
+      "mean_shap": 0.1456457696028158,
       "doc_share": 1.0
     },
     {
       "term": "infrastructure",
-      "mean_shap": 0.11197807972006672,
+      "mean_shap": 0.12176834370999691,
       "doc_share": 1.0
     },
     {
       "term": "cloud migration",
-      "mean_shap": 0.07180285366985381,
+      "mean_shap": 0.07797581477410367,
       "doc_share": 1.0
     },
     {
       "term": "solutions architect",
-      "mean_shap": 0.069357847808855,
+      "mean_shap": 0.07504684642027815,
       "doc_share": 1.0
     },
     {
-      "term": "implement cloud",
-      "mean_shap": 0.0640970120328929,
-      "doc_share": 0.6666666666666666
-    },
-    {
-      "term": "gcp azure",
-      "mean_shap": 0.059189995253782844,
-      "doc_share": 0.6666666666666666
-    },
-    {
       "term": "routing",
-      "mean_shap": 0.055292247366932584,
+      "mean_shap": 0.06107060168729692,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "environments",
-      "mean_shap": 0.052481063128228395,
+      "mean_shap": 0.05741161955009527,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "cost",
-      "mean_shap": 0.0507676362813884,
+      "mean_shap": 0.05668017618035784,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "professional cloud",
-      "mean_shap": 0.04799234723126152,
+      "mean_shap": 0.0534819971048768,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "ansible",
-      "mean_shap": 0.04599700770455658,
+      "mean_shap": 0.0476973484678131,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "compliance",
-      "mean_shap": 0.03592117705976941,
+      "mean_shap": 0.03884124777076416,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "network security",
-      "mean_shap": 0.03532854501520039,
+      "mean_shap": 0.03807861590713949,
       "doc_share": 0.6666666666666666
     },
     {
-      "term": "aws certified",
-      "mean_shap": 0.03453681050453563,
-      "doc_share": 1.0
+      "term": "availability",
+      "mean_shap": 0.03751105685993325,
+      "doc_share": 0.6666666666666666
     },
     {
       "term": "cloud architect",
-      "mean_shap": 0.03307227977759936,
+      "mean_shap": 0.03592855865012087,
       "doc_share": 1.0
+    },
+    {
+      "term": "wan",
+      "mean_shap": 0.03443512290010932,
+      "doc_share": 0.3333333333333333
+    },
+    {
+      "term": "managing",
+      "mean_shap": 0.02976347971294579,
+      "doc_share": 0.6666666666666666
     }
   ],
   "content writer": [
     {
       "term": "posts",
-      "mean_shap": 0.17339413337930681,
-      "doc_share": 1.0
-    },
-    {
-      "term": "traffic",
-      "mean_shap": 0.09080260149042474,
-      "doc_share": 1.0
-    },
-    {
-      "term": "management systems",
-      "mean_shap": 0.08761367523311678,
+      "mean_shap": 0.18138796765883164,
       "doc_share": 1.0
     },
     {
       "term": "strategies",
-      "mean_shap": 0.0864905368793815,
+      "mean_shap": 0.09712989823109885,
+      "doc_share": 1.0
+    },
+    {
+      "term": "management systems",
+      "mean_shap": 0.09591296066550256,
+      "doc_share": 1.0
+    },
+    {
+      "term": "traffic",
+      "mean_shap": 0.0911998138079555,
       "doc_share": 1.0
     },
     {
       "term": "compelling",
-      "mean_shap": 0.08249031204458213,
+      "mean_shap": 0.087897504350864,
       "doc_share": 1.0
     },
     {
       "term": "drives",
-      "mean_shap": 0.08122187848294246,
+      "mean_shap": 0.08566090788037935,
       "doc_share": 1.0
     },
     {
       "term": "consistent",
-      "mean_shap": 0.07124267422789854,
+      "mean_shap": 0.08001836182864075,
       "doc_share": 1.0
     },
     {
       "term": "keyword research",
-      "mean_shap": 0.06714249919269916,
+      "mean_shap": 0.07259759106575152,
       "doc_share": 1.0
     },
     {
       "term": "audits",
-      "mean_shap": 0.06366198964339616,
+      "mean_shap": 0.0657965808278963,
       "doc_share": 1.0
     },
     {
       "term": "engaging",
-      "mean_shap": 0.062265565639111876,
+      "mean_shap": 0.06545185498855025,
       "doc_share": 1.0
     },
     {
       "term": "articles",
-      "mean_shap": 0.05834850443111146,
+      "mean_shap": 0.06406855752347705,
       "doc_share": 1.0
     },
     {
       "term": "engine rankings",
-      "mean_shap": 0.05690817943068727,
+      "mean_shap": 0.059521617742815225,
       "doc_share": 1.0
     },
     {
       "term": "seo",
-      "mean_shap": 0.05423295855612276,
+      "mean_shap": 0.059327677768286013,
+      "doc_share": 1.0
+    },
+    {
+      "term": "content",
+      "mean_shap": 0.0578124517549049,
       "doc_share": 1.0
     },
     {
       "term": "media",
-      "mean_shap": 0.05357272761455312,
-      "doc_share": 1.0
-    },
-    {
-      "term": "blog",
-      "mean_shap": 0.0476887795130125,
+      "mean_shap": 0.055937948130445746,
       "doc_share": 1.0
     }
   ],
   "cybersecurity specialist": [
     {
       "term": "security",
-      "mean_shap": 0.12164775933126715,
+      "mean_shap": 0.13335853962068658,
       "doc_share": 1.0
     },
     {
       "term": "networks",
-      "mean_shap": 0.06266593127424835,
+      "mean_shap": 0.06832141886305125,
       "doc_share": 1.0
     },
     {
       "term": "vulnerability assessment",
-      "mean_shap": 0.061160093759224994,
+      "mean_shap": 0.06306900379256125,
       "doc_share": 1.0
     },
     {
       "term": "training",
-      "mean_shap": 0.059084745382559,
+      "mean_shap": 0.062400593151408466,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "incident response",
-      "mean_shap": 0.056765278330964154,
+      "mean_shap": 0.05766214598203447,
       "doc_share": 1.0
     },
     {
       "term": "audits",
-      "mean_shap": 0.039321401020021886,
+      "mean_shap": 0.04088781848978699,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "recovery",
-      "mean_shap": 0.03659524623660403,
+      "mean_shap": 0.03826481338620016,
       "doc_share": 0.6666666666666666
-    },
-    {
-      "term": "member",
-      "mean_shap": 0.02865532855459575,
-      "doc_share": 0.3333333333333333
-    },
-    {
-      "term": "certified",
-      "mean_shap": 0.028009359638490893,
-      "doc_share": 0.3333333333333333
     },
     {
       "term": "availability",
-      "mean_shap": 0.027718434460792103,
+      "mean_shap": 0.03276018826174488,
       "doc_share": 0.6666666666666666
     },
     {
-      "term": "protocols",
-      "mean_shap": 0.02743173465205036,
-      "doc_share": 1.0
+      "term": "certified",
+      "mean_shap": 0.031822702664739036,
+      "doc_share": 0.3333333333333333
     },
     {
-      "term": "expertise",
-      "mean_shap": 0.026525331005988296,
+      "term": "member",
+      "mean_shap": 0.03181888322815576,
+      "doc_share": 0.3333333333333333
+    },
+    {
+      "term": "protocols",
+      "mean_shap": 0.029144242698533513,
       "doc_share": 1.0
     },
     {
       "term": "compliance",
-      "mean_shap": 0.025599478133182887,
+      "mean_shap": 0.02746726522649015,
       "doc_share": 1.0
     },
     {
-      "term": "digital",
-      "mean_shap": 0.022559734972371657,
-      "doc_share": 0.6666666666666666
+      "term": "expertise",
+      "mean_shap": 0.027390262391896878,
+      "doc_share": 1.0
     },
     {
       "term": "procedures",
-      "mean_shap": 0.02246239992774175,
+      "mean_shap": 0.024666386244357314,
+      "doc_share": 0.6666666666666666
+    },
+    {
+      "term": "regulations",
+      "mean_shap": 0.02346886028868474,
       "doc_share": 0.6666666666666666
     }
   ],
   "data analyst": [
     {
       "term": "healthcare",
-      "mean_shap": 0.0726956351179422,
+      "mean_shap": 0.07453746423235581,
       "doc_share": 0.6063829787234043
     },
     {
       "term": "bi tools",
-      "mean_shap": 0.06281080113627009,
-      "doc_share": 0.5957446808510638
+      "mean_shap": 0.05578607227143897,
+      "doc_share": 0.5851063829787234
     },
     {
       "term": "actionable",
-      "mean_shap": 0.0437805873303043,
+      "mean_shap": 0.04643599517426857,
       "doc_share": 0.4148936170212766
     },
     {
       "term": "financial",
-      "mean_shap": 0.03638582514785772,
+      "mean_shap": 0.03547669097683533,
       "doc_share": 0.5638297872340425
     },
     {
       "term": "business growth",
-      "mean_shap": 0.029904951177975134,
+      "mean_shap": 0.0319073950961013,
       "doc_share": 0.723404255319149
     },
     {
       "term": "insights",
-      "mean_shap": 0.029285001420413848,
+      "mean_shap": 0.03159879253861413,
       "doc_share": 0.9787234042553191
     },
     {
-      "term": "intelligence bi",
-      "mean_shap": 0.0260174354902791,
-      "doc_share": 0.5638297872340425
-    },
-    {
       "term": "finance",
-      "mean_shap": 0.02450072511947812,
+      "mean_shap": 0.02481041084250198,
       "doc_share": 0.574468085106383
     },
     {
       "term": "statistical concepts",
-      "mean_shap": 0.021939524503300313,
-      "doc_share": 0.4787234042553192
-    },
-    {
-      "term": "creating",
-      "mean_shap": 0.020190559452113267,
+      "mean_shap": 0.023774425710748642,
       "doc_share": 0.4787234042553192
     },
     {
       "term": "data driven",
-      "mean_shap": 0.020187448428410703,
+      "mean_shap": 0.02259794048048479,
       "doc_share": 0.8191489361702128
     },
     {
+      "term": "creating",
+      "mean_shap": 0.021310103856691867,
+      "doc_share": 0.4787234042553192
+    },
+    {
+      "term": "business intelligence",
+      "mean_shap": 0.018947634867149517,
+      "doc_share": 0.7659574468085106
+    },
+    {
       "term": "expertise",
-      "mean_shap": 0.01779709366140365,
+      "mean_shap": 0.018468032579137164,
       "doc_share": 0.723404255319149
     },
     {
+      "term": "analyze",
+      "mean_shap": 0.01828776972108436,
+      "doc_share": 0.5531914893617021
+    },
+    {
       "term": "analyzing",
-      "mean_shap": 0.017514814985649,
+      "mean_shap": 0.01768055857003838,
       "doc_share": 0.44680851063829785
     },
     {
       "term": "retail",
-      "mean_shap": 0.017419119005041558,
+      "mean_shap": 0.017040766276071557,
       "doc_share": 0.2553191489361702
-    },
-    {
-      "term": "outcomes",
-      "mean_shap": 0.016197775047815072,
-      "doc_share": 0.4787234042553192
     }
   ],
   "data engineer": [
     {
       "term": "services",
-      "mean_shap": 0.047951230198181,
+      "mean_shap": 0.05095726838326825,
       "doc_share": 0.542713567839196
     },
     {
       "term": "pipeline",
-      "mean_shap": 0.044665365246686135,
+      "mean_shap": 0.04844567405848616,
       "doc_share": 0.6532663316582915
     },
     {
       "term": "cassandra",
-      "mean_shap": 0.03834369082599078,
+      "mean_shap": 0.0412711954762498,
       "doc_share": 0.5326633165829145
     },
     {
       "term": "data quality",
-      "mean_shap": 0.03644576488625329,
+      "mean_shap": 0.039361909147319546,
       "doc_share": 0.6733668341708543
     },
     {
       "term": "data warehousing",
-      "mean_shap": 0.03296400036207277,
+      "mean_shap": 0.03327478546888118,
       "doc_share": 0.7989949748743719
     },
     {
-      "term": "healthcare",
-      "mean_shap": 0.02849181853924888,
-      "doc_share": 0.3065326633165829
-    },
-    {
       "term": "data technologies",
-      "mean_shap": 0.02819805261513293,
+      "mean_shap": 0.030954369298985113,
       "doc_share": 0.5276381909547738
     },
     {
+      "term": "healthcare",
+      "mean_shap": 0.02910457743062133,
+      "doc_share": 0.3065326633165829
+    },
+    {
       "term": "scalable data",
-      "mean_shap": 0.02518363603537255,
+      "mean_shap": 0.02791118088702487,
       "doc_share": 0.4723618090452261
     },
     {
       "term": "apache beam",
-      "mean_shap": 0.021346927969820143,
+      "mean_shap": 0.02394361299544131,
       "doc_share": 0.5979899497487438
     },
     {
       "term": "deployed",
-      "mean_shap": 0.02100188850442911,
+      "mean_shap": 0.021659517978802237,
       "doc_share": 0.5829145728643216
     },
     {
       "term": "processing",
-      "mean_shap": 0.01996360514187758,
+      "mean_shap": 0.021534412177462083,
       "doc_share": 0.8542713567839196
     },
     {
       "term": "analytics platform",
-      "mean_shap": 0.01811847234418699,
+      "mean_shap": 0.019172321547604565,
       "doc_share": 0.23618090452261306
     },
     {
-      "term": "database administration",
-      "mean_shap": 0.017750435795363714,
-      "doc_share": 0.3165829145728643
-    },
-    {
-      "term": "solution",
-      "mean_shap": 0.01761153547243357,
-      "doc_share": 0.35175879396984927
+      "term": "data engineering",
+      "mean_shap": 0.018768651427141327,
+      "doc_share": 0.6733668341708543
     },
     {
       "term": "nosql",
-      "mean_shap": 0.01667544760002407,
+      "mean_shap": 0.01839049275089633,
       "doc_share": 0.5477386934673367
+    },
+    {
+      "term": "solution",
+      "mean_shap": 0.018240785262631978,
+      "doc_share": 0.35175879396984927
     }
   ],
   "data scientist": [
     {
       "term": "predictive",
-      "mean_shap": 0.032401970123408744,
+      "mean_shap": 0.03525400256504504,
       "doc_share": 0.8917748917748918
     },
     {
       "term": "business growth",
-      "mean_shap": 0.02754243464450604,
+      "mean_shap": 0.030233632733211644,
       "doc_share": 0.7316017316017316
     },
     {
       "term": "models",
-      "mean_shap": 0.026178667021149953,
+      "mean_shap": 0.028961732864146862,
       "doc_share": 0.961038961038961
     },
     {
       "term": "networks",
-      "mean_shap": 0.02436693374644419,
+      "mean_shap": 0.02739860940647554,
       "doc_share": 0.3463203463203463
     },
     {
-      "term": "insights",
-      "mean_shap": 0.024302159709684922,
-      "doc_share": 0.9134199134199135
-    },
-    {
       "term": "learning",
-      "mean_shap": 0.023731175862340623,
+      "mean_shap": 0.02703068969053749,
       "doc_share": 1.0
     },
     {
+      "term": "insights",
+      "mean_shap": 0.02692295366308721,
+      "doc_share": 0.9134199134199135
+    },
+    {
       "term": "deployed",
-      "mean_shap": 0.023438063301905787,
+      "mean_shap": 0.024576362239993783,
       "doc_share": 0.6536796536796536
     },
     {
       "term": "healthcare",
-      "mean_shap": 0.02184720849539395,
+      "mean_shap": 0.022523950840140482,
       "doc_share": 0.24675324675324675
     },
     {
       "term": "data driven",
-      "mean_shap": 0.018162323570611975,
+      "mean_shap": 0.02077103020712182,
       "doc_share": 0.8138528138528138
     },
     {
       "term": "classification",
-      "mean_shap": 0.015171785004745,
+      "mean_shap": 0.016839757330765842,
       "doc_share": 0.3203463203463203
     },
     {
-      "term": "retail",
-      "mean_shap": 0.015034009779855093,
-      "doc_share": 0.23809523809523808
-    },
-    {
       "term": "regression",
-      "mean_shap": 0.014857342999110497,
+      "mean_shap": 0.016827916980311365,
       "doc_share": 0.5800865800865801
     },
     {
-      "term": "rates",
-      "mean_shap": 0.014265839235471724,
-      "doc_share": 0.26406926406926406
-    },
-    {
       "term": "prices",
-      "mean_shap": 0.013378527891388612,
+      "mean_shap": 0.015318284618740474,
       "doc_share": 0.3246753246753247
     },
     {
+      "term": "rates",
+      "mean_shap": 0.015023850723429924,
+      "doc_share": 0.26406926406926406
+    },
+    {
       "term": "data mining",
-      "mean_shap": 0.013323369319631934,
+      "mean_shap": 0.014947508730273281,
       "doc_share": 0.2987012987012987
+    },
+    {
+      "term": "libraries",
+      "mean_shap": 0.01493408638875492,
+      "doc_share": 0.42857142857142855
     }
   ],
   "database administrator": [
     {
-      "term": "database",
-      "mean_shap": 0.12100143498613561,
+      "term": "recovery",
+      "mean_shap": 0.14046124808394025,
       "doc_share": 1.0
     },
     {
-      "term": "backup recovery",
-      "mean_shap": 0.11370503562253412,
+      "term": "database",
+      "mean_shap": 0.1393662832313975,
+      "doc_share": 1.0
+    },
+    {
+      "term": "backup",
+      "mean_shap": 0.11217657599305182,
       "doc_share": 1.0
     },
     {
       "term": "management systems",
-      "mean_shap": 0.08875908365203317,
+      "mean_shap": 0.09883712758909902,
       "doc_share": 0.75
     },
     {
       "term": "security",
-      "mean_shap": 0.0828710319443691,
+      "mean_shap": 0.09182278153344568,
       "doc_share": 1.0
     },
     {
       "term": "performance",
-      "mean_shap": 0.0783075997662731,
+      "mean_shap": 0.08425978296381623,
       "doc_share": 1.0
     },
     {
-      "term": "oracle certified",
-      "mean_shap": 0.04758442825122523,
-      "doc_share": 0.75
+      "term": "oracle",
+      "mean_shap": 0.056674092361459476,
+      "doc_share": 1.0
     },
     {
       "term": "strategies",
-      "mean_shap": 0.03718534582679835,
+      "mean_shap": 0.04197940440782498,
       "doc_share": 0.5
     },
     {
       "term": "optimization",
-      "mean_shap": 0.034685717774735315,
+      "mean_shap": 0.03719788392688097,
       "doc_share": 1.0
     },
     {
       "term": "managing",
-      "mean_shap": 0.03149928281068001,
+      "mean_shap": 0.03339733635971418,
       "doc_share": 0.75
     },
     {
-      "term": "policies",
-      "mean_shap": 0.02550097462253312,
+      "term": "availability",
+      "mean_shap": 0.029624214114306525,
       "doc_share": 0.5
     },
     {
-      "term": "availability",
-      "mean_shap": 0.024870627690887437,
+      "term": "policies",
+      "mean_shap": 0.027886554940697153,
+      "doc_share": 0.5
+    },
+    {
+      "term": "nosql",
+      "mean_shap": 0.026490959215821466,
       "doc_share": 0.5
     },
     {
       "term": "enterprise",
-      "mean_shap": 0.02452808276102138,
+      "mean_shap": 0.024825253166843836,
       "doc_share": 0.25
     },
     {
-      "term": "nosql",
-      "mean_shap": 0.024164293839356633,
-      "doc_share": 0.5
-    },
-    {
       "term": "procedures",
-      "mean_shap": 0.02211211753587569,
+      "mean_shap": 0.024751686851821775,
       "doc_share": 0.5
-    },
-    {
-      "term": "mysql",
-      "mean_shap": 0.018114644690461496,
-      "doc_share": 0.75
     }
   ],
   "devops engineer": [
     {
       "term": "cicd",
-      "mean_shap": 0.0950871593830397,
+      "mean_shap": 0.10318442059562058,
       "doc_share": 0.9090909090909091
     },
     {
-      "term": "monitoring logging",
-      "mean_shap": 0.07865036635134856,
+      "term": "logging",
+      "mean_shap": 0.09243037474249598,
       "doc_share": 0.8181818181818182
     },
     {
       "term": "infrastructure",
-      "mean_shap": 0.07448747710974983,
+      "mean_shap": 0.08114257478784413,
       "doc_share": 0.8181818181818182
     },
     {
       "term": "ansible",
-      "mean_shap": 0.06138143989846198,
+      "mean_shap": 0.06340070140779591,
       "doc_share": 0.7272727272727273
     },
     {
       "term": "deployment",
-      "mean_shap": 0.054498415042654486,
+      "mean_shap": 0.05242970131904199,
       "doc_share": 1.0
     },
     {
-      "term": "prometheus",
-      "mean_shap": 0.04672230947244602,
-      "doc_share": 0.7272727272727273
-    },
-    {
       "term": "orchestration",
-      "mean_shap": 0.04419677410498662,
+      "mean_shap": 0.05149493487987167,
       "doc_share": 0.5454545454545454
     },
     {
       "term": "jenkins",
-      "mean_shap": 0.04047331814269879,
+      "mean_shap": 0.04985064227182685,
       "doc_share": 1.0
     },
     {
+      "term": "prometheus",
+      "mean_shap": 0.04937758020183185,
+      "doc_share": 0.7272727272727273
+    },
+    {
       "term": "containerization",
-      "mean_shap": 0.03652902755103737,
+      "mean_shap": 0.04921561100453202,
       "doc_share": 0.9090909090909091
     },
     {
       "term": "elk",
-      "mean_shap": 0.030949844763958487,
+      "mean_shap": 0.033695748309924965,
       "doc_share": 0.45454545454545453
     },
     {
       "term": "innovation",
-      "mean_shap": 0.030388512464609187,
+      "mean_shap": 0.03150097898993151,
       "doc_share": 0.6363636363636364
     },
     {
-      "term": "linux administration",
-      "mean_shap": 0.02781216190533543,
-      "doc_share": 0.45454545454545453
-    },
-    {
       "term": "troubleshooting",
-      "mean_shap": 0.024674590244996127,
+      "mean_shap": 0.026549908781654422,
       "doc_share": 0.2727272727272727
     },
     {
       "term": "maintaining",
-      "mean_shap": 0.02156891538220449,
+      "mean_shap": 0.023126615249336555,
       "doc_share": 0.8181818181818182
     },
     {
       "term": "linux professional",
-      "mean_shap": 0.021194700696437942,
+      "mean_shap": 0.022844342123249387,
+      "doc_share": 0.2727272727272727
+    },
+    {
+      "term": "availability",
+      "mean_shap": 0.021534633007917317,
       "doc_share": 0.2727272727272727
     }
   ],
   "digital marketing specialist": [
     {
       "term": "digital",
-      "mean_shap": 0.11888791581314241,
+      "mean_shap": 0.11905033532929038,
       "doc_share": 1.0
     },
     {
       "term": "rates",
-      "mean_shap": 0.10114977981152297,
+      "mean_shap": 0.10350636059215242,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "strategies",
-      "mean_shap": 0.08684410021076583,
+      "mean_shap": 0.09745414260177633,
       "doc_share": 1.0
     },
     {
       "term": "traffic",
-      "mean_shap": 0.07616810162985123,
+      "mean_shap": 0.07639696172056994,
       "doc_share": 1.0
     },
     {
       "term": "media",
-      "mean_shap": 0.05241982176304888,
+      "mean_shap": 0.05461559121947473,
       "doc_share": 1.0
     },
     {
       "term": "business growth",
-      "mean_shap": 0.0437688052764497,
+      "mean_shap": 0.04549367305851018,
       "doc_share": 1.0
     },
     {
       "term": "posts",
-      "mean_shap": 0.041396836091439425,
+      "mean_shap": 0.043111155519303994,
       "doc_share": 0.5
     },
     {
       "term": "website performance",
-      "mean_shap": 0.03691055953576306,
+      "mean_shap": 0.040280607841679965,
       "doc_share": 0.3333333333333333
     },
     {
-      "term": "conversion",
-      "mean_shap": 0.03643505005078553,
-      "doc_share": 0.5
+      "term": "keyword research",
+      "mean_shap": 0.03848848410523525,
+      "doc_share": 0.6666666666666666
     },
     {
       "term": "content marketing",
-      "mean_shap": 0.036092222759906735,
+      "mean_shap": 0.03744981986068992,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "drive",
-      "mean_shap": 0.035799999818217916,
+      "mean_shap": 0.03664697080484011,
       "doc_share": 0.8333333333333334
-    },
-    {
-      "term": "keyword research",
-      "mean_shap": 0.03560842587079172,
-      "doc_share": 0.6666666666666666
     },
     {
       "term": "engagement",
-      "mean_shap": 0.034809316491803466,
+      "mean_shap": 0.03640331386746703,
       "doc_share": 0.8333333333333334
     },
     {
-      "term": "creating",
-      "mean_shap": 0.03364309771951024,
+      "term": "conversion",
+      "mean_shap": 0.03575937555547412,
       "doc_share": 0.5
     },
     {
-      "term": "increase",
-      "mean_shap": 0.03293513123776849,
-      "doc_share": 1.0
+      "term": "creating",
+      "mean_shap": 0.0349750659981245,
+      "doc_share": 0.5
+    },
+    {
+      "term": "campaign",
+      "mean_shap": 0.034017712272886025,
+      "doc_share": 0.8333333333333334
     }
   ],
   "game developer": [
     {
       "term": "ai",
-      "mean_shap": 0.13230597696899152,
+      "mean_shap": 0.1257391375364606,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "gaming",
-      "mean_shap": 0.06561294441878675,
+      "mean_shap": 0.06688531512985796,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "creating",
-      "mean_shap": 0.060982394290135356,
+      "mean_shap": 0.06430236186305886,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "engaging",
-      "mean_shap": 0.06047648865558944,
+      "mean_shap": 0.06380068510960543,
+      "doc_share": 1.0
+    },
+    {
+      "term": "game developer",
+      "mean_shap": 0.04894472340077168,
       "doc_share": 1.0
     },
     {
       "term": "immersive",
-      "mean_shap": 0.04512583871809716,
+      "mean_shap": 0.04855234774865438,
       "doc_share": 0.8333333333333334
     },
     {
-      "term": "game developer",
-      "mean_shap": 0.04330264362447415,
-      "doc_share": 1.0
-    },
-    {
       "term": "environments",
-      "mean_shap": 0.03445429452290264,
+      "mean_shap": 0.036775007490487906,
       "doc_share": 0.5
     },
     {
       "term": "titles",
-      "mean_shap": 0.0317625108603062,
+      "mean_shap": 0.03279139559032832,
       "doc_share": 0.5
     },
     {
       "term": "3d models",
-      "mean_shap": 0.03021846613077471,
+      "mean_shap": 0.031700093970382634,
       "doc_share": 0.5
     },
     {
       "term": "expertise",
-      "mean_shap": 0.02790997044013741,
+      "mean_shap": 0.028977321224037993,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "animations",
-      "mean_shap": 0.0249134091670266,
-      "doc_share": 0.5
-    },
-    {
-      "term": "cplusplus",
-      "mean_shap": 0.022531060839942673,
+      "mean_shap": 0.027229100317305605,
       "doc_share": 0.5
     },
     {
       "term": "utilized",
-      "mean_shap": 0.021250526747764977,
+      "mean_shap": 0.023378195264385643,
       "doc_share": 0.6666666666666666
     },
     {
+      "term": "cplusplus",
+      "mean_shap": 0.022059469883451227,
+      "doc_share": 0.5
+    },
+    {
       "term": "detection",
-      "mean_shap": 0.018753625413817508,
+      "mean_shap": 0.020255243227251408,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "multiple platforms",
-      "mean_shap": 0.01458828559505858,
+      "mean_shap": 0.015115244908982245,
       "doc_share": 0.16666666666666666
     }
   ],
   "graphic designer": [
     {
       "term": "visual",
-      "mean_shap": 0.1589395882562441,
+      "mean_shap": 0.16134496763389464,
       "doc_share": 1.0
     },
     {
       "term": "logos",
-      "mean_shap": 0.06441593493572724,
+      "mean_shap": 0.06544866629937221,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "graphics",
-      "mean_shap": 0.05521576290860552,
+      "mean_shap": 0.059683434055659346,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "flyers",
-      "mean_shap": 0.042577494920515935,
+      "mean_shap": 0.04387758381495698,
       "doc_share": 0.5714285714285714
     },
     {
       "term": "including",
-      "mean_shap": 0.04119312933737819,
+      "mean_shap": 0.042978792707695716,
       "doc_share": 1.0
     },
     {
       "term": "engaging",
-      "mean_shap": 0.04064269629278584,
+      "mean_shap": 0.042901727960064195,
       "doc_share": 1.0
     },
     {
       "term": "creating",
-      "mean_shap": 0.039492050563873136,
+      "mean_shap": 0.041522045486595396,
       "doc_share": 0.7142857142857143
     },
     {
       "term": "designs",
-      "mean_shap": 0.033922795684944794,
+      "mean_shap": 0.03793701491591407,
       "doc_share": 1.0
     },
     {
       "term": "posters",
-      "mean_shap": 0.03250245644579791,
+      "mean_shap": 0.035169288484711375,
+      "doc_share": 0.8571428571428571
+    },
+    {
+      "term": "studio",
+      "mean_shap": 0.03080257047847543,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "digital",
-      "mean_shap": 0.029808142984928204,
+      "mean_shap": 0.02990984039280818,
       "doc_share": 0.5714285714285714
     },
     {
-      "term": "studio",
-      "mean_shap": 0.028531906519396626,
-      "doc_share": 0.8571428571428571
-    },
-    {
       "term": "typography",
-      "mean_shap": 0.026847454518104864,
+      "mean_shap": 0.028915664465617646,
       "doc_share": 0.7142857142857143
     },
     {
       "term": "media",
-      "mean_shap": 0.02654444296926504,
+      "mean_shap": 0.027803133916798648,
+      "doc_share": 0.8571428571428571
+    },
+    {
+      "term": "consistency",
+      "mean_shap": 0.02733444916986973,
       "doc_share": 0.8571428571428571
     },
     {
       "term": "print materials",
-      "mean_shap": 0.025910060136439737,
-      "doc_share": 0.5714285714285714
-    },
-    {
-      "term": "understand",
-      "mean_shap": 0.024764052178744198,
+      "mean_shap": 0.027311067056502714,
       "doc_share": 0.5714285714285714
     }
   ],
   "human resources specialist": [
     {
       "term": "training",
-      "mean_shap": 0.15476244790808658,
+      "mean_shap": 0.1620094140050341,
       "doc_share": 1.0
     },
     {
       "term": "policy",
-      "mean_shap": 0.10437481148130401,
+      "mean_shap": 0.10995717604938642,
       "doc_share": 1.0
     },
     {
       "term": "drafting",
-      "mean_shap": 0.07340681649438863,
+      "mean_shap": 0.07556189178072875,
       "doc_share": 0.8
     },
     {
-      "term": "policies procedures",
-      "mean_shap": 0.06317856395724505,
+      "term": "policies",
+      "mean_shap": 0.06900685085907395,
       "doc_share": 1.0
     },
     {
       "term": "regulatory requirements",
-      "mean_shap": 0.06295546892192533,
+      "mean_shap": 0.06667983353709751,
       "doc_share": 0.8
     },
     {
       "term": "enhance",
-      "mean_shap": 0.06168375381301235,
+      "mean_shap": 0.06237813060562371,
       "doc_share": 0.8
     },
     {
       "term": "compliance",
-      "mean_shap": 0.04736335062599948,
+      "mean_shap": 0.05059108272836943,
+      "doc_share": 1.0
+    },
+    {
+      "term": "procedures",
+      "mean_shap": 0.047274877806695315,
       "doc_share": 1.0
     },
     {
       "term": "conflicts",
-      "mean_shap": 0.043588351183989696,
+      "mean_shap": 0.045778909628374075,
       "doc_share": 0.8
     },
     {
       "term": "resources",
-      "mean_shap": 0.04252751202946893,
+      "mean_shap": 0.04344531452618533,
       "doc_share": 1.0
     },
     {
       "term": "performance",
-      "mean_shap": 0.0352147239413495,
+      "mean_shap": 0.03697968350915744,
+      "doc_share": 1.0
+    },
+    {
+      "term": "employee",
+      "mean_shap": 0.0349939082012974,
       "doc_share": 1.0
     },
     {
       "term": "fostering",
-      "mean_shap": 0.02674818878434456,
+      "mean_shap": 0.0283337526008824,
       "doc_share": 0.4
     },
     {
       "term": "regulations",
-      "mean_shap": 0.022792583783198626,
+      "mean_shap": 0.02404658289536856,
       "doc_share": 0.6
     },
     {
       "term": "programs",
-      "mean_shap": 0.022788373120247167,
-      "doc_share": 1.0
-    },
-    {
-      "term": "employee skills",
-      "mean_shap": 0.022543596572634966,
-      "doc_share": 0.8
-    },
-    {
-      "term": "management",
-      "mean_shap": 0.021378774410852015,
+      "mean_shap": 0.02376341991111474,
       "doc_share": 1.0
     }
   ],
   "machine learning engineer": [
     {
       "term": "training",
-      "mean_shap": 0.13842144706555365,
+      "mean_shap": 0.1482285080651672,
       "doc_share": 1.0
     },
     {
-      "term": "learning models",
-      "mean_shap": 0.06005453133909324,
+      "term": "models",
+      "mean_shap": 0.0759593652574952,
       "doc_share": 1.0
     },
     {
       "term": "ai",
-      "mean_shap": 0.05841096757294687,
+      "mean_shap": 0.0567042586985844,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "drive innovation",
-      "mean_shap": 0.04609647180190559,
+      "mean_shap": 0.04875162261393343,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "pytorch",
-      "mean_shap": 0.042077963383364454,
+      "mean_shap": 0.04614516987843905,
       "doc_share": 0.8333333333333334
     },
     {
+      "term": "learning",
+      "mean_shap": 0.04314720713309004,
+      "doc_share": 1.0
+    },
+    {
       "term": "networks",
-      "mean_shap": 0.0390150772783489,
+      "mean_shap": 0.04313422129558025,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "deploying",
-      "mean_shap": 0.038006646135849566,
+      "mean_shap": 0.04060307690400287,
       "doc_share": 1.0
     },
     {
       "term": "business growth",
-      "mean_shap": 0.03558141401029663,
+      "mean_shap": 0.03851954195266736,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "deployed",
-      "mean_shap": 0.02756835407618728,
-      "doc_share": 0.6666666666666666
-    },
-    {
-      "term": "deployment",
-      "mean_shap": 0.026008500356141617,
+      "mean_shap": 0.02841679037498897,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "machine",
-      "mean_shap": 0.0237333964571188,
+      "mean_shap": 0.02650317190525481,
       "doc_share": 1.0
     },
     {
-      "term": "production",
-      "mean_shap": 0.023595118878993643,
-      "doc_share": 0.8333333333333334
+      "term": "deployment",
+      "mean_shap": 0.025191052224695518,
+      "doc_share": 0.6666666666666666
     },
     {
       "term": "classification",
-      "mean_shap": 0.021944136164637928,
-      "doc_share": 0.3333333333333333
-    },
-    {
-      "term": "increase accuracy",
-      "mean_shap": 0.021812299510816955,
+      "mean_shap": 0.024087608744515362,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "delivering",
-      "mean_shap": 0.02132317096527263,
+      "mean_shap": 0.022625986343085287,
+      "doc_share": 0.8333333333333334
+    },
+    {
+      "term": "production",
+      "mean_shap": 0.019907567999218636,
       "doc_share": 0.8333333333333334
     }
   ],
   "mobile app developer": [
     {
       "term": "android",
-      "mean_shap": 0.13857466217550532,
+      "mean_shap": 0.14373743767269417,
       "doc_share": 1.0
     },
     {
       "term": "swift",
-      "mean_shap": 0.09147799545490987,
+      "mean_shap": 0.0931119370410709,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "app developer",
-      "mean_shap": 0.0746679002717771,
+      "mean_shap": 0.07783560080946544,
       "doc_share": 1.0
     },
     {
       "term": "ios",
-      "mean_shap": 0.06684710602176366,
-      "doc_share": 1.0
-    },
-    {
-      "term": "design app",
-      "mean_shap": 0.05693834209968399,
+      "mean_shap": 0.07475065433683604,
       "doc_share": 1.0
     },
     {
       "term": "app store",
-      "mean_shap": 0.05349774784154277,
-      "doc_share": 1.0
-    },
-    {
-      "term": "deployment",
-      "mean_shap": 0.05336172719548914,
+      "mean_shap": 0.05804626338191939,
       "doc_share": 1.0
     },
     {
       "term": "deployed applications",
-      "mean_shap": 0.053024220775930886,
+      "mean_shap": 0.05392427555596426,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "deploying",
-      "mean_shap": 0.048742107237725894,
+      "mean_shap": 0.05132900392038797,
       "doc_share": 1.0
     },
     {
-      "term": "programming language",
-      "mean_shap": 0.044855773565081025,
-      "doc_share": 1.0
-    },
-    {
-      "term": "uiux",
-      "mean_shap": 0.04238193485482136,
+      "term": "deployment",
+      "mean_shap": 0.050907471871487864,
       "doc_share": 1.0
     },
     {
       "term": "performance",
-      "mean_shap": 0.04218033857039923,
+      "mean_shap": 0.04484001056750884,
       "doc_share": 1.0
     },
     {
-      "term": "integration backend",
-      "mean_shap": 0.0309314575771298,
-      "doc_share": 0.3333333333333333
+      "term": "uiux",
+      "mean_shap": 0.04348882205324945,
+      "doc_share": 1.0
+    },
+    {
+      "term": "programming language",
+      "mean_shap": 0.03587227379472819,
+      "doc_share": 1.0
     },
     {
       "term": "backend services",
-      "mean_shap": 0.028946015857235177,
+      "mean_shap": 0.033048574090795056,
       "doc_share": 0.3333333333333333
     },
     {
       "term": "debugging",
-      "mean_shap": 0.026192330028495955,
+      "mean_shap": 0.027431725192526974,
+      "doc_share": 0.6666666666666666
+    },
+    {
+      "term": "studio",
+      "mean_shap": 0.026698025410870418,
+      "doc_share": 0.6666666666666666
+    },
+    {
+      "term": "utilized",
+      "mean_shap": 0.026538654335494283,
       "doc_share": 0.6666666666666666
     }
   ],
   "network engineer": [
     {
       "term": "wan",
-      "mean_shap": 0.19704800333059644,
+      "mean_shap": 0.20189228494083103,
       "doc_share": 1.0
     },
     {
       "term": "lan",
-      "mean_shap": 0.1880894035891799,
+      "mean_shap": 0.192162366342969,
       "doc_share": 1.0
     },
     {
       "term": "troubleshooting",
-      "mean_shap": 0.13464187241839995,
+      "mean_shap": 0.14354662445288272,
       "doc_share": 1.0
     },
     {
       "term": "routing",
-      "mean_shap": 0.1266771983093409,
+      "mean_shap": 0.1385634908678495,
       "doc_share": 1.0
     },
     {
-      "term": "routers switches",
-      "mean_shap": 0.0699918155723062,
-      "doc_share": 0.8333333333333334
-    },
-    {
       "term": "networks",
-      "mean_shap": 0.05828637454868668,
+      "mean_shap": 0.06322123636083583,
       "doc_share": 0.6666666666666666
     },
     {
       "term": "infrastructure",
-      "mean_shap": 0.05648063875350565,
+      "mean_shap": 0.06051750053519838,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "security",
-      "mean_shap": 0.05190060519292076,
+      "mean_shap": 0.056760118908665,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "protocols",
-      "mean_shap": 0.04073418619982235,
+      "mean_shap": 0.04329070311443592,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "performance",
-      "mean_shap": 0.037617646383579756,
+      "mean_shap": 0.03970923317497248,
+      "doc_share": 0.8333333333333334
+    },
+    {
+      "term": "switches",
+      "mean_shap": 0.03928855270034296,
+      "doc_share": 0.8333333333333334
+    },
+    {
+      "term": "routers",
+      "mean_shap": 0.03928855270034296,
       "doc_share": 0.8333333333333334
     },
     {
       "term": "connections",
-      "mean_shap": 0.03220197878501726,
+      "mean_shap": 0.03250967915976713,
       "doc_share": 0.5
-    },
-    {
-      "term": "expertise",
-      "mean_shap": 0.026975200615585292,
-      "doc_share": 1.0
     },
     {
       "term": "certified",
-      "mean_shap": 0.026476683306959747,
+      "mean_shap": 0.03003548580032687,
       "doc_share": 0.3333333333333333
+    },
+    {
+      "term": "expertise",
+      "mean_shap": 0.027743841690012764,
+      "doc_share": 1.0
     },
     {
       "term": "managing",
-      "mean_shap": 0.022968980390113802,
+      "mean_shap": 0.023775849477481976,
       "doc_share": 0.5
-    },
-    {
-      "term": "enterprise",
-      "mean_shap": 0.019460034353791497,
-      "doc_share": 0.3333333333333333
     }
   ],
   "product manager": [
     {
       "term": "market research",
-      "mean_shap": 0.09669962034598835,
+      "mean_shap": 0.10019350714371093,
       "doc_share": 0.883495145631068
     },
     {
-      "term": "technology",
-      "mean_shap": 0.04483800021560381,
-      "doc_share": 0.36893203883495146
-    },
-    {
       "term": "strategies",
-      "mean_shap": 0.03985696092128961,
+      "mean_shap": 0.0458968277666204,
       "doc_share": 0.6844660194174758
     },
     {
+      "term": "technology",
+      "mean_shap": 0.0458843449417963,
+      "doc_share": 0.36893203883495146
+    },
+    {
       "term": "product strategy",
-      "mean_shap": 0.033567793136959054,
+      "mean_shap": 0.038865215449294985,
       "doc_share": 0.6262135922330098
     },
     {
       "term": "led",
-      "mean_shap": 0.03355164175019174,
+      "mean_shap": 0.036569260340970314,
       "doc_share": 0.8155339805825242
     },
     {
       "term": "inform product",
-      "mean_shap": 0.03099004886212841,
+      "mean_shap": 0.03537336483707184,
       "doc_share": 0.8737864077669902
     },
     {
-      "term": "business growth",
-      "mean_shap": 0.028836605969481812,
-      "doc_share": 0.6699029126213593
-    },
-    {
-      "term": "increase",
-      "mean_shap": 0.02812797286770489,
-      "doc_share": 0.8640776699029126
-    },
-    {
-      "term": "prioritizing",
-      "mean_shap": 0.027081993021388973,
-      "doc_share": 0.32524271844660196
-    },
-    {
       "term": "competitor analysis",
-      "mean_shap": 0.026833352443861678,
+      "mean_shap": 0.03121183253816224,
       "doc_share": 0.30097087378640774
     },
     {
+      "term": "business growth",
+      "mean_shap": 0.031167394630789536,
+      "doc_share": 0.6699029126213593
+    },
+    {
+      "term": "prioritizing",
+      "mean_shap": 0.03006995778117453,
+      "doc_share": 0.32524271844660196
+    },
+    {
+      "term": "increase",
+      "mean_shap": 0.029455024627653967,
+      "doc_share": 0.8640776699029126
+    },
+    {
       "term": "management",
-      "mean_shap": 0.02302189562819938,
+      "mean_shap": 0.02581000377269881,
       "doc_share": 0.9902912621359223
     },
     {
       "term": "science",
-      "mean_shap": 0.02150510803002483,
+      "mean_shap": 0.022501964066914487,
       "doc_share": 0.32038834951456313
     },
     {
-      "term": "retail",
-      "mean_shap": 0.0193240887729033,
-      "doc_share": 0.24271844660194175
-    },
-    {
       "term": "opportunities",
-      "mean_shap": 0.019000368293676496,
+      "mean_shap": 0.019977169635664763,
       "doc_share": 0.46601941747572817
     },
     {
-      "term": "innovation",
-      "mean_shap": 0.017776261243392273,
-      "doc_share": 0.4077669902912621
+      "term": "launches",
+      "mean_shap": 0.019484178454111555,
+      "doc_share": 0.27184466019417475
+    },
+    {
+      "term": "retail",
+      "mean_shap": 0.018762619688510902,
+      "doc_share": 0.24271844660194175
     }
   ],
   "project manager": [
     {
       "term": "project manager",
-      "mean_shap": 0.07344274374743322,
+      "mean_shap": 0.08063330498874413,
       "doc_share": 1.0
     },
     {
       "term": "status",
-      "mean_shap": 0.06713421031664656,
+      "mean_shap": 0.07305094324381722,
       "doc_share": 0.7307692307692307
     },
     {
       "term": "plans",
-      "mean_shap": 0.050717316265975185,
+      "mean_shap": 0.053286611879829714,
       "doc_share": 0.8461538461538461
     },
     {
       "term": "budget",
-      "mean_shap": 0.04553439317016497,
+      "mean_shap": 0.04936398712098126,
       "doc_share": 0.9230769230769231
     },
     {
-      "term": "projects simultaneously",
-      "mean_shap": 0.041835781317421154,
-      "doc_share": 0.8846153846153846
-    },
-    {
-      "term": "budgeting cost",
-      "mean_shap": 0.04182245512792852,
-      "doc_share": 0.9615384615384616
-    },
-    {
-      "term": "multiple projects",
-      "mean_shap": 0.04048976725658134,
-      "doc_share": 0.9615384615384616
-    },
-    {
       "term": "team members",
-      "mean_shap": 0.038274513618131875,
+      "mean_shap": 0.046610278060724854,
       "doc_share": 0.8461538461538461
     },
     {
+      "term": "multiple projects",
+      "mean_shap": 0.044818630106453004,
+      "doc_share": 0.9615384615384616
+    },
+    {
+      "term": "projects simultaneously",
+      "mean_shap": 0.04456130693420399,
+      "doc_share": 0.8846153846153846
+    },
+    {
+      "term": "cost",
+      "mean_shap": 0.04344783169673609,
+      "doc_share": 0.9615384615384616
+    },
+    {
       "term": "management",
-      "mean_shap": 0.034813454001018936,
+      "mean_shap": 0.038644348810748505,
       "doc_share": 1.0
     },
     {
-      "term": "agile scrum",
-      "mean_shap": 0.03048977251856816,
-      "doc_share": 0.46153846153846156
-    },
-    {
       "term": "mitigation",
-      "mean_shap": 0.029552160876076976,
+      "mean_shap": 0.0336482389368332,
       "doc_share": 0.7692307692307693
     },
     {
-      "term": "planning executing",
-      "mean_shap": 0.024477521811494502,
-      "doc_share": 0.38461538461538464
-    },
-    {
       "term": "reports",
-      "mean_shap": 0.02322474069148968,
+      "mean_shap": 0.026031852491843643,
       "doc_share": 0.6153846153846154
     },
     {
       "term": "coordinated project",
-      "mean_shap": 0.023160013540711125,
+      "mean_shap": 0.025579942655608593,
       "doc_share": 0.38461538461538464
     },
     {
       "term": "documentation",
-      "mean_shap": 0.021616342637915134,
+      "mean_shap": 0.023607296652379865,
       "doc_share": 0.46153846153846156
+    },
+    {
+      "term": "meetings",
+      "mean_shap": 0.02237077535219229,
+      "doc_share": 0.46153846153846156
+    },
+    {
+      "term": "project coordinator",
+      "mean_shap": 0.02156536826538571,
+      "doc_share": 0.9230769230769231
     }
   ],
   "software developer": [
     {
       "term": "technology",
-      "mean_shap": 0.12604303395716768,
+      "mean_shap": 0.1346284632496603,
       "doc_share": 0.9583333333333334
     },
     {
-      "term": "nodejs express",
-      "mean_shap": 0.041976287974869714,
-      "doc_share": 0.8333333333333334
-    },
-    {
       "term": "react",
-      "mean_shap": 0.03393012265425183,
+      "mean_shap": 0.037518780828602896,
       "doc_share": 1.0
     },
     {
       "term": "android",
-      "mean_shap": 0.032373781596459955,
+      "mean_shap": 0.03464126642094684,
       "doc_share": 0.4583333333333333
     },
     {
       "term": "angular",
-      "mean_shap": 0.02825243271671983,
+      "mean_shap": 0.03248797051558445,
       "doc_share": 0.625
     },
     {
-      "term": "senior software",
-      "mean_shap": 0.02799267451103747,
-      "doc_share": 0.4166666666666667
-    },
-    {
       "term": "freelance web",
-      "mean_shap": 0.027371308760778906,
+      "mean_shap": 0.030453505668630126,
       "doc_share": 0.5
     },
     {
+      "term": "senior software",
+      "mean_shap": 0.02997986954570375,
+      "doc_share": 0.4166666666666667
+    },
+    {
       "term": "intern",
-      "mean_shap": 0.025554700997882974,
+      "mean_shap": 0.029372108413642423,
       "doc_share": 0.4166666666666667
     },
     {
       "term": "mysql",
-      "mean_shap": 0.02327030538490081,
+      "mean_shap": 0.026133975940147963,
       "doc_share": 0.9583333333333334
     },
     {
       "term": "developer",
-      "mean_shap": 0.021449579799297232,
+      "mean_shap": 0.02400484197768726,
       "doc_share": 1.0
     },
     {
-      "term": "collaborated qa",
-      "mean_shap": 0.02114761685085507,
-      "doc_share": 0.25
-    },
-    {
       "term": "commerce",
-      "mean_shap": 0.020803708325327786,
+      "mean_shap": 0.0227040332352258,
       "doc_share": 0.4166666666666667
     },
     {
       "term": "php",
-      "mean_shap": 0.0205012405255379,
+      "mean_shap": 0.022103167149224015,
       "doc_share": 0.2916666666666667
     },
     {
       "term": "postgresql",
-      "mean_shap": 0.018924285144519618,
+      "mean_shap": 0.021600771255386078,
       "doc_share": 0.625
     },
     {
-      "term": "js",
-      "mean_shap": 0.013819188808928408,
+      "term": "express",
+      "mean_shap": 0.01849092083885902,
+      "doc_share": 0.8333333333333334
+    },
+    {
+      "term": "mongodb",
+      "mean_shap": 0.017199438600320662,
+      "doc_share": 1.0
+    },
+    {
+      "term": "code",
+      "mean_shap": 0.014890163168651186,
       "doc_share": 0.8333333333333334
     }
   ],
   "software engineer": [
     {
       "term": "commerce platform",
-      "mean_shap": 0.04477699371893171,
+      "mean_shap": 0.04857240525004816,
       "doc_share": 0.494949494949495
     },
     {
       "term": "cplusplus",
-      "mean_shap": 0.03957307262248577,
+      "mean_shap": 0.04025707918263943,
       "doc_share": 0.696969696969697
     },
     {
       "term": "java",
-      "mean_shap": 0.022620621584381734,
+      "mean_shap": 0.026443086828125247,
       "doc_share": 0.9090909090909091
     },
     {
       "term": "algorithm",
-      "mean_shap": 0.019526147883756256,
+      "mean_shap": 0.022132392374468714,
       "doc_share": 0.1919191919191919
     },
     {
       "term": "senior software",
-      "mean_shap": 0.019355098781971752,
+      "mean_shap": 0.020520209279351862,
       "doc_share": 0.30303030303030304
     },
     {
       "term": "banking",
-      "mean_shap": 0.017420455555877224,
+      "mean_shap": 0.017584921844044584,
       "doc_share": 0.1919191919191919
     },
     {
-      "term": "collaborated qa",
-      "mean_shap": 0.016498812417505147,
-      "doc_share": 0.22727272727272727
-    },
-    {
       "term": "database management",
-      "mean_shap": 0.0156894285866965,
+      "mean_shap": 0.016782787886065756,
       "doc_share": 0.2828282828282828
     },
     {
       "term": "cicd",
-      "mean_shap": 0.015175476784125261,
+      "mean_shap": 0.016755656322067856,
       "doc_share": 0.25757575757575757
     },
     {
-      "term": "software solutions",
-      "mean_shap": 0.014445423088260792,
-      "doc_share": 0.5252525252525253
-    },
-    {
       "term": "postgresql",
-      "mean_shap": 0.013773184731372819,
+      "mean_shap": 0.015346264287162311,
       "doc_share": 0.5808080808080808
     },
     {
+      "term": "jenkins",
+      "mean_shap": 0.014526134758740568,
+      "doc_share": 0.3484848484848485
+    },
+    {
+      "term": "software solutions",
+      "mean_shap": 0.014243822523842826,
+      "doc_share": 0.5252525252525253
+    },
+    {
       "term": "scalable",
-      "mean_shap": 0.012712904812248661,
+      "mean_shap": 0.014069363087538667,
       "doc_share": 0.8181818181818182
     },
     {
-      "term": "deployment",
-      "mean_shap": 0.012124115539272198,
-      "doc_share": 0.398989898989899
+      "term": "mysql",
+      "mean_shap": 0.012436913836399442,
+      "doc_share": 0.7575757575757576
     },
     {
-      "term": "education",
-      "mean_shap": 0.01211185069800681,
-      "doc_share": 0.15151515151515152
+      "term": "code",
+      "mean_shap": 0.012360872127843665,
+      "doc_share": 0.7626262626262627
     },
     {
-      "term": "jenkins",
-      "mean_shap": 0.011574951819044782,
-      "doc_share": 0.3484848484848485
+      "term": "reducing",
+      "mean_shap": 0.0121424960162087,
+      "doc_share": 0.16666666666666666
     }
   ],
   "system administrator": [
     {
       "term": "troubleshooting",
-      "mean_shap": 0.18864487436616711,
+      "mean_shap": 0.19961964937199278,
       "doc_share": 1.0
     },
     {
       "term": "routing",
-      "mean_shap": 0.11988357035896893,
+      "mean_shap": 0.13011827371051893,
       "doc_share": 1.0
     },
     {
       "term": "maintain",
-      "mean_shap": 0.10059384225514796,
+      "mean_shap": 0.10618898635758285,
       "doc_share": 1.0
     },
     {
       "term": "infrastructure",
-      "mean_shap": 0.09924054846863503,
+      "mean_shap": 0.10556911132104659,
       "doc_share": 1.0
     },
     {
       "term": "internal",
-      "mean_shap": 0.07670098582111298,
-      "doc_share": 1.0
-    },
-    {
-      "term": "enterprise",
-      "mean_shap": 0.06538969281442361,
-      "doc_share": 1.0
-    },
-    {
-      "term": "possess",
-      "mean_shap": 0.0637414617291689,
+      "mean_shap": 0.08113949321190728,
       "doc_share": 1.0
     },
     {
       "term": "environments",
-      "mean_shap": 0.06363545156928871,
+      "mean_shap": 0.06773663777315209,
+      "doc_share": 1.0
+    },
+    {
+      "term": "possess",
+      "mean_shap": 0.06592286729439148,
+      "doc_share": 1.0
+    },
+    {
+      "term": "enterprise",
+      "mean_shap": 0.0651590936042161,
       "doc_share": 1.0
     },
     {
       "term": "linux professional",
-      "mean_shap": 0.05720888642596922,
-      "doc_share": 1.0
-    },
-    {
-      "term": "technical",
-      "mean_shap": 0.05388351358870275,
+      "mean_shap": 0.06090374105540808,
       "doc_share": 1.0
     },
     {
       "term": "availability",
-      "mean_shap": 0.05045444203575814,
+      "mean_shap": 0.05915189566686896,
+      "doc_share": 1.0
+    },
+    {
+      "term": "technical",
+      "mean_shap": 0.053890984059967936,
       "doc_share": 1.0
     },
     {
       "term": "managing",
-      "mean_shap": 0.049089079402507854,
-      "doc_share": 1.0
-    },
-    {
-      "term": "hat",
-      "mean_shap": 0.044341232316424915,
+      "mean_shap": 0.05068422798187966,
       "doc_share": 1.0
     },
     {
       "term": "protocols",
-      "mean_shap": 0.04355243929462108,
+      "mean_shap": 0.04589991647272697,
+      "doc_share": 1.0
+    },
+    {
+      "term": "hat",
+      "mean_shap": 0.04548256170274441,
       "doc_share": 1.0
     },
     {
       "term": "opportunities",
-      "mean_shap": 0.041222580218654624,
+      "mean_shap": 0.041764433671611825,
       "doc_share": 1.0
     }
   ],
   "ui designer": [
     {
       "term": "gaming",
-      "mean_shap": 0.06311663648935677,
+      "mean_shap": 0.06370391115949804,
       "doc_share": 0.6777777777777778
     },
     {
-      "term": "interaction design",
-      "mean_shap": 0.04163219890688107,
+      "term": "user engagement",
+      "mean_shap": 0.044213919050972876,
       "doc_share": 0.8
     },
     {
-      "term": "user engagement",
-      "mean_shap": 0.0411902257780136,
+      "term": "prototyping",
+      "mean_shap": 0.043703886917300934,
+      "doc_share": 0.9
+    },
+    {
+      "term": "interaction design",
+      "mean_shap": 0.04303784697510988,
       "doc_share": 0.8
     },
     {
       "term": "retail",
-      "mean_shap": 0.04048990719034715,
+      "mean_shap": 0.039111283270040084,
       "doc_share": 0.4888888888888889
     },
     {
-      "term": "prototyping",
-      "mean_shap": 0.039926384958356605,
-      "doc_share": 0.9
-    },
-    {
       "term": "visual",
-      "mean_shap": 0.03766518443230901,
+      "mean_shap": 0.038032812157621006,
       "doc_share": 0.5444444444444444
     },
     {
       "term": "commerce",
-      "mean_shap": 0.03408652746827674,
+      "mean_shap": 0.035117078174437426,
       "doc_share": 0.6
     },
     {
       "term": "creating",
-      "mean_shap": 0.03324179035901879,
+      "mean_shap": 0.03482249104481676,
       "doc_share": 0.5888888888888889
     },
     {
       "term": "rates",
-      "mean_shap": 0.03288565539626868,
+      "mean_shap": 0.033375256726860064,
       "doc_share": 0.4222222222222222
     },
     {
       "term": "media",
-      "mean_shap": 0.03191467896176302,
+      "mean_shap": 0.03305729571137403,
       "doc_share": 0.6
     },
     {
-      "term": "led design",
-      "mean_shap": 0.02748784919035562,
-      "doc_share": 0.4111111111111111
-    },
-    {
       "term": "engaging",
-      "mean_shap": 0.026305908707289365,
+      "mean_shap": 0.027506122689490445,
       "doc_share": 0.6
     },
     {
       "term": "theory",
-      "mean_shap": 0.019952136976251963,
+      "mean_shap": 0.020988130392390888,
       "doc_share": 0.35555555555555557
     },
     {
+      "term": "usability testing",
+      "mean_shap": 0.0197051636892525,
+      "doc_share": 0.3888888888888889
+    },
+    {
       "term": "increase",
-      "mean_shap": 0.019465397466803196,
+      "mean_shap": 0.01921851617934072,
       "doc_share": 0.8555555555555555
     },
     {
-      "term": "usability testing",
-      "mean_shap": 0.017712313292667974,
-      "doc_share": 0.3888888888888889
+      "term": "consistent",
+      "mean_shap": 0.017716698012995344,
+      "doc_share": 0.25555555555555554
     }
   ],
   "ui engineer": [
     {
       "term": "accessibility",
-      "mean_shap": 0.036509911619509595,
+      "mean_shap": 0.04574040200285151,
       "doc_share": 0.5631067961165048
     },
     {
+      "term": "webpack",
+      "mean_shap": 0.040941446917842475,
+      "doc_share": 0.4077669902912621
+    },
+    {
       "term": "angular",
-      "mean_shap": 0.0359280436650717,
+      "mean_shap": 0.0407653800453759,
       "doc_share": 0.5728155339805825
     },
     {
       "term": "ui components",
-      "mean_shap": 0.035723815029898076,
+      "mean_shap": 0.03941665634416041,
       "doc_share": 0.6019417475728155
     },
     {
-      "term": "webpack",
-      "mean_shap": 0.03523885763824071,
-      "doc_share": 0.4077669902912621
+      "term": "accessible",
+      "mean_shap": 0.03822664837231248,
+      "doc_share": 0.3300970873786408
     },
     {
       "term": "react",
-      "mean_shap": 0.03450454840142774,
+      "mean_shap": 0.037697599929588044,
       "doc_share": 0.9805825242718447
     },
     {
-      "term": "accessible",
-      "mean_shap": 0.033997253093044646,
-      "doc_share": 0.3300970873786408
-    },
-    {
       "term": "uiux designer",
-      "mean_shap": 0.022905417783624402,
+      "mean_shap": 0.025900730699765877,
       "doc_share": 0.23300970873786409
     },
     {
-      "term": "concepts",
-      "mean_shap": 0.019423589237755265,
-      "doc_share": 0.30097087378640774
-    },
-    {
       "term": "jest",
-      "mean_shap": 0.01927837332244567,
+      "mean_shap": 0.023037717905085357,
       "doc_share": 0.3300970873786408
     },
     {
+      "term": "concepts",
+      "mean_shap": 0.021649113705904898,
+      "doc_share": 0.30097087378640774
+    },
+    {
+      "term": "libraries",
+      "mean_shap": 0.020674290891108657,
+      "doc_share": 0.4368932038834951
+    },
+    {
       "term": "creating",
-      "mean_shap": 0.0183677360139563,
+      "mean_shap": 0.020096121548146027,
       "doc_share": 0.47572815533980584
     },
     {
       "term": "user engagement",
-      "mean_shap": 0.017647634119263116,
+      "mean_shap": 0.019525288114790665,
       "doc_share": 0.44660194174757284
     },
     {
-      "term": "libraries",
-      "mean_shap": 0.01659029934173932,
-      "doc_share": 0.4368932038834951
-    },
-    {
-      "term": "javascript es6",
-      "mean_shap": 0.015302715715461573,
-      "doc_share": 0.2621359223300971
+      "term": "es6",
+      "mean_shap": 0.019182275608729777,
+      "doc_share": 0.27184466019417475
     },
     {
       "term": "wireframing",
-      "mean_shap": 0.014756690098705783,
+      "mean_shap": 0.015923818685966765,
       "doc_share": 0.2815533980582524
     },
     {
-      "term": "certified uiux",
-      "mean_shap": 0.013572901128241612,
-      "doc_share": 0.23300970873786409
+      "term": "wcag",
+      "mean_shap": 0.015138430010918054,
+      "doc_share": 0.2815533980582524
     }
   ],
   "ui/ux designer": [
     {
       "term": "uiux designer",
-      "mean_shap": 0.22548006856181874,
+      "mean_shap": 0.2541117429924387,
       "doc_share": 1.0
     },
     {
       "term": "creating",
-      "mean_shap": 0.06677966929763775,
+      "mean_shap": 0.07206611831916149,
       "doc_share": 1.0
     },
     {
       "term": "usability testing",
-      "mean_shap": 0.05731229598090663,
+      "mean_shap": 0.06513708849920602,
       "doc_share": 1.0
     },
     {
       "term": "designs",
-      "mean_shap": 0.045922699874807765,
+      "mean_shap": 0.05257212346823035,
       "doc_share": 1.0
     },
     {
       "term": "concepts",
-      "mean_shap": 0.04219192251344635,
+      "mean_shap": 0.04620249238378123,
       "doc_share": 0.5
     },
     {
-      "term": "wireframing",
-      "mean_shap": 0.040964993718471523,
-      "doc_share": 0.75
-    },
-    {
       "term": "research",
-      "mean_shap": 0.04064384825292906,
+      "mean_shap": 0.044826949498556215,
       "doc_share": 1.0
     },
     {
+      "term": "wireframing",
+      "mean_shap": 0.04359937166790857,
+      "doc_share": 0.75
+    },
+    {
       "term": "prototyping",
-      "mean_shap": 0.034525383078342534,
+      "mean_shap": 0.03870605619144134,
       "doc_share": 0.75
     },
     {
       "term": "user engagement",
-      "mean_shap": 0.03155591848059055,
+      "mean_shap": 0.034975320911717706,
+      "doc_share": 0.75
+    },
+    {
+      "term": "wireframes",
+      "mean_shap": 0.03136882523024934,
       "doc_share": 0.75
     },
     {
       "term": "conduct",
-      "mean_shap": 0.02858475706370867,
+      "mean_shap": 0.030229211304887826,
       "doc_share": 0.5
     },
     {
       "term": "program",
-      "mean_shap": 0.026794804565473375,
+      "mean_shap": 0.02894481322010241,
       "doc_share": 0.5
     },
     {
-      "term": "wireframes prototypes",
-      "mean_shap": 0.026734211509448484,
-      "doc_share": 0.75
-    },
-    {
       "term": "business growth",
-      "mean_shap": 0.026338243702475637,
+      "mean_shap": 0.028608711756469625,
       "doc_share": 0.75
-    },
-    {
-      "term": "intuitive",
-      "mean_shap": 0.02584997724476599,
-      "doc_share": 1.0
     },
     {
       "term": "visual",
-      "mean_shap": 0.02398294375969634,
+      "mean_shap": 0.024561750114981927,
+      "doc_share": 0.25
+    },
+    {
+      "term": "digital",
+      "mean_shap": 0.024027202778211576,
       "doc_share": 0.25
     }
   ]

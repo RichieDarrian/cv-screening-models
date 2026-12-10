@@ -2,11 +2,13 @@
 
 AoL Software Engineering, Kelompok 9 (LA09), BINUS University.
 
+**Live app:** https://check-cv-feedback.streamlit.app
+
 - **Increment 1**: data processing, training of four classifiers on two feature representations, evaluation with
   macro F1 and McNemar tests, and the SHAP industry standards per position (`artifacts/`).
 - **Increment 2**: rule checks on the CV, structured findings, LLM feedback with a traceability check, and the
   evaluation kit (faithfulness rate, two-rater correctness with Cohen's kappa).
-- **Increment 3**: the Streamlit dashboard CVCheck (F1-F8), PDF report, black-box test sheet and UAT scoring.
+- **Increment 3**: the Streamlit dashboard CVCheck (F1-F8), PDF report, black-box test sheet, and UAT scoring.
 
 ## Repository layout
 
@@ -75,9 +77,15 @@ py -m streamlit run app.py
 Without an API key the dashboard still works: the feedback then shows the findings' own sentences.
 Uploaded CVs are processed in memory only and never written to disk.
 
-## Deploy on Streamlit Community Cloud
+## Deployment
 
-1. Sign in at https://share.streamlit.io with the GitHub account that owns the repo.
+The dashboard runs on Streamlit Community Cloud at https://check-cv-feedback.streamlit.app. It is built from
+the `main` branch, so every merged pull request is redeployed automatically within a few minutes. The Gemini
+key is stored in the app's **Settings > Secrets** on Streamlit Cloud, never in the repo.
+
+To deploy your own copy:
+
+1. Sign in at https://share.streamlit.io with a GitHub account that can read the repo.
 2. **Create app**, then **Deploy a public app from GitHub**: repository `RichieDarrian/cv-screening-models`,
    branch `main`, main file `app.py`.
 3. **Advanced settings**: Python 3.13, and paste the three lines of `.streamlit/secrets.toml.example` into
@@ -138,21 +146,31 @@ searching again, so a full run takes about 10 minutes. Random seed 42 everywhere
 
 | Model | Macro F1 CV (5-fold) | Macro F1 test | ROC-AUC test |
 |---|---|---|---|
-| Logistic Regression, R1 (final) | 0.638 ± 0.029 | 0.631 | 0.728 |
-| Logistic Regression, R2 | 0.638 ± 0.033 | 0.632 | 0.732 |
-| Linear SVM, R1 | 0.640 ± 0.026 | 0.595 | 0.718 |
-| Random Forest, R1 | 0.657 ± 0.034 | 0.620 | 0.720 |
-| XGBoost, R1 | 0.669 ± 0.005 | 0.612 | 0.735 |
+| Logistic Regression, R1 (final) | 0.642 ± 0.022 | 0.630 | 0.728 |
+| Logistic Regression, R2 | 0.640 ± 0.021 | 0.620 | 0.729 |
+| Linear SVM, R1 | 0.646 ± 0.018 | 0.615 | 0.728 |
+| Random Forest, R1 | 0.660 ± 0.021 | 0.612 | 0.714 |
+| XGBoost, R1 | 0.671 ± 0.014 | 0.611 | 0.722 |
+
+All scores in the table use the decision threshold 0.5 so the models are compared under the same rule.
 
 - Model choice: the simplest model that is not significantly worse than the best CV score (corrected resampled
-  t-test on the 5 CV folds, training data only). LR vs XGBoost gives p = 0.24, so LR is used.
-- RQ1: on the test set no model differs significantly from LR either (McNemar p = 0.09, 0.79, 0.47).
-- RQ2: adding SBERT similarity (R2) does not help (p = 1.00), so the dashboard uses R1 and shows the SBERT
+  t-test on the 5 CV folds, training data only). LR vs XGBoost gives p = 0.11, so LR is used.
+- RQ1: on the test set no model differs significantly from LR either (McNemar p = 0.36, 0.28, 0.55).
+- RQ2: adding SBERT similarity (R2) does not help (p = 0.44), so the dashboard uses R1 and shows the SBERT
   similarity separately (F4).
+- Decision threshold: 0.53, the value with the highest out-of-fold macro F1 on the training set (0.646 vs 0.633
+  at 0.5). On the test set macro F1 stays at 0.629, while reject recall rises from 0.484 to 0.561 and select
+  recall falls from 0.773 to 0.697. The dashboard labels a CV "select" from 0.53.
 - The model input drops the generator's template text (section headings, persona paragraphs, notes about the
   resume, placeholders), and anonymisation no longer masks tools such as Java or Docker as names. Both lowered
-  the scores compared with the first run (test macro F1 0.659), because part of that signal was template text.
-- Analysing one CV takes about 0.4 seconds on 2 CPU cores (preprocessing, SBERT, prediction and SHAP).
+  the scores compared with the first run (test macro F1 0.659) because part of that signal was template text.
+- Bigrams are built inside one line, sentence, or bullet only, so the end of one bullet and the start of the next
+  no longer form a term. The vocabulary of the final model shrinks from 13,955 to 11,898 terms at the same score.
+- A bigram is only shown as advice if its two words stand next to each other in the CV. "python javascript"
+  (from "Python, JavaScript") and "developed deployed" (from "developed and deployed") stay model features but are
+  never shown: the word chart, the industry standards, and the job-posting match all apply this check.
+- Analysing one CV takes about 0.4 seconds on 2 CPU cores (preprocessing, SBERT, prediction, and SHAP).
 
 ## Data decisions
 
@@ -170,6 +188,11 @@ searching again, so a full run takes about 10 minutes. Random seed 42 everywhere
 ## Known limitations
 
 - The dataset is synthetic. Some words separate the classes because of how the generator wrote select CVs.
+- The model has not been tested on real CVs labelled by recruiters. It should not be used for any real hiring
+  decision before such a test.
+- 39% of the kept rows have a decision reason of one to four words ("experience", "cultural fit") that the CV text
+  cannot show. The model is at chance level on them (50.5% accuracy against 72.7% on rows with a specific reason),
+  and they cause most errors of the weakest positions, UI Engineer and Product Manager.
 - spaCy misses names written in lower case. Anonymisation therefore also reads the owner's name from the CV header
   (`preprocessing.declared_names`) and masks it everywhere in that CV. Names that still survive are removed from advice.
 - 16 of 25 positions have fewer than 30 training CVs and are flagged as limited data in the dashboard.

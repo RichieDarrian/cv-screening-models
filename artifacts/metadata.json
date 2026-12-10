@@ -1,6 +1,6 @@
 {
   "best_model": "LR",
-  "selection_rule": "highest CV macro F1, simplest model within one CV std",
+  "selection_rule": "simplest model not significantly worse than the highest CV macro F1 (corrected resampled t-test)",
   "representation": "R1",
   "specific_reasons_only": true,
   "template_log": {
@@ -28,7 +28,7 @@
   "seed": 42,
   "quick_mode": false,
   "sbert_model": "all-MiniLM-L6-v2",
-  "threshold": 0.5,
+  "threshold": 0.53,
   "clean_log": {
     "rows_raw": 10174,
     "rows_after_empty": 10174,
@@ -48,6 +48,6 @@
     "shap": "0.54.1",
     "spacy": "3.8.18"
   },
-  "test_macro_f1": 0.6313737196589488,
-  "created": "2026-12-09 22:18"
+  "test_macro_f1": 0.6289519397799652,
+  "created": "2026-12-10 16:17"
 }

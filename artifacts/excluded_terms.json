@@ -39,11 +39,19 @@
    "category": "K3",
    "reason": "akhir satu kalimat dan awal kalimat berikutnya"
   },
+  "airflow spark": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "analysis business": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "assisted planning": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "assisted project": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
@@ -115,6 +123,10 @@
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
+  "detailed": {
+   "category": "K3",
+   "reason": "kata umum (“detailed requirements”)"
+  },
   "developed deployed": {
    "category": "K3",
    "reason": "dua kata kerja dari satu kalimat (“developed and deployed”)"
@@ -150,6 +162,10 @@
   "dynamic team": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "education": {
+   "category": "K3",
+   "reason": "judul bagian pendidikan, bukan keterampilan"
   },
   "effective": {
    "category": "K2",
@@ -211,6 +227,10 @@
    "category": "K1",
    "reason": "placeholder nama perusahaan (“GHI Inc.”)"
   },
+  "git svn": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "goals conducted": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
@@ -223,6 +243,10 @@
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
+  "hadoop spark": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "high": {
    "category": "K3",
    "reason": "potongan “high-quality”"
@@ -230,6 +254,10 @@
   "highly": {
    "category": "K2",
    "reason": "“highly motivated”, kata keterangan penilaian"
+  },
+  "implement design": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
   "implemented content": {
    "category": "K3",
@@ -251,6 +279,10 @@
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
+  "including data": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "including project": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
@@ -262,6 +294,10 @@
   "independently": {
    "category": "K2",
    "reason": "“work independently”"
+  },
+  "innovative projects": {
+   "category": "K2",
+   "reason": "gaya persona (“delivering innovative projects”)"
   },
   "insert": {
    "category": "K1",
@@ -310,6 +346,10 @@
   "materials including": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
+  "mindset": {
+   "category": "K2",
+   "reason": "gaya persona (“strong analytical mindset”)"
   },
   "modeling proficient": {
    "category": "K3",
@@ -391,6 +431,10 @@
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
+  "resolving complex": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "scale": {
    "category": "K3",
    "reason": "potongan “large-scale”"
@@ -431,6 +475,10 @@
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   },
+  "switches firewalls": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "systems including": {
    "category": "K3",
    "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
@@ -443,9 +491,17 @@
    "category": "K1",
    "reason": "proyek contoh bawaan generator (“simple todo list”)"
   },
+  "tools proficient": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
+  },
   "unique": {
    "category": "K2",
    "reason": "“a unique blend” (93% select)"
+  },
+  "university": {
+   "category": "K3",
+   "reason": "kata umum dari bagian pendidikan (“XYZ University”), bukan keterampilan"
   },
   "using": {
    "category": "K3",
@@ -458,6 +514,10 @@
   "wipro": {
    "category": "K3",
    "reason": "nama perusahaan"
+  },
+  "xd sketch": {
+   "category": "K3",
+   "reason": "dua kata yang hanya bersebelahan, bukan satu istilah"
   }
  }
 }
