@@ -14,10 +14,11 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+from cvmodel.role_summaries import ROLE_SUMMARY
 from cvmodel.document import DocumentError, read_upload, check_upload
 from cvmodel.findings import TYPE_LABELS, evidence_items
 from cvmodel.inference import CVAnalyzer
-from cvmodel.pipeline import analyze_cv, describe_role
+from cvmodel.pipeline import analyze_cv
 from cvmodel.report import build_report
 
 ROOT = Path(__file__).parent
@@ -62,8 +63,7 @@ def input_form(analyzer: CVAnalyzer):
     role = st.selectbox("Position you are applying for", roles, index=None, placeholder="Choose a position",
                         format_func=lambda r: analyzer.roles[r]["display"] + ("  (limited data)" if analyzer.roles[r]["limited_data"] else ""))
     if role:
-        info = analyzer.roles[role]
-        desc = describe_role(info.get("job_description", ""))
+        desc = ROLE_SUMMARY.get(role, "")
         if desc:
             st.caption(desc)
     with st.expander("Match with a job posting (optional)"):
@@ -204,6 +204,9 @@ def guide():
         "</div>"
         '<div class="faq" id="privacy"><h4>Is my CV stored?</h4><p>No. Your CV is only processed during the session. '
         "Names and contact details are masked before the text is sent to the AI service that writes the suggestions.</p>"
+        '<h4>Which AI writes the suggestions?</h4><p>Google Gemini (Gemini 3.5 Flash-Lite). It only rewrites the findings that '
+        "CVCheck has already checked in your CV into plain sentences, and every suggestion must point to one of those findings. "
+        "The chance of selection and the word chart do not use Gemini. If Gemini is not available, the findings are shown directly.</p>"
         '<h4>How accurate is the chance of selection?</h4><p>It is an estimate from a model trained on a synthetic '
         "English CV dataset. On CVs it had never seen, it was right about 65 times out of 100. Use it as a first check, not as the final word.</p>"
         f'<h4 id="about">Who made CVCheck?</h4><p>See our team and the source code on <a href="{REPO_URL}" target="_blank">GitHub</a>.</p></div>'
