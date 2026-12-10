@@ -7,8 +7,8 @@ textColor = "#333333"
 font = "sans serif"
 
 [server]
-# Streamlit's own limit is set above 5 MB so the app can show its own size message (black-box scenario 5)
-maxUploadSize = 10
+# set well above 5 MB: Streamlit only marks a too-large file with an icon, the app shows a clear message as soon as the file is added
+maxUploadSize = 50
 
 [browser]
 gatherUsageStats = false
