@@ -208,7 +208,7 @@ def guide():
         "CVCheck has already checked in your CV into plain sentences, and every suggestion must point to one of those findings. "
         "The chance of selection and the word chart do not use Gemini. If Gemini is not available, the findings are shown directly.</p>"
         '<h4>How accurate is the chance of selection?</h4><p>It is an estimate from a model trained on a synthetic '
-        "English CV dataset. On CVs it had never seen, it was right about 65 times out of 100. Use it as a first check, not as the final word.</p>"
+        "English CV dataset. On CVs it had never seen, it was right about 64 times out of 100. Use it as a first check, not as the final word.</p>"
         f'<h4 id="about">Who made CVCheck?</h4><p>See our team and the source code on <a href="{REPO_URL}" target="_blank">GitHub</a>.</p></div>'
         '<div class="footer">CVCheck © 2026</div>',
         unsafe_allow_html=True)

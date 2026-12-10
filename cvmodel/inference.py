@@ -19,7 +19,7 @@ from .term_review import SENSE_CHECK
 from .embedding import SbertEmbedder, cosine_rows
 from .explain import ShapModule
 from .features import columns_for
-from .preprocessing import display_term, preprocess_single, tfidf_text
+from .preprocessing import display_term, preprocess_single, tfidf_text, adjacent_bigrams
 
 
 class CVAnalyzer:
@@ -84,6 +84,10 @@ class CVAnalyzer:
         # ambiguous words (e.g. "excel" used as the verb "to excel in") count as absent when not used in their skill sense
         wrong_sense = {t for t, used_as_skill in SENSE_CHECK.items() if not used_as_skill(raw_text)}
         hide = set(self.meta.get("excluded_terms", [])) | wrong_sense
+        # bigrams whose words are not next to each other in this CV ("Python, JavaScript") are not shown as advice
+        vec = self.model.named_steps["features"].named_transformers_["tfidf"]
+        adjacent = adjacent_bigrams(raw_text)
+        hide |= {t for t in set(vec.build_analyzer()(pre["text_tfidf"])) if " " in t and t not in adjacent}
         local = self.shap.explain_one(X, top_k=top_k, exclude_terms=hide)
         present = local["present_terms"] - wrong_sense
         missing = [s["term"] for s in self.standards.get(role, []) if s["term"] not in present]
@@ -91,7 +95,7 @@ class CVAnalyzer:
         show = lambda items: [{**d, "term": display_term(d["term"])} for d in items]   # "cplusplus" -> "C++"
         out = {
             "probability_select": proba,                                    # F3
-            "label": "select" if proba >= 0.5 else "reject",
+            "label": "select" if proba >= self.meta.get("threshold", 0.5) else "reject",   # threshold tuned with CV
             "sbert_similarity": sim,                                        # F4
             "shap_up": show(local["up"]), "shap_down": show(local["down"]),             # F6
             "missing_keywords": [display_term(t) for t in missing],                                    # F5 (kata kunci kurang)
@@ -120,6 +124,8 @@ class CVAnalyzer:
         cv_terms = set(vec.build_analyzer()(pre["text_tfidf"]))
         vocab = vec.get_feature_names_out()
         order = np.argsort(-jd_vec)
+        adjacent = adjacent_bigrams(job_posting)
         missing = [vocab[j] for j in order if jd_vec[j] > 0 and vocab[j] not in cv_terms
+                   and (" " not in vocab[j] or vocab[j] in adjacent)
                    and len(vocab[j]) > 2 and not (set(vocab[j].split()) & self.POSTING_STOP)][:top_n]
         return {"similarity": sim, "missing_terms": missing}
