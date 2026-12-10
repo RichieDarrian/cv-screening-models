@@ -18,12 +18,28 @@ R1_COLUMNS = ["text_tfidf", "role"]
 R2_COLUMNS = ["text_tfidf", "role", "sbert_sim"]
 
 
+LINE_BREAK = "<br>"
+
+
 def _split(s: str) -> list[str]:
-    return s.split()
+    """Tokens of a tfidf_text string, with a marker at every segment end so bigrams can be kept inside one segment."""
+    out = []
+    for line in s.split("\n"):
+        out.extend(line.split())
+        out.append(LINE_BREAK)
+    return out
+
+
+class SegmentTfidfVectorizer(TfidfVectorizer):
+    """TfidfVectorizer whose n-grams never cross a line of preprocessing.tfidf_text (a line, sentence or bullet)."""
+
+    def _word_ngrams(self, tokens, stop_words=None):
+        grams = super()._word_ngrams(tokens, stop_words)
+        return [g for g in grams if LINE_BREAK not in g.split(" ")]
 
 
 def make_features(representation: str = "R1") -> ColumnTransformer:
-    tfidf = TfidfVectorizer(
+    tfidf = SegmentTfidfVectorizer(
         analyzer="word",
         tokenizer=_split,
         preprocessor=None,

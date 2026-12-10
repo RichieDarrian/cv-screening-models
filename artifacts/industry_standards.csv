@@ -1,376 +1,376 @@
 role,rank,term,mean_shap,doc_share,n_select,limited_data
-ai engineer,1,ai,0.21275159416019623,1.0,7,True
-ai engineer,2,networks,0.13876860176704514,0.8571428571428571,7,True
-ai engineer,3,classification,0.07449636228879317,1.0,7,True
-ai engineer,4,models,0.05375240489292752,1.0,7,True
-ai engineer,5,drive innovation,0.05349830905799596,0.8571428571428571,7,True
-ai engineer,6,neural,0.05348509256750137,0.8571428571428571,7,True
-ai engineer,7,deployed,0.051223738798174094,1.0,7,True
-ai engineer,8,deploying,0.039836888393871187,1.0,7,True
-ai engineer,9,existing,0.03726565420352173,0.5714285714285714,7,True
-ai engineer,10,deployment,0.03238413870366017,0.8571428571428571,7,True
-ai engineer,11,processing,0.02336837040569669,0.8571428571428571,7,True
-ai engineer,12,training,0.022599974963054652,0.2857142857142857,7,True
-ai engineer,13,expertise,0.021388708035283116,0.8571428571428571,7,True
-ai engineer,14,nlp,0.018029628587370616,0.5714285714285714,7,True
-ai engineer,15,detection,0.017756623708515645,0.42857142857142855,7,True
-business analyst,1,documentation,0.08099308668922083,0.6666666666666666,6,True
-business analyst,2,business,0.060031884622986344,1.0,6,True
-business analyst,3,plans,0.0481048915452587,1.0,6,True
-business analyst,4,relationships,0.0441774534468699,0.8333333333333334,6,True
-business analyst,5,identify opportunities,0.041533341866061495,0.6666666666666666,6,True
-business analyst,6,stakeholder communication,0.03855655913505626,0.8333333333333334,6,True
-business analyst,7,including,0.03849688920891874,0.8333333333333334,6,True
-business analyst,8,actionable,0.03048255236471638,0.3333333333333333,6,True
-business analyst,9,significant,0.028412268124215784,0.3333333333333333,6,True
-business analyst,10,enhance,0.027328576104413704,0.3333333333333333,6,True
-business analyst,11,process models,0.026748922193677308,0.5,6,True
-business analyst,12,drive revenue,0.026687966062078017,0.3333333333333333,6,True
-business analyst,13,outcomes,0.023539953738614675,0.5,6,True
-business analyst,14,ability,0.021135600584689957,0.8333333333333334,6,True
-business analyst,15,analyzing,0.020756083803708265,0.5,6,True
-cloud architect,1,cloud security,0.13588434515398706,1.0,3,True
-cloud architect,2,infrastructure,0.11197807972006672,1.0,3,True
-cloud architect,3,cloud migration,0.07180285366985381,1.0,3,True
-cloud architect,4,solutions architect,0.069357847808855,1.0,3,True
-cloud architect,5,implement cloud,0.0640970120328929,0.6666666666666666,3,True
-cloud architect,6,gcp azure,0.059189995253782844,0.6666666666666666,3,True
-cloud architect,7,routing,0.055292247366932584,0.6666666666666666,3,True
-cloud architect,8,environments,0.052481063128228395,0.6666666666666666,3,True
-cloud architect,9,cost,0.0507676362813884,0.6666666666666666,3,True
-cloud architect,10,professional cloud,0.04799234723126152,0.6666666666666666,3,True
-cloud architect,11,ansible,0.04599700770455658,0.6666666666666666,3,True
-cloud architect,12,compliance,0.03592117705976941,0.6666666666666666,3,True
-cloud architect,13,network security,0.03532854501520039,0.6666666666666666,3,True
-cloud architect,14,aws certified,0.03453681050453563,1.0,3,True
-cloud architect,15,cloud architect,0.03307227977759936,1.0,3,True
-content writer,1,posts,0.17339413337930681,1.0,1,True
-content writer,2,traffic,0.09080260149042474,1.0,1,True
-content writer,3,management systems,0.08761367523311678,1.0,1,True
-content writer,4,strategies,0.0864905368793815,1.0,1,True
-content writer,5,compelling,0.08249031204458213,1.0,1,True
-content writer,6,drives,0.08122187848294246,1.0,1,True
-content writer,7,consistent,0.07124267422789854,1.0,1,True
-content writer,8,keyword research,0.06714249919269916,1.0,1,True
-content writer,9,audits,0.06366198964339616,1.0,1,True
-content writer,10,engaging,0.062265565639111876,1.0,1,True
-content writer,11,articles,0.05834850443111146,1.0,1,True
-content writer,12,engine rankings,0.05690817943068727,1.0,1,True
-content writer,13,seo,0.05423295855612276,1.0,1,True
-content writer,14,media,0.05357272761455312,1.0,1,True
-content writer,15,blog,0.0476887795130125,1.0,1,True
-cybersecurity specialist,1,security,0.12164775933126715,1.0,3,True
-cybersecurity specialist,2,networks,0.06266593127424835,1.0,3,True
-cybersecurity specialist,3,vulnerability assessment,0.061160093759224994,1.0,3,True
-cybersecurity specialist,4,training,0.059084745382559,0.6666666666666666,3,True
-cybersecurity specialist,5,incident response,0.056765278330964154,1.0,3,True
-cybersecurity specialist,6,audits,0.039321401020021886,0.6666666666666666,3,True
-cybersecurity specialist,7,recovery,0.03659524623660403,0.6666666666666666,3,True
-cybersecurity specialist,8,member,0.02865532855459575,0.3333333333333333,3,True
-cybersecurity specialist,9,certified,0.028009359638490893,0.3333333333333333,3,True
-cybersecurity specialist,10,availability,0.027718434460792103,0.6666666666666666,3,True
-cybersecurity specialist,11,protocols,0.02743173465205036,1.0,3,True
-cybersecurity specialist,12,expertise,0.026525331005988296,1.0,3,True
-cybersecurity specialist,13,compliance,0.025599478133182887,1.0,3,True
-cybersecurity specialist,14,digital,0.022559734972371657,0.6666666666666666,3,True
-cybersecurity specialist,15,procedures,0.02246239992774175,0.6666666666666666,3,True
-data analyst,1,healthcare,0.0726956351179422,0.6063829787234043,94,False
-data analyst,2,bi tools,0.06281080113627009,0.5957446808510638,94,False
-data analyst,3,actionable,0.0437805873303043,0.4148936170212766,94,False
-data analyst,4,financial,0.03638582514785772,0.5638297872340425,94,False
-data analyst,5,business growth,0.029904951177975134,0.723404255319149,94,False
-data analyst,6,insights,0.029285001420413848,0.9787234042553191,94,False
-data analyst,7,intelligence bi,0.0260174354902791,0.5638297872340425,94,False
-data analyst,8,finance,0.02450072511947812,0.574468085106383,94,False
-data analyst,9,statistical concepts,0.021939524503300313,0.4787234042553192,94,False
-data analyst,10,creating,0.020190559452113267,0.4787234042553192,94,False
-data analyst,11,data driven,0.020187448428410703,0.8191489361702128,94,False
-data analyst,12,expertise,0.01779709366140365,0.723404255319149,94,False
-data analyst,13,analyzing,0.017514814985649,0.44680851063829785,94,False
-data analyst,14,retail,0.017419119005041558,0.2553191489361702,94,False
-data analyst,15,outcomes,0.016197775047815072,0.4787234042553192,94,False
-data engineer,1,services,0.047951230198181,0.542713567839196,199,False
-data engineer,2,pipeline,0.044665365246686135,0.6532663316582915,199,False
-data engineer,3,cassandra,0.03834369082599078,0.5326633165829145,199,False
-data engineer,4,data quality,0.03644576488625329,0.6733668341708543,199,False
-data engineer,5,data warehousing,0.03296400036207277,0.7989949748743719,199,False
-data engineer,6,healthcare,0.02849181853924888,0.3065326633165829,199,False
-data engineer,7,data technologies,0.02819805261513293,0.5276381909547738,199,False
-data engineer,8,scalable data,0.02518363603537255,0.4723618090452261,199,False
-data engineer,9,apache beam,0.021346927969820143,0.5979899497487438,199,False
-data engineer,10,deployed,0.02100188850442911,0.5829145728643216,199,False
-data engineer,11,processing,0.01996360514187758,0.8542713567839196,199,False
-data engineer,12,analytics platform,0.01811847234418699,0.23618090452261306,199,False
-data engineer,13,database administration,0.017750435795363714,0.3165829145728643,199,False
-data engineer,14,solution,0.01761153547243357,0.35175879396984927,199,False
-data engineer,15,nosql,0.01667544760002407,0.5477386934673367,199,False
-data scientist,1,predictive,0.032401970123408744,0.8917748917748918,231,False
-data scientist,2,business growth,0.02754243464450604,0.7316017316017316,231,False
-data scientist,3,models,0.026178667021149953,0.961038961038961,231,False
-data scientist,4,networks,0.02436693374644419,0.3463203463203463,231,False
-data scientist,5,insights,0.024302159709684922,0.9134199134199135,231,False
-data scientist,6,learning,0.023731175862340623,1.0,231,False
-data scientist,7,deployed,0.023438063301905787,0.6536796536796536,231,False
-data scientist,8,healthcare,0.02184720849539395,0.24675324675324675,231,False
-data scientist,9,data driven,0.018162323570611975,0.8138528138528138,231,False
-data scientist,10,classification,0.015171785004745,0.3203463203463203,231,False
-data scientist,11,retail,0.015034009779855093,0.23809523809523808,231,False
-data scientist,12,regression,0.014857342999110497,0.5800865800865801,231,False
-data scientist,13,rates,0.014265839235471724,0.26406926406926406,231,False
-data scientist,14,prices,0.013378527891388612,0.3246753246753247,231,False
-data scientist,15,data mining,0.013323369319631934,0.2987012987012987,231,False
-database administrator,1,database,0.12100143498613561,1.0,4,True
-database administrator,2,backup recovery,0.11370503562253412,1.0,4,True
-database administrator,3,management systems,0.08875908365203317,0.75,4,True
-database administrator,4,security,0.0828710319443691,1.0,4,True
-database administrator,5,performance,0.0783075997662731,1.0,4,True
-database administrator,6,oracle certified,0.04758442825122523,0.75,4,True
-database administrator,7,strategies,0.03718534582679835,0.5,4,True
-database administrator,8,optimization,0.034685717774735315,1.0,4,True
-database administrator,9,managing,0.03149928281068001,0.75,4,True
-database administrator,10,policies,0.02550097462253312,0.5,4,True
-database administrator,11,availability,0.024870627690887437,0.5,4,True
-database administrator,12,enterprise,0.02452808276102138,0.25,4,True
-database administrator,13,nosql,0.024164293839356633,0.5,4,True
-database administrator,14,procedures,0.02211211753587569,0.5,4,True
-database administrator,15,mysql,0.018114644690461496,0.75,4,True
-devops engineer,1,cicd,0.0950871593830397,0.9090909090909091,11,True
-devops engineer,2,monitoring logging,0.07865036635134856,0.8181818181818182,11,True
-devops engineer,3,infrastructure,0.07448747710974983,0.8181818181818182,11,True
-devops engineer,4,ansible,0.06138143989846198,0.7272727272727273,11,True
-devops engineer,5,deployment,0.054498415042654486,1.0,11,True
-devops engineer,6,prometheus,0.04672230947244602,0.7272727272727273,11,True
-devops engineer,7,orchestration,0.04419677410498662,0.5454545454545454,11,True
-devops engineer,8,jenkins,0.04047331814269879,1.0,11,True
-devops engineer,9,containerization,0.03652902755103737,0.9090909090909091,11,True
-devops engineer,10,elk,0.030949844763958487,0.45454545454545453,11,True
-devops engineer,11,innovation,0.030388512464609187,0.6363636363636364,11,True
-devops engineer,12,linux administration,0.02781216190533543,0.45454545454545453,11,True
-devops engineer,13,troubleshooting,0.024674590244996127,0.2727272727272727,11,True
-devops engineer,14,maintaining,0.02156891538220449,0.8181818181818182,11,True
-devops engineer,15,linux professional,0.021194700696437942,0.2727272727272727,11,True
-digital marketing specialist,1,digital,0.11888791581314241,1.0,6,True
-digital marketing specialist,2,rates,0.10114977981152297,0.8333333333333334,6,True
-digital marketing specialist,3,strategies,0.08684410021076583,1.0,6,True
-digital marketing specialist,4,traffic,0.07616810162985123,1.0,6,True
-digital marketing specialist,5,media,0.05241982176304888,1.0,6,True
-digital marketing specialist,6,business growth,0.0437688052764497,1.0,6,True
-digital marketing specialist,7,posts,0.041396836091439425,0.5,6,True
-digital marketing specialist,8,website performance,0.03691055953576306,0.3333333333333333,6,True
-digital marketing specialist,9,conversion,0.03643505005078553,0.5,6,True
-digital marketing specialist,10,content marketing,0.036092222759906735,0.6666666666666666,6,True
-digital marketing specialist,11,drive,0.035799999818217916,0.8333333333333334,6,True
-digital marketing specialist,12,keyword research,0.03560842587079172,0.6666666666666666,6,True
-digital marketing specialist,13,engagement,0.034809316491803466,0.8333333333333334,6,True
-digital marketing specialist,14,creating,0.03364309771951024,0.5,6,True
-digital marketing specialist,15,increase,0.03293513123776849,1.0,6,True
-game developer,1,ai,0.13230597696899152,0.8333333333333334,6,True
-game developer,2,gaming,0.06561294441878675,0.8333333333333334,6,True
-game developer,3,creating,0.060982394290135356,0.8333333333333334,6,True
-game developer,4,engaging,0.06047648865558944,1.0,6,True
-game developer,5,immersive,0.04512583871809716,0.8333333333333334,6,True
-game developer,6,game developer,0.04330264362447415,1.0,6,True
-game developer,7,environments,0.03445429452290264,0.5,6,True
-game developer,8,titles,0.0317625108603062,0.5,6,True
-game developer,9,3d models,0.03021846613077471,0.5,6,True
-game developer,10,expertise,0.02790997044013741,0.6666666666666666,6,True
-game developer,11,animations,0.0249134091670266,0.5,6,True
-game developer,12,cplusplus,0.022531060839942673,0.5,6,True
-game developer,13,utilized,0.021250526747764977,0.6666666666666666,6,True
-game developer,14,detection,0.018753625413817508,0.3333333333333333,6,True
-game developer,15,multiple platforms,0.01458828559505858,0.16666666666666666,6,True
-graphic designer,1,visual,0.1589395882562441,1.0,7,True
-graphic designer,2,logos,0.06441593493572724,0.8571428571428571,7,True
-graphic designer,3,graphics,0.05521576290860552,0.8571428571428571,7,True
-graphic designer,4,flyers,0.042577494920515935,0.5714285714285714,7,True
-graphic designer,5,including,0.04119312933737819,1.0,7,True
-graphic designer,6,engaging,0.04064269629278584,1.0,7,True
-graphic designer,7,creating,0.039492050563873136,0.7142857142857143,7,True
-graphic designer,8,designs,0.033922795684944794,1.0,7,True
-graphic designer,9,posters,0.03250245644579791,0.8571428571428571,7,True
-graphic designer,10,digital,0.029808142984928204,0.5714285714285714,7,True
-graphic designer,11,studio,0.028531906519396626,0.8571428571428571,7,True
-graphic designer,12,typography,0.026847454518104864,0.7142857142857143,7,True
-graphic designer,13,media,0.02654444296926504,0.8571428571428571,7,True
-graphic designer,14,print materials,0.025910060136439737,0.5714285714285714,7,True
-graphic designer,15,understand,0.024764052178744198,0.5714285714285714,7,True
-human resources specialist,1,training,0.15476244790808658,1.0,5,True
-human resources specialist,2,policy,0.10437481148130401,1.0,5,True
-human resources specialist,3,drafting,0.07340681649438863,0.8,5,True
-human resources specialist,4,policies procedures,0.06317856395724505,1.0,5,True
-human resources specialist,5,regulatory requirements,0.06295546892192533,0.8,5,True
-human resources specialist,6,enhance,0.06168375381301235,0.8,5,True
-human resources specialist,7,compliance,0.04736335062599948,1.0,5,True
-human resources specialist,8,conflicts,0.043588351183989696,0.8,5,True
-human resources specialist,9,resources,0.04252751202946893,1.0,5,True
-human resources specialist,10,performance,0.0352147239413495,1.0,5,True
-human resources specialist,11,fostering,0.02674818878434456,0.4,5,True
-human resources specialist,12,regulations,0.022792583783198626,0.6,5,True
-human resources specialist,13,programs,0.022788373120247167,1.0,5,True
-human resources specialist,14,employee skills,0.022543596572634966,0.8,5,True
-human resources specialist,15,management,0.021378774410852015,1.0,5,True
-machine learning engineer,1,training,0.13842144706555365,1.0,6,True
-machine learning engineer,2,learning models,0.06005453133909324,1.0,6,True
-machine learning engineer,3,ai,0.05841096757294687,0.6666666666666666,6,True
-machine learning engineer,4,drive innovation,0.04609647180190559,0.6666666666666666,6,True
-machine learning engineer,5,pytorch,0.042077963383364454,0.8333333333333334,6,True
-machine learning engineer,6,networks,0.0390150772783489,0.3333333333333333,6,True
-machine learning engineer,7,deploying,0.038006646135849566,1.0,6,True
-machine learning engineer,8,business growth,0.03558141401029663,0.8333333333333334,6,True
-machine learning engineer,9,deployed,0.02756835407618728,0.6666666666666666,6,True
-machine learning engineer,10,deployment,0.026008500356141617,0.6666666666666666,6,True
-machine learning engineer,11,machine,0.0237333964571188,1.0,6,True
-machine learning engineer,12,production,0.023595118878993643,0.8333333333333334,6,True
-machine learning engineer,13,classification,0.021944136164637928,0.3333333333333333,6,True
-machine learning engineer,14,increase accuracy,0.021812299510816955,0.3333333333333333,6,True
-machine learning engineer,15,delivering,0.02132317096527263,0.8333333333333334,6,True
-mobile app developer,1,android,0.13857466217550532,1.0,3,True
-mobile app developer,2,swift,0.09147799545490987,0.6666666666666666,3,True
-mobile app developer,3,app developer,0.0746679002717771,1.0,3,True
-mobile app developer,4,ios,0.06684710602176366,1.0,3,True
-mobile app developer,5,design app,0.05693834209968399,1.0,3,True
-mobile app developer,6,app store,0.05349774784154277,1.0,3,True
-mobile app developer,7,deployment,0.05336172719548914,1.0,3,True
-mobile app developer,8,deployed applications,0.053024220775930886,0.6666666666666666,3,True
-mobile app developer,9,deploying,0.048742107237725894,1.0,3,True
-mobile app developer,10,programming language,0.044855773565081025,1.0,3,True
-mobile app developer,11,uiux,0.04238193485482136,1.0,3,True
-mobile app developer,12,performance,0.04218033857039923,1.0,3,True
-mobile app developer,13,integration backend,0.0309314575771298,0.3333333333333333,3,True
-mobile app developer,14,backend services,0.028946015857235177,0.3333333333333333,3,True
-mobile app developer,15,debugging,0.026192330028495955,0.6666666666666666,3,True
-network engineer,1,wan,0.19704800333059644,1.0,6,True
-network engineer,2,lan,0.1880894035891799,1.0,6,True
-network engineer,3,troubleshooting,0.13464187241839995,1.0,6,True
-network engineer,4,routing,0.1266771983093409,1.0,6,True
-network engineer,5,routers switches,0.0699918155723062,0.8333333333333334,6,True
-network engineer,6,networks,0.05828637454868668,0.6666666666666666,6,True
-network engineer,7,infrastructure,0.05648063875350565,0.8333333333333334,6,True
-network engineer,8,security,0.05190060519292076,0.8333333333333334,6,True
-network engineer,9,protocols,0.04073418619982235,0.8333333333333334,6,True
-network engineer,10,performance,0.037617646383579756,0.8333333333333334,6,True
-network engineer,11,connections,0.03220197878501726,0.5,6,True
-network engineer,12,expertise,0.026975200615585292,1.0,6,True
-network engineer,13,certified,0.026476683306959747,0.3333333333333333,6,True
-network engineer,14,managing,0.022968980390113802,0.5,6,True
-network engineer,15,enterprise,0.019460034353791497,0.3333333333333333,6,True
-product manager,1,market research,0.09669962034598835,0.883495145631068,206,False
-product manager,2,technology,0.04483800021560381,0.36893203883495146,206,False
-product manager,3,strategies,0.03985696092128961,0.6844660194174758,206,False
-product manager,4,product strategy,0.033567793136959054,0.6262135922330098,206,False
-product manager,5,led,0.03355164175019174,0.8155339805825242,206,False
-product manager,6,inform product,0.03099004886212841,0.8737864077669902,206,False
-product manager,7,business growth,0.028836605969481812,0.6699029126213593,206,False
-product manager,8,increase,0.02812797286770489,0.8640776699029126,206,False
-product manager,9,prioritizing,0.027081993021388973,0.32524271844660196,206,False
-product manager,10,competitor analysis,0.026833352443861678,0.30097087378640774,206,False
-product manager,11,management,0.02302189562819938,0.9902912621359223,206,False
-product manager,12,science,0.02150510803002483,0.32038834951456313,206,False
-product manager,13,retail,0.0193240887729033,0.24271844660194175,206,False
-product manager,14,opportunities,0.019000368293676496,0.46601941747572817,206,False
-product manager,15,innovation,0.017776261243392273,0.4077669902912621,206,False
-project manager,1,project manager,0.07344274374743322,1.0,26,False
-project manager,2,status,0.06713421031664656,0.7307692307692307,26,False
-project manager,3,plans,0.050717316265975185,0.8461538461538461,26,False
-project manager,4,budget,0.04553439317016497,0.9230769230769231,26,False
-project manager,5,projects simultaneously,0.041835781317421154,0.8846153846153846,26,False
-project manager,6,budgeting cost,0.04182245512792852,0.9615384615384616,26,False
-project manager,7,multiple projects,0.04048976725658134,0.9615384615384616,26,False
-project manager,8,team members,0.038274513618131875,0.8461538461538461,26,False
-project manager,9,management,0.034813454001018936,1.0,26,False
-project manager,10,agile scrum,0.03048977251856816,0.46153846153846156,26,False
-project manager,11,mitigation,0.029552160876076976,0.7692307692307693,26,False
-project manager,12,planning executing,0.024477521811494502,0.38461538461538464,26,False
-project manager,13,reports,0.02322474069148968,0.6153846153846154,26,False
-project manager,14,coordinated project,0.023160013540711125,0.38461538461538464,26,False
-project manager,15,documentation,0.021616342637915134,0.46153846153846156,26,False
-software developer,1,technology,0.12604303395716768,0.9583333333333334,24,False
-software developer,2,nodejs express,0.041976287974869714,0.8333333333333334,24,False
-software developer,3,react,0.03393012265425183,1.0,24,False
-software developer,4,android,0.032373781596459955,0.4583333333333333,24,False
-software developer,5,angular,0.02825243271671983,0.625,24,False
-software developer,6,senior software,0.02799267451103747,0.4166666666666667,24,False
-software developer,7,freelance web,0.027371308760778906,0.5,24,False
-software developer,8,intern,0.025554700997882974,0.4166666666666667,24,False
-software developer,9,mysql,0.02327030538490081,0.9583333333333334,24,False
-software developer,10,developer,0.021449579799297232,1.0,24,False
-software developer,11,collaborated qa,0.02114761685085507,0.25,24,False
-software developer,12,commerce,0.020803708325327786,0.4166666666666667,24,False
-software developer,13,php,0.0205012405255379,0.2916666666666667,24,False
-software developer,14,postgresql,0.018924285144519618,0.625,24,False
-software developer,15,js,0.013819188808928408,0.8333333333333334,24,False
-software engineer,1,commerce platform,0.04477699371893171,0.494949494949495,198,False
-software engineer,2,cplusplus,0.03957307262248577,0.696969696969697,198,False
-software engineer,3,java,0.022620621584381734,0.9090909090909091,198,False
-software engineer,4,algorithm,0.019526147883756256,0.1919191919191919,198,False
-software engineer,5,senior software,0.019355098781971752,0.30303030303030304,198,False
-software engineer,6,banking,0.017420455555877224,0.1919191919191919,198,False
-software engineer,7,collaborated qa,0.016498812417505147,0.22727272727272727,198,False
-software engineer,8,database management,0.0156894285866965,0.2828282828282828,198,False
-software engineer,9,cicd,0.015175476784125261,0.25757575757575757,198,False
-software engineer,10,software solutions,0.014445423088260792,0.5252525252525253,198,False
-software engineer,11,postgresql,0.013773184731372819,0.5808080808080808,198,False
-software engineer,12,scalable,0.012712904812248661,0.8181818181818182,198,False
-software engineer,13,deployment,0.012124115539272198,0.398989898989899,198,False
-software engineer,14,education,0.01211185069800681,0.15151515151515152,198,False
-software engineer,15,jenkins,0.011574951819044782,0.3484848484848485,198,False
-system administrator,1,troubleshooting,0.18864487436616711,1.0,1,True
-system administrator,2,routing,0.11988357035896893,1.0,1,True
-system administrator,3,maintain,0.10059384225514796,1.0,1,True
-system administrator,4,infrastructure,0.09924054846863503,1.0,1,True
-system administrator,5,internal,0.07670098582111298,1.0,1,True
-system administrator,6,enterprise,0.06538969281442361,1.0,1,True
-system administrator,7,possess,0.0637414617291689,1.0,1,True
-system administrator,8,environments,0.06363545156928871,1.0,1,True
-system administrator,9,linux professional,0.05720888642596922,1.0,1,True
-system administrator,10,technical,0.05388351358870275,1.0,1,True
-system administrator,11,availability,0.05045444203575814,1.0,1,True
-system administrator,12,managing,0.049089079402507854,1.0,1,True
-system administrator,13,hat,0.044341232316424915,1.0,1,True
-system administrator,14,protocols,0.04355243929462108,1.0,1,True
-system administrator,15,opportunities,0.041222580218654624,1.0,1,True
-ui designer,1,gaming,0.06311663648935677,0.6777777777777778,90,False
-ui designer,2,interaction design,0.04163219890688107,0.8,90,False
-ui designer,3,user engagement,0.0411902257780136,0.8,90,False
-ui designer,4,retail,0.04048990719034715,0.4888888888888889,90,False
-ui designer,5,prototyping,0.039926384958356605,0.9,90,False
-ui designer,6,visual,0.03766518443230901,0.5444444444444444,90,False
-ui designer,7,commerce,0.03408652746827674,0.6,90,False
-ui designer,8,creating,0.03324179035901879,0.5888888888888889,90,False
-ui designer,9,rates,0.03288565539626868,0.4222222222222222,90,False
-ui designer,10,media,0.03191467896176302,0.6,90,False
-ui designer,11,led design,0.02748784919035562,0.4111111111111111,90,False
-ui designer,12,engaging,0.026305908707289365,0.6,90,False
-ui designer,13,theory,0.019952136976251963,0.35555555555555557,90,False
-ui designer,14,increase,0.019465397466803196,0.8555555555555555,90,False
-ui designer,15,usability testing,0.017712313292667974,0.3888888888888889,90,False
-ui engineer,1,accessibility,0.036509911619509595,0.5631067961165048,103,False
-ui engineer,2,angular,0.0359280436650717,0.5728155339805825,103,False
-ui engineer,3,ui components,0.035723815029898076,0.6019417475728155,103,False
-ui engineer,4,webpack,0.03523885763824071,0.4077669902912621,103,False
-ui engineer,5,react,0.03450454840142774,0.9805825242718447,103,False
-ui engineer,6,accessible,0.033997253093044646,0.3300970873786408,103,False
-ui engineer,7,uiux designer,0.022905417783624402,0.23300970873786409,103,False
-ui engineer,8,concepts,0.019423589237755265,0.30097087378640774,103,False
-ui engineer,9,jest,0.01927837332244567,0.3300970873786408,103,False
-ui engineer,10,creating,0.0183677360139563,0.47572815533980584,103,False
-ui engineer,11,user engagement,0.017647634119263116,0.44660194174757284,103,False
-ui engineer,12,libraries,0.01659029934173932,0.4368932038834951,103,False
-ui engineer,13,javascript es6,0.015302715715461573,0.2621359223300971,103,False
-ui engineer,14,wireframing,0.014756690098705783,0.2815533980582524,103,False
-ui engineer,15,certified uiux,0.013572901128241612,0.23300970873786409,103,False
-ui/ux designer,1,uiux designer,0.22548006856181874,1.0,4,True
-ui/ux designer,2,creating,0.06677966929763775,1.0,4,True
-ui/ux designer,3,usability testing,0.05731229598090663,1.0,4,True
-ui/ux designer,4,designs,0.045922699874807765,1.0,4,True
-ui/ux designer,5,concepts,0.04219192251344635,0.5,4,True
-ui/ux designer,6,wireframing,0.040964993718471523,0.75,4,True
-ui/ux designer,7,research,0.04064384825292906,1.0,4,True
-ui/ux designer,8,prototyping,0.034525383078342534,0.75,4,True
-ui/ux designer,9,user engagement,0.03155591848059055,0.75,4,True
-ui/ux designer,10,conduct,0.02858475706370867,0.5,4,True
-ui/ux designer,11,program,0.026794804565473375,0.5,4,True
-ui/ux designer,12,wireframes prototypes,0.026734211509448484,0.75,4,True
-ui/ux designer,13,business growth,0.026338243702475637,0.75,4,True
-ui/ux designer,14,intuitive,0.02584997724476599,1.0,4,True
-ui/ux designer,15,visual,0.02398294375969634,0.25,4,True
+ai engineer,1,ai,0.20444668425484203,1.0,7,True
+ai engineer,2,networks,0.153223382544844,0.8571428571428571,7,True
+ai engineer,3,classification,0.08070701239758493,1.0,7,True
+ai engineer,4,neural,0.06713257479255778,0.8571428571428571,7,True
+ai engineer,5,models,0.058023049914937126,1.0,7,True
+ai engineer,6,drive innovation,0.05636836212670561,0.8571428571428571,7,True
+ai engineer,7,deployed,0.05208172817210044,1.0,7,True
+ai engineer,8,deploying,0.0422107651221161,1.0,7,True
+ai engineer,9,existing,0.038323354819682576,0.5714285714285714,7,True
+ai engineer,10,deployment,0.030995763310897366,0.8571428571428571,7,True
+ai engineer,11,processing,0.02480394330065639,0.8571428571428571,7,True
+ai engineer,12,training,0.02406235570391822,0.2857142857142857,7,True
+ai engineer,13,expertise,0.022377043102498644,0.8571428571428571,7,True
+ai engineer,14,nlp,0.019639419081459532,0.5714285714285714,7,True
+ai engineer,15,detection,0.01945296720157553,0.42857142857142855,7,True
+business analyst,1,documentation,0.08765778757536617,0.6666666666666666,6,True
+business analyst,2,business,0.06343994408971597,1.0,6,True
+business analyst,3,plans,0.05006978309240335,1.0,6,True
+business analyst,4,identify opportunities,0.04918408936652833,0.6666666666666666,6,True
+business analyst,5,relationships,0.04458879081853217,0.8333333333333334,6,True
+business analyst,6,including,0.040626414260854234,0.8333333333333334,6,True
+business analyst,7,stakeholder communication,0.03767930688429918,0.8333333333333334,6,True
+business analyst,8,actionable,0.032214320399788464,0.3333333333333333,6,True
+business analyst,9,significant,0.030348047780367694,0.3333333333333333,6,True
+business analyst,10,process models,0.02983468171558522,0.5,6,True
+business analyst,11,drive revenue,0.02958514103417687,0.3333333333333333,6,True
+business analyst,12,enhance,0.028032447117663204,0.3333333333333333,6,True
+business analyst,13,outcomes,0.024980006805647898,0.5,6,True
+business analyst,14,analyzing,0.020898698533423854,0.5,6,True
+business analyst,15,ability,0.020740147265978757,0.8333333333333334,6,True
+cloud architect,1,cloud security,0.1456457696028158,1.0,3,True
+cloud architect,2,infrastructure,0.12176834370999691,1.0,3,True
+cloud architect,3,cloud migration,0.07797581477410367,1.0,3,True
+cloud architect,4,solutions architect,0.07504684642027815,1.0,3,True
+cloud architect,5,routing,0.06107060168729692,0.6666666666666666,3,True
+cloud architect,6,environments,0.05741161955009527,0.6666666666666666,3,True
+cloud architect,7,cost,0.05668017618035784,0.6666666666666666,3,True
+cloud architect,8,professional cloud,0.0534819971048768,0.6666666666666666,3,True
+cloud architect,9,ansible,0.0476973484678131,0.6666666666666666,3,True
+cloud architect,10,compliance,0.03884124777076416,0.6666666666666666,3,True
+cloud architect,11,network security,0.03807861590713949,0.6666666666666666,3,True
+cloud architect,12,availability,0.03751105685993325,0.6666666666666666,3,True
+cloud architect,13,cloud architect,0.03592855865012087,1.0,3,True
+cloud architect,14,wan,0.03443512290010932,0.3333333333333333,3,True
+cloud architect,15,managing,0.02976347971294579,0.6666666666666666,3,True
+content writer,1,posts,0.18138796765883164,1.0,1,True
+content writer,2,strategies,0.09712989823109885,1.0,1,True
+content writer,3,management systems,0.09591296066550256,1.0,1,True
+content writer,4,traffic,0.0911998138079555,1.0,1,True
+content writer,5,compelling,0.087897504350864,1.0,1,True
+content writer,6,drives,0.08566090788037935,1.0,1,True
+content writer,7,consistent,0.08001836182864075,1.0,1,True
+content writer,8,keyword research,0.07259759106575152,1.0,1,True
+content writer,9,audits,0.0657965808278963,1.0,1,True
+content writer,10,engaging,0.06545185498855025,1.0,1,True
+content writer,11,articles,0.06406855752347705,1.0,1,True
+content writer,12,engine rankings,0.059521617742815225,1.0,1,True
+content writer,13,seo,0.059327677768286013,1.0,1,True
+content writer,14,content,0.0578124517549049,1.0,1,True
+content writer,15,media,0.055937948130445746,1.0,1,True
+cybersecurity specialist,1,security,0.13335853962068658,1.0,3,True
+cybersecurity specialist,2,networks,0.06832141886305125,1.0,3,True
+cybersecurity specialist,3,vulnerability assessment,0.06306900379256125,1.0,3,True
+cybersecurity specialist,4,training,0.062400593151408466,0.6666666666666666,3,True
+cybersecurity specialist,5,incident response,0.05766214598203447,1.0,3,True
+cybersecurity specialist,6,audits,0.04088781848978699,0.6666666666666666,3,True
+cybersecurity specialist,7,recovery,0.03826481338620016,0.6666666666666666,3,True
+cybersecurity specialist,8,availability,0.03276018826174488,0.6666666666666666,3,True
+cybersecurity specialist,9,certified,0.031822702664739036,0.3333333333333333,3,True
+cybersecurity specialist,10,member,0.03181888322815576,0.3333333333333333,3,True
+cybersecurity specialist,11,protocols,0.029144242698533513,1.0,3,True
+cybersecurity specialist,12,compliance,0.02746726522649015,1.0,3,True
+cybersecurity specialist,13,expertise,0.027390262391896878,1.0,3,True
+cybersecurity specialist,14,procedures,0.024666386244357314,0.6666666666666666,3,True
+cybersecurity specialist,15,regulations,0.02346886028868474,0.6666666666666666,3,True
+data analyst,1,healthcare,0.07453746423235581,0.6063829787234043,94,False
+data analyst,2,bi tools,0.05578607227143897,0.5851063829787234,94,False
+data analyst,3,actionable,0.04643599517426857,0.4148936170212766,94,False
+data analyst,4,financial,0.03547669097683533,0.5638297872340425,94,False
+data analyst,5,business growth,0.0319073950961013,0.723404255319149,94,False
+data analyst,6,insights,0.03159879253861413,0.9787234042553191,94,False
+data analyst,7,finance,0.02481041084250198,0.574468085106383,94,False
+data analyst,8,statistical concepts,0.023774425710748642,0.4787234042553192,94,False
+data analyst,9,data driven,0.02259794048048479,0.8191489361702128,94,False
+data analyst,10,creating,0.021310103856691867,0.4787234042553192,94,False
+data analyst,11,business intelligence,0.018947634867149517,0.7659574468085106,94,False
+data analyst,12,expertise,0.018468032579137164,0.723404255319149,94,False
+data analyst,13,analyze,0.01828776972108436,0.5531914893617021,94,False
+data analyst,14,analyzing,0.01768055857003838,0.44680851063829785,94,False
+data analyst,15,retail,0.017040766276071557,0.2553191489361702,94,False
+data engineer,1,services,0.05095726838326825,0.542713567839196,199,False
+data engineer,2,pipeline,0.04844567405848616,0.6532663316582915,199,False
+data engineer,3,cassandra,0.0412711954762498,0.5326633165829145,199,False
+data engineer,4,data quality,0.039361909147319546,0.6733668341708543,199,False
+data engineer,5,data warehousing,0.03327478546888118,0.7989949748743719,199,False
+data engineer,6,data technologies,0.030954369298985113,0.5276381909547738,199,False
+data engineer,7,healthcare,0.02910457743062133,0.3065326633165829,199,False
+data engineer,8,scalable data,0.02791118088702487,0.4723618090452261,199,False
+data engineer,9,apache beam,0.02394361299544131,0.5979899497487438,199,False
+data engineer,10,deployed,0.021659517978802237,0.5829145728643216,199,False
+data engineer,11,processing,0.021534412177462083,0.8542713567839196,199,False
+data engineer,12,analytics platform,0.019172321547604565,0.23618090452261306,199,False
+data engineer,13,data engineering,0.018768651427141327,0.6733668341708543,199,False
+data engineer,14,nosql,0.01839049275089633,0.5477386934673367,199,False
+data engineer,15,solution,0.018240785262631978,0.35175879396984927,199,False
+data scientist,1,predictive,0.03525400256504504,0.8917748917748918,231,False
+data scientist,2,business growth,0.030233632733211644,0.7316017316017316,231,False
+data scientist,3,models,0.028961732864146862,0.961038961038961,231,False
+data scientist,4,networks,0.02739860940647554,0.3463203463203463,231,False
+data scientist,5,learning,0.02703068969053749,1.0,231,False
+data scientist,6,insights,0.02692295366308721,0.9134199134199135,231,False
+data scientist,7,deployed,0.024576362239993783,0.6536796536796536,231,False
+data scientist,8,healthcare,0.022523950840140482,0.24675324675324675,231,False
+data scientist,9,data driven,0.02077103020712182,0.8138528138528138,231,False
+data scientist,10,classification,0.016839757330765842,0.3203463203463203,231,False
+data scientist,11,regression,0.016827916980311365,0.5800865800865801,231,False
+data scientist,12,prices,0.015318284618740474,0.3246753246753247,231,False
+data scientist,13,rates,0.015023850723429924,0.26406926406926406,231,False
+data scientist,14,data mining,0.014947508730273281,0.2987012987012987,231,False
+data scientist,15,libraries,0.01493408638875492,0.42857142857142855,231,False
+database administrator,1,recovery,0.14046124808394025,1.0,4,True
+database administrator,2,database,0.1393662832313975,1.0,4,True
+database administrator,3,backup,0.11217657599305182,1.0,4,True
+database administrator,4,management systems,0.09883712758909902,0.75,4,True
+database administrator,5,security,0.09182278153344568,1.0,4,True
+database administrator,6,performance,0.08425978296381623,1.0,4,True
+database administrator,7,oracle,0.056674092361459476,1.0,4,True
+database administrator,8,strategies,0.04197940440782498,0.5,4,True
+database administrator,9,optimization,0.03719788392688097,1.0,4,True
+database administrator,10,managing,0.03339733635971418,0.75,4,True
+database administrator,11,availability,0.029624214114306525,0.5,4,True
+database administrator,12,policies,0.027886554940697153,0.5,4,True
+database administrator,13,nosql,0.026490959215821466,0.5,4,True
+database administrator,14,enterprise,0.024825253166843836,0.25,4,True
+database administrator,15,procedures,0.024751686851821775,0.5,4,True
+devops engineer,1,cicd,0.10318442059562058,0.9090909090909091,11,True
+devops engineer,2,logging,0.09243037474249598,0.8181818181818182,11,True
+devops engineer,3,infrastructure,0.08114257478784413,0.8181818181818182,11,True
+devops engineer,4,ansible,0.06340070140779591,0.7272727272727273,11,True
+devops engineer,5,deployment,0.05242970131904199,1.0,11,True
+devops engineer,6,orchestration,0.05149493487987167,0.5454545454545454,11,True
+devops engineer,7,jenkins,0.04985064227182685,1.0,11,True
+devops engineer,8,prometheus,0.04937758020183185,0.7272727272727273,11,True
+devops engineer,9,containerization,0.04921561100453202,0.9090909090909091,11,True
+devops engineer,10,elk,0.033695748309924965,0.45454545454545453,11,True
+devops engineer,11,innovation,0.03150097898993151,0.6363636363636364,11,True
+devops engineer,12,troubleshooting,0.026549908781654422,0.2727272727272727,11,True
+devops engineer,13,maintaining,0.023126615249336555,0.8181818181818182,11,True
+devops engineer,14,linux professional,0.022844342123249387,0.2727272727272727,11,True
+devops engineer,15,availability,0.021534633007917317,0.2727272727272727,11,True
+digital marketing specialist,1,digital,0.11905033532929038,1.0,6,True
+digital marketing specialist,2,rates,0.10350636059215242,0.8333333333333334,6,True
+digital marketing specialist,3,strategies,0.09745414260177633,1.0,6,True
+digital marketing specialist,4,traffic,0.07639696172056994,1.0,6,True
+digital marketing specialist,5,media,0.05461559121947473,1.0,6,True
+digital marketing specialist,6,business growth,0.04549367305851018,1.0,6,True
+digital marketing specialist,7,posts,0.043111155519303994,0.5,6,True
+digital marketing specialist,8,website performance,0.040280607841679965,0.3333333333333333,6,True
+digital marketing specialist,9,keyword research,0.03848848410523525,0.6666666666666666,6,True
+digital marketing specialist,10,content marketing,0.03744981986068992,0.6666666666666666,6,True
+digital marketing specialist,11,drive,0.03664697080484011,0.8333333333333334,6,True
+digital marketing specialist,12,engagement,0.03640331386746703,0.8333333333333334,6,True
+digital marketing specialist,13,conversion,0.03575937555547412,0.5,6,True
+digital marketing specialist,14,creating,0.0349750659981245,0.5,6,True
+digital marketing specialist,15,campaign,0.034017712272886025,0.8333333333333334,6,True
+game developer,1,ai,0.1257391375364606,0.8333333333333334,6,True
+game developer,2,gaming,0.06688531512985796,0.8333333333333334,6,True
+game developer,3,creating,0.06430236186305886,0.8333333333333334,6,True
+game developer,4,engaging,0.06380068510960543,1.0,6,True
+game developer,5,game developer,0.04894472340077168,1.0,6,True
+game developer,6,immersive,0.04855234774865438,0.8333333333333334,6,True
+game developer,7,environments,0.036775007490487906,0.5,6,True
+game developer,8,titles,0.03279139559032832,0.5,6,True
+game developer,9,3d models,0.031700093970382634,0.5,6,True
+game developer,10,expertise,0.028977321224037993,0.6666666666666666,6,True
+game developer,11,animations,0.027229100317305605,0.5,6,True
+game developer,12,utilized,0.023378195264385643,0.6666666666666666,6,True
+game developer,13,cplusplus,0.022059469883451227,0.5,6,True
+game developer,14,detection,0.020255243227251408,0.3333333333333333,6,True
+game developer,15,multiple platforms,0.015115244908982245,0.16666666666666666,6,True
+graphic designer,1,visual,0.16134496763389464,1.0,7,True
+graphic designer,2,logos,0.06544866629937221,0.8571428571428571,7,True
+graphic designer,3,graphics,0.059683434055659346,0.8571428571428571,7,True
+graphic designer,4,flyers,0.04387758381495698,0.5714285714285714,7,True
+graphic designer,5,including,0.042978792707695716,1.0,7,True
+graphic designer,6,engaging,0.042901727960064195,1.0,7,True
+graphic designer,7,creating,0.041522045486595396,0.7142857142857143,7,True
+graphic designer,8,designs,0.03793701491591407,1.0,7,True
+graphic designer,9,posters,0.035169288484711375,0.8571428571428571,7,True
+graphic designer,10,studio,0.03080257047847543,0.8571428571428571,7,True
+graphic designer,11,digital,0.02990984039280818,0.5714285714285714,7,True
+graphic designer,12,typography,0.028915664465617646,0.7142857142857143,7,True
+graphic designer,13,media,0.027803133916798648,0.8571428571428571,7,True
+graphic designer,14,consistency,0.02733444916986973,0.8571428571428571,7,True
+graphic designer,15,print materials,0.027311067056502714,0.5714285714285714,7,True
+human resources specialist,1,training,0.1620094140050341,1.0,5,True
+human resources specialist,2,policy,0.10995717604938642,1.0,5,True
+human resources specialist,3,drafting,0.07556189178072875,0.8,5,True
+human resources specialist,4,policies,0.06900685085907395,1.0,5,True
+human resources specialist,5,regulatory requirements,0.06667983353709751,0.8,5,True
+human resources specialist,6,enhance,0.06237813060562371,0.8,5,True
+human resources specialist,7,compliance,0.05059108272836943,1.0,5,True
+human resources specialist,8,procedures,0.047274877806695315,1.0,5,True
+human resources specialist,9,conflicts,0.045778909628374075,0.8,5,True
+human resources specialist,10,resources,0.04344531452618533,1.0,5,True
+human resources specialist,11,performance,0.03697968350915744,1.0,5,True
+human resources specialist,12,employee,0.0349939082012974,1.0,5,True
+human resources specialist,13,fostering,0.0283337526008824,0.4,5,True
+human resources specialist,14,regulations,0.02404658289536856,0.6,5,True
+human resources specialist,15,programs,0.02376341991111474,1.0,5,True
+machine learning engineer,1,training,0.1482285080651672,1.0,6,True
+machine learning engineer,2,models,0.0759593652574952,1.0,6,True
+machine learning engineer,3,ai,0.0567042586985844,0.6666666666666666,6,True
+machine learning engineer,4,drive innovation,0.04875162261393343,0.6666666666666666,6,True
+machine learning engineer,5,pytorch,0.04614516987843905,0.8333333333333334,6,True
+machine learning engineer,6,learning,0.04314720713309004,1.0,6,True
+machine learning engineer,7,networks,0.04313422129558025,0.3333333333333333,6,True
+machine learning engineer,8,deploying,0.04060307690400287,1.0,6,True
+machine learning engineer,9,business growth,0.03851954195266736,0.8333333333333334,6,True
+machine learning engineer,10,deployed,0.02841679037498897,0.6666666666666666,6,True
+machine learning engineer,11,machine,0.02650317190525481,1.0,6,True
+machine learning engineer,12,deployment,0.025191052224695518,0.6666666666666666,6,True
+machine learning engineer,13,classification,0.024087608744515362,0.3333333333333333,6,True
+machine learning engineer,14,delivering,0.022625986343085287,0.8333333333333334,6,True
+machine learning engineer,15,production,0.019907567999218636,0.8333333333333334,6,True
+mobile app developer,1,android,0.14373743767269417,1.0,3,True
+mobile app developer,2,swift,0.0931119370410709,0.6666666666666666,3,True
+mobile app developer,3,app developer,0.07783560080946544,1.0,3,True
+mobile app developer,4,ios,0.07475065433683604,1.0,3,True
+mobile app developer,5,app store,0.05804626338191939,1.0,3,True
+mobile app developer,6,deployed applications,0.05392427555596426,0.6666666666666666,3,True
+mobile app developer,7,deploying,0.05132900392038797,1.0,3,True
+mobile app developer,8,deployment,0.050907471871487864,1.0,3,True
+mobile app developer,9,performance,0.04484001056750884,1.0,3,True
+mobile app developer,10,uiux,0.04348882205324945,1.0,3,True
+mobile app developer,11,programming language,0.03587227379472819,1.0,3,True
+mobile app developer,12,backend services,0.033048574090795056,0.3333333333333333,3,True
+mobile app developer,13,debugging,0.027431725192526974,0.6666666666666666,3,True
+mobile app developer,14,studio,0.026698025410870418,0.6666666666666666,3,True
+mobile app developer,15,utilized,0.026538654335494283,0.6666666666666666,3,True
+network engineer,1,wan,0.20189228494083103,1.0,6,True
+network engineer,2,lan,0.192162366342969,1.0,6,True
+network engineer,3,troubleshooting,0.14354662445288272,1.0,6,True
+network engineer,4,routing,0.1385634908678495,1.0,6,True
+network engineer,5,networks,0.06322123636083583,0.6666666666666666,6,True
+network engineer,6,infrastructure,0.06051750053519838,0.8333333333333334,6,True
+network engineer,7,security,0.056760118908665,0.8333333333333334,6,True
+network engineer,8,protocols,0.04329070311443592,0.8333333333333334,6,True
+network engineer,9,performance,0.03970923317497248,0.8333333333333334,6,True
+network engineer,10,switches,0.03928855270034296,0.8333333333333334,6,True
+network engineer,11,routers,0.03928855270034296,0.8333333333333334,6,True
+network engineer,12,connections,0.03250967915976713,0.5,6,True
+network engineer,13,certified,0.03003548580032687,0.3333333333333333,6,True
+network engineer,14,expertise,0.027743841690012764,1.0,6,True
+network engineer,15,managing,0.023775849477481976,0.5,6,True
+product manager,1,market research,0.10019350714371093,0.883495145631068,206,False
+product manager,2,strategies,0.0458968277666204,0.6844660194174758,206,False
+product manager,3,technology,0.0458843449417963,0.36893203883495146,206,False
+product manager,4,product strategy,0.038865215449294985,0.6262135922330098,206,False
+product manager,5,led,0.036569260340970314,0.8155339805825242,206,False
+product manager,6,inform product,0.03537336483707184,0.8737864077669902,206,False
+product manager,7,competitor analysis,0.03121183253816224,0.30097087378640774,206,False
+product manager,8,business growth,0.031167394630789536,0.6699029126213593,206,False
+product manager,9,prioritizing,0.03006995778117453,0.32524271844660196,206,False
+product manager,10,increase,0.029455024627653967,0.8640776699029126,206,False
+product manager,11,management,0.02581000377269881,0.9902912621359223,206,False
+product manager,12,science,0.022501964066914487,0.32038834951456313,206,False
+product manager,13,opportunities,0.019977169635664763,0.46601941747572817,206,False
+product manager,14,launches,0.019484178454111555,0.27184466019417475,206,False
+product manager,15,retail,0.018762619688510902,0.24271844660194175,206,False
+project manager,1,project manager,0.08063330498874413,1.0,26,False
+project manager,2,status,0.07305094324381722,0.7307692307692307,26,False
+project manager,3,plans,0.053286611879829714,0.8461538461538461,26,False
+project manager,4,budget,0.04936398712098126,0.9230769230769231,26,False
+project manager,5,team members,0.046610278060724854,0.8461538461538461,26,False
+project manager,6,multiple projects,0.044818630106453004,0.9615384615384616,26,False
+project manager,7,projects simultaneously,0.04456130693420399,0.8846153846153846,26,False
+project manager,8,cost,0.04344783169673609,0.9615384615384616,26,False
+project manager,9,management,0.038644348810748505,1.0,26,False
+project manager,10,mitigation,0.0336482389368332,0.7692307692307693,26,False
+project manager,11,reports,0.026031852491843643,0.6153846153846154,26,False
+project manager,12,coordinated project,0.025579942655608593,0.38461538461538464,26,False
+project manager,13,documentation,0.023607296652379865,0.46153846153846156,26,False
+project manager,14,meetings,0.02237077535219229,0.46153846153846156,26,False
+project manager,15,project coordinator,0.02156536826538571,0.9230769230769231,26,False
+software developer,1,technology,0.1346284632496603,0.9583333333333334,24,False
+software developer,2,react,0.037518780828602896,1.0,24,False
+software developer,3,android,0.03464126642094684,0.4583333333333333,24,False
+software developer,4,angular,0.03248797051558445,0.625,24,False
+software developer,5,freelance web,0.030453505668630126,0.5,24,False
+software developer,6,senior software,0.02997986954570375,0.4166666666666667,24,False
+software developer,7,intern,0.029372108413642423,0.4166666666666667,24,False
+software developer,8,mysql,0.026133975940147963,0.9583333333333334,24,False
+software developer,9,developer,0.02400484197768726,1.0,24,False
+software developer,10,commerce,0.0227040332352258,0.4166666666666667,24,False
+software developer,11,php,0.022103167149224015,0.2916666666666667,24,False
+software developer,12,postgresql,0.021600771255386078,0.625,24,False
+software developer,13,express,0.01849092083885902,0.8333333333333334,24,False
+software developer,14,mongodb,0.017199438600320662,1.0,24,False
+software developer,15,code,0.014890163168651186,0.8333333333333334,24,False
+software engineer,1,commerce platform,0.04857240525004816,0.494949494949495,198,False
+software engineer,2,cplusplus,0.04025707918263943,0.696969696969697,198,False
+software engineer,3,java,0.026443086828125247,0.9090909090909091,198,False
+software engineer,4,algorithm,0.022132392374468714,0.1919191919191919,198,False
+software engineer,5,senior software,0.020520209279351862,0.30303030303030304,198,False
+software engineer,6,banking,0.017584921844044584,0.1919191919191919,198,False
+software engineer,7,database management,0.016782787886065756,0.2828282828282828,198,False
+software engineer,8,cicd,0.016755656322067856,0.25757575757575757,198,False
+software engineer,9,postgresql,0.015346264287162311,0.5808080808080808,198,False
+software engineer,10,jenkins,0.014526134758740568,0.3484848484848485,198,False
+software engineer,11,software solutions,0.014243822523842826,0.5252525252525253,198,False
+software engineer,12,scalable,0.014069363087538667,0.8181818181818182,198,False
+software engineer,13,mysql,0.012436913836399442,0.7575757575757576,198,False
+software engineer,14,code,0.012360872127843665,0.7626262626262627,198,False
+software engineer,15,reducing,0.0121424960162087,0.16666666666666666,198,False
+system administrator,1,troubleshooting,0.19961964937199278,1.0,1,True
+system administrator,2,routing,0.13011827371051893,1.0,1,True
+system administrator,3,maintain,0.10618898635758285,1.0,1,True
+system administrator,4,infrastructure,0.10556911132104659,1.0,1,True
+system administrator,5,internal,0.08113949321190728,1.0,1,True
+system administrator,6,environments,0.06773663777315209,1.0,1,True
+system administrator,7,possess,0.06592286729439148,1.0,1,True
+system administrator,8,enterprise,0.0651590936042161,1.0,1,True
+system administrator,9,linux professional,0.06090374105540808,1.0,1,True
+system administrator,10,availability,0.05915189566686896,1.0,1,True
+system administrator,11,technical,0.053890984059967936,1.0,1,True
+system administrator,12,managing,0.05068422798187966,1.0,1,True
+system administrator,13,protocols,0.04589991647272697,1.0,1,True
+system administrator,14,hat,0.04548256170274441,1.0,1,True
+system administrator,15,opportunities,0.041764433671611825,1.0,1,True
+ui designer,1,gaming,0.06370391115949804,0.6777777777777778,90,False
+ui designer,2,user engagement,0.044213919050972876,0.8,90,False
+ui designer,3,prototyping,0.043703886917300934,0.9,90,False
+ui designer,4,interaction design,0.04303784697510988,0.8,90,False
+ui designer,5,retail,0.039111283270040084,0.4888888888888889,90,False
+ui designer,6,visual,0.038032812157621006,0.5444444444444444,90,False
+ui designer,7,commerce,0.035117078174437426,0.6,90,False
+ui designer,8,creating,0.03482249104481676,0.5888888888888889,90,False
+ui designer,9,rates,0.033375256726860064,0.4222222222222222,90,False
+ui designer,10,media,0.03305729571137403,0.6,90,False
+ui designer,11,engaging,0.027506122689490445,0.6,90,False
+ui designer,12,theory,0.020988130392390888,0.35555555555555557,90,False
+ui designer,13,usability testing,0.0197051636892525,0.3888888888888889,90,False
+ui designer,14,increase,0.01921851617934072,0.8555555555555555,90,False
+ui designer,15,consistent,0.017716698012995344,0.25555555555555554,90,False
+ui engineer,1,accessibility,0.04574040200285151,0.5631067961165048,103,False
+ui engineer,2,webpack,0.040941446917842475,0.4077669902912621,103,False
+ui engineer,3,angular,0.0407653800453759,0.5728155339805825,103,False
+ui engineer,4,ui components,0.03941665634416041,0.6019417475728155,103,False
+ui engineer,5,accessible,0.03822664837231248,0.3300970873786408,103,False
+ui engineer,6,react,0.037697599929588044,0.9805825242718447,103,False
+ui engineer,7,uiux designer,0.025900730699765877,0.23300970873786409,103,False
+ui engineer,8,jest,0.023037717905085357,0.3300970873786408,103,False
+ui engineer,9,concepts,0.021649113705904898,0.30097087378640774,103,False
+ui engineer,10,libraries,0.020674290891108657,0.4368932038834951,103,False
+ui engineer,11,creating,0.020096121548146027,0.47572815533980584,103,False
+ui engineer,12,user engagement,0.019525288114790665,0.44660194174757284,103,False
+ui engineer,13,es6,0.019182275608729777,0.27184466019417475,103,False
+ui engineer,14,wireframing,0.015923818685966765,0.2815533980582524,103,False
+ui engineer,15,wcag,0.015138430010918054,0.2815533980582524,103,False
+ui/ux designer,1,uiux designer,0.2541117429924387,1.0,4,True
+ui/ux designer,2,creating,0.07206611831916149,1.0,4,True
+ui/ux designer,3,usability testing,0.06513708849920602,1.0,4,True
+ui/ux designer,4,designs,0.05257212346823035,1.0,4,True
+ui/ux designer,5,concepts,0.04620249238378123,0.5,4,True
+ui/ux designer,6,research,0.044826949498556215,1.0,4,True
+ui/ux designer,7,wireframing,0.04359937166790857,0.75,4,True
+ui/ux designer,8,prototyping,0.03870605619144134,0.75,4,True
+ui/ux designer,9,user engagement,0.034975320911717706,0.75,4,True
+ui/ux designer,10,wireframes,0.03136882523024934,0.75,4,True
+ui/ux designer,11,conduct,0.030229211304887826,0.5,4,True
+ui/ux designer,12,program,0.02894481322010241,0.5,4,True
+ui/ux designer,13,business growth,0.028608711756469625,0.75,4,True
+ui/ux designer,14,visual,0.024561750114981927,0.25,4,True
+ui/ux designer,15,digital,0.024027202778211576,0.25,4,True

@@ -121,12 +121,14 @@ ax.set_xlabel("Skor kemiripan SBERT (0-1)", color=INK2, fontsize=12)
 fig.savefig(f"{FIG}/sbert.png"); plt.close(fig)
 
 # Gambar 4.4 ------------------------------------------------------------------------------
-overall = M[f"{best}_{RES['final_rep']}"]["macro_f1"]
+meta = json.load(open(f"{A}/metadata.json", encoding="utf-8"))
+overall = meta["test_macro_f1"]   # at the tuned decision threshold, like the per-position values
 f = pd.DataFrame(RES["fairness"]); f = f[f.n_test >= 10].sort_values("macro_f1", ascending=False)
 low = f[overall - f.macro_f1 > 0.10]
 title = (f"Hanya {disp(low.role.iloc[0])} tertinggal lebih dari 0,10 dari kinerja keseluruhan" if len(low) == 1
          else f"{len(low)} posisi tertinggal lebih dari 0,10 dari kinerja keseluruhan")
-fig, ax = frame(4.3, title, f"Macro F1 per posisi pada data uji, skala 0-1, hanya posisi dengan minimal 10 CV uji",
+thr = f"{meta['threshold']:.2f}".replace(".", ",")
+fig, ax = frame(4.3, title, f"Macro F1 per posisi pada data uji dengan ambang {thr}, skala 0-1, minimal 10 CV uji",
                 [], left=2.2, bottom=0.6)
 hbars(ax, [f"{disp(r)} (n = {n})" for r, n in zip(f.role, f.n_test)], f.macro_f1.values,
       (overall - f.macro_f1 > 0.10).values, num, 1.0, hi_color=RED)

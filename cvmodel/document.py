@@ -1,7 +1,7 @@
 """Read an uploaded CV (F1): PDF with pdfplumber, DOCX with python-docx (subbab 3.3.2).
 
 Besides the text, the reader returns layout signals for the ATS readability check (rules d):
-tables, images, two-column layout, text boxes, pages without text and unreadable characters.
+tables, images, two-column layout, text boxes, pages without text, and unreadable characters.
 
 Errors carry a code the dashboard turns into a message (black-box scenarios 3-5):
     format      not a .pdf or .docx file

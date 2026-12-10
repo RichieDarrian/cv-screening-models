@@ -25,6 +25,8 @@ TEMPLATE_RESIDUE = {
 
 # K2 - persona / cover-letter language: describes attitude or fit, not skills; most are near label-pure
 PERSONA_LANGUAGE = {
+    "innovative projects": "gaya persona (“delivering innovative projects”)",
+    "mindset": "gaya persona (“strong analytical mindset”)",
     "confident": "“I am confident in” (97% select)",
     "excited": "“I am excited about” (94% select)",
     "potential": "“potential to” (91% select)",
@@ -70,6 +72,9 @@ FRAGMENT_OR_FUNCTION = {
     "stack": "potongan “full-stack”",
     "powered": "potongan “AI-powered”",
     "experiences": "ambigu: lebih sering “own experiences” (kalimat generator) daripada “user experiences”",
+    "university": "kata umum dari bagian pendidikan (“XYZ University”), bukan keterampilan",
+    "education": "judul bagian pendidikan, bukan keterampilan",
+    "detailed": "kata umum (“detailed requirements”)",
 }
 
 # K3 - bigrams that join two unrelated words: the end of one sentence and the start of the next, or two verbs
@@ -83,6 +88,9 @@ ODD_BIGRAMS = {
 }
 # the rest of the review of every bigram in the 25 lists: two neighbouring words that do not form one term
 ODD_BIGRAMS.update({b: "dua kata yang hanya bersebelahan, bukan satu istilah" for b in [
+    # second review, after bigrams stopped crossing lines: neighbours in a comma list or a cut-off phrase
+    "git svn", "xd sketch", "switches firewalls", "hadoop spark", "tools proficient", "resolving complex",
+    "implement design", "airflow spark", "including data", "assisted project",
     "projects time",
     "teams integrate",
     "growth improve",
