@@ -193,25 +193,29 @@ class RuleResult:
     ats_issues: list[dict]                    # (d) [{"kode", "bukti"}]
 
 
+def _count(n: int, word: str, plural: str | None = None) -> str:
+    return f"{n} {word if n == 1 else (plural or word + 's')}"
+
+
 def check_ats(seg: Segmented, layout: dict | None) -> list[dict]:
     issues = []
     n_known = len({h for h in seg.headings_found if h != "lainnya"})
     if n_known < 3:
         issues.append({"kode": "judul_tidak_dikenali",
-                       "bukti": f"only {n_known} standard section headings recognised"})
+                       "bukti": f"only {_count(n_known, 'standard section heading')} recognised"})
     layout = layout or {}
     if layout.get("tables", 0) > 0:
-        issues.append({"kode": "tabel", "bukti": f"{layout['tables']} table(s) in the document"})
+        issues.append({"kode": "tabel", "bukti": f"{_count(layout['tables'], 'table')} in the document"})
     if layout.get("images", 0) > 0:
-        issues.append({"kode": "gambar", "bukti": f"{layout['images']} image(s) in the document"})
+        issues.append({"kode": "gambar", "bukti": f"{_count(layout['images'], 'image')} in the document"})
     if layout.get("two_column"):
         issues.append({"kode": "dua_kolom", "bukti": "two-column layout detected"})
     if layout.get("text_boxes", 0) > 0:
-        issues.append({"kode": "kotak_teks", "bukti": f"{layout['text_boxes']} text box(es) in the document"})
+        issues.append({"kode": "kotak_teks", "bukti": f"{_count(layout['text_boxes'], 'text box', 'text boxes')} in the document"})
     pages, empty_pages = layout.get("pages", 0), layout.get("pages_without_text", 0)
     if layout.get("garbled_ratio", 0) > 0.01 or (pages and 0 < empty_pages < pages):
         issues.append({"kode": "teks_sebagian",
-                       "bukti": f"{empty_pages} of {pages} pages without readable text"
+                       "bukti": f"{empty_pages} of {_count(pages, 'page')} without readable text"
                        if empty_pages else "some characters could not be read"})
     return issues
 
