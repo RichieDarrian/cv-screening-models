@@ -16,7 +16,7 @@ import streamlit as st
 
 from cvmodel.role_summaries import ROLE_SUMMARY
 from cvmodel.document import DocumentError, read_upload, check_upload
-from cvmodel.findings import TYPE_LABELS, evidence_items
+from cvmodel.findings import TYPE_LABELS, bold_html, evidence_items
 from cvmodel.inference import CVAnalyzer
 from cvmodel.pipeline import analyze_cv
 from cvmodel.report import build_report
@@ -159,7 +159,7 @@ def results(res: dict):
         st.info("AI-written suggestions are not available right now, so the system findings are shown directly.")
     if res["feedback"]:
         for it in res["feedback"]:
-            st.markdown(f'<div class="fb">{esc(it["teks"])}<div class="ids">based on: {", ".join(map(esc, it["id_temuan"]))}</div></div>',
+            st.markdown(f'<div class="fb">{bold_html(it["teks"])}<div class="ids">based on: {", ".join(map(esc, it["id_temuan"]))}</div></div>',
                         unsafe_allow_html=True)
     else:
         st.success("No issues found.")
