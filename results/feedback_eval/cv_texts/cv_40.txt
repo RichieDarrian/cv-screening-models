@@ -19,10 +19,10 @@ technical skills:
 * machine learning and deep learning:
 	+ supervised and unsupervised learning algorithms (e.g., linear regression, decision trees, clustering, neural networks)
 	+ model selection, hyperparameter tuning, and model evaluation
-	+ deep learning frameworks (e.g., [NAMA], pytorch)
+	+ deep learning frameworks (e.g., keras, pytorch)
 * data analysis and visualization:
 	+ data preprocessing and cleaning
-	+ data visualization (e.g., [NAMA], seaborn, plotly)
+	+ data visualization (e.g., matplotlib, seaborn, plotly)
 	+ statistical modeling and hypothesis testing
 * database management:
 	+ relational databases (e.g., mysql, postgresql)
@@ -35,7 +35,7 @@ professional experience:
 	+ collaborated with cross-functional teams to design and implement data-driven solutions
 	+ analyzed large datasets to identify trends and insights, and presented findings to stakeholders
 	+ developed and maintained databases using sql and data modeling techniques
-* research assistant, university of xyz ([TELEPON])
+* research assistant, university of xyz (2015-2018)
 	+ assisted in the development of research projects using machine learning and statistical techniques
 	+ collected and analyzed data from various sources, including surveys, experiments, and administrative databases
 	+ presented research findings at conferences and published papers in peer-reviewed journals
@@ -53,5 +53,5 @@ certifications:
 projects:
 
 * predicting customer churn using machine learning: developed a predictive model using python and scikit-learn to forecast customer churn in the telecommunications industry.
-* image classification using deep learning: built a convolutional neural network using [NAMA] and tensorflow to classify images of objects in the wild.
+* image classification using deep learning: built a convolutional neural network using keras and tensorflow to classify images of objects in the wild.
 * analyzing stock market trends: analyzed historical stock market data using sql and pandas to identify trends and insights.

@@ -13,7 +13,8 @@ Technical Skills:
 
 * Programming languages: Kotlin, Swift
 * Mobile app development frameworks: Android SDK, iOS SDK
-* UI/UX design tools: Sketch, [NAMA] Agile development methodologies: Scrum
+* UI/UX design tools: Sketch, Adobe XD
+* Agile development methodologies: Scrum
 * Operating Systems: Windows, macOS
 * Familiarity with cloud-based services: Firebase, AWS
 

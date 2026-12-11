@@ -33,7 +33,7 @@ ui engineer, abc company (2020-present)
 * utilized version control systems to manage code repositories and collaborated with team members on code reviews
 * optimized web performance using webpack and lighthouse tools
 
-junior ui engineer, def startups ([TELEPON])
+junior ui engineer, def startups (2018-2020)
 
 * contributed to the development of multiple web applications using react, html, and css
 * worked closely with designers to implement ui/ux designs and ensure visual consistency
@@ -42,7 +42,7 @@ junior ui engineer, def startups ([TELEPON])
 
 education:
 
-* bachelor of science in computer science, xyz university ([TELEPON])
+* bachelor of science in computer science, xyz university (2015-2019)
 	+ coursework: data structures, algorithms, computer systems, web development, and human-computer interaction
 
 achievements:

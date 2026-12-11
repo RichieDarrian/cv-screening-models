@@ -12,8 +12,8 @@ Results-driven data professional with 4.6 years of experience in data engineerin
 
 Technical Skills:
 
-* Programming languages: Python, [NAMA], SQL
-* Data engineering tools: Apache Beam, Apache NiFi, [NAMA]
+* Programming languages: Python, Java, SQL
+* Data engineering tools: Apache Beam, Apache NiFi, Apache Kafka
 * Data warehousing: Amazon Redshift, Google BigQuery
 * Data visualization: Tableau, Power BI
 * Operating Systems: Linux, Windows
@@ -25,7 +25,7 @@ Professional Experience:
 	+ Designed and developed data pipelines for customer data integration, resulting in a 30% reduction in data latency
 	+ Created and maintained data warehouses for business intelligence and analytics
 	+ Developed data visualizations for business stakeholders, increasing insights by 25%
-* Junior Data Engineer, DEF Start-up ([TELEPON])
+* Junior Data Engineer, DEF Start-up (2016-2018)
 	+ Assisted in the development of data pipelines for market research, increasing data quality by 20%
 	+ Set up and managed data warehouses for marketing analytics
 	+ Worked with cross-functional teams to deliver data-driven insights

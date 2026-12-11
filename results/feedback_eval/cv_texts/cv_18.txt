@@ -20,7 +20,7 @@ Professional Experience:
 	+ Conducted market research and analysis to identify product opportunities, resulting in 30% increase in market share
 	+ Collaborated with cross-functional teams to develop and execute product roadmaps, resulting in 20% reduction in time-to-market
 	+ Managed product launches, resulting in 95% customer satisfaction rate
-* Product Development Manager, ABC Startups ([TELEPON])
+* Product Development Manager, ABC Startups (2015-2018)
 	+ Led product development teams to launch 3 successful products, resulting in 50% revenue growth
 	+ Developed and executed product roadmaps, resulting in 25% increase in market share
 	+ Conducted market research and analysis to identify product opportunities, resulting in 20% increase in customer acquisition
@@ -32,7 +32,7 @@ Director's Review:
 
 Competitions:
 
-* [NAMA], TechCrunch Disrupt (2019)
+* Hackathon Winner, TechCrunch Disrupt (2019)
 	+ Led a team to develop a mobile app that won first prize, resulting in 100% increase in user engagement
 	+ Conducted market research and analysis to identify product opportunities, resulting in 50% increase in market share
 * Product Development Challenge, Product School (2018)
@@ -56,4 +56,4 @@ Skills:
 Certifications:
 
 * Product Management Certification, Product School (2018)
-* Agile Project Management Certification, [NAMA] (2016)
+* Agile Project Management Certification, Scrum Alliance (2016)

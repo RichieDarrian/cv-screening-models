@@ -4,7 +4,7 @@ Posisi: Data Engineer
 contact information:
 
 * email: [EMAIL]
-* phone: ([TELEPON]
+* phone: [TELEPON]
 * linkedin: [URL]
 * github: [URL]
 
@@ -31,17 +31,17 @@ senior data engineer, abc corporation (2018-present)
 * implemented data warehousing and etl processes using aws glue and gcp dataflow
 * ensured data quality and integrity through data validation and monitoring
 
-data engineer, def startup ([TELEPON])
+data engineer, def startup (2015-2018)
 
 * built and maintained data pipelines using apache spark and hadoop for data processing and analysis
 * developed and deployed data visualizations using tableau and power bi
 * worked with data scientists to integrate data engineering solutions into machine learning models
-* implemented data security and governance policies using aws [NAMA] and [NAMA]
+* implemented data security and governance policies using aws iam and gcp iam
 * collaborated with data analysts to develop data-driven insights and recommendations
 
 education:
 
-* bachelor's degree in computer science, xyz university ([TELEPON])
+* bachelor's degree in computer science, xyz university (2010-2014)
 
 certifications:
 

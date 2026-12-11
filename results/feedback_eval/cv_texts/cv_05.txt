@@ -30,7 +30,7 @@ ui engineer, techcorp (2020-present)
 * implemented frontend testing using jest and enzyme, resulting in a 30% reduction in bug density.
 * optimized web performance by implementing page speed optimization techniques, resulting in a 50% improvement in page load time.
 
-frontend developer, startup ([TELEPON])
+frontend developer, startup (2018-2020)
 
 * developed multiple ui components for a startup's web application using html, css, and javascript.
 * designed and implemented a responsive ui for the application, resulting in a 90% increase in mobile conversions.
@@ -38,7 +38,7 @@ frontend developer, startup ([TELEPON])
 
 education:
 
-* bachelor of science in computer science, xyz university ([TELEPON])
+* bachelor of science in computer science, xyz university (2015-2019)
 	+ coursework: data structures, algorithms, computer systems, web development, ui/ux design
 	+ senior thesis: "designing accessible and responsive ui components for web applications"
 

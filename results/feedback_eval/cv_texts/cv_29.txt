@@ -5,7 +5,7 @@ Data Analyst Candidate
 
 Contact Information:
 
-* Phone: ([TELEPON]
+* Phone: [TELEPON]
 * Email: [EMAIL]
 * LinkedIn: [URL]
 
@@ -14,7 +14,7 @@ Highly motivated and experienced Data Analyst with 10 years of Director-level ex
 
 Professional Experience:
 
-Director of Data Analytics, ABC Corporation ([TELEPON])
+Director of Data Analytics, ABC Corporation (2018-2022)
 
 * Led a team of 5 analysts in developing and implementing data-driven strategies to drive business growth
 * Designed and executed A/B tests resulting in 25% increase in conversion rates and 15% increase in revenue
@@ -22,7 +22,7 @@ Director of Data Analytics, ABC Corporation ([TELEPON])
 * Created interactive dashboards using Tableau to present findings to senior leadership
 * Collaborated with cross-functional teams to integrate data insights into business decisions
 
-Data Analyst, [NAMA] ([TELEPON])
+Data Analyst, DEF Start-up (2015-2018)
 
 * Analyzed customer data to identify trends and opportunities for growth
 * Built and maintained databases using SQL to support data-driven decision making

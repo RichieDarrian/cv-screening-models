@@ -14,10 +14,10 @@ Technical Skills:
 
 * Programming languages: Python, R, SQL, Julia
 * Machine learning frameworks: scikit-learn, TensorFlow, PyTorch
-* Data analysis tools: pandas, NumPy, [NAMA], Seaborn
+* Data analysis tools: pandas, NumPy, Matplotlib, Seaborn
 * Data visualization tools: Tableau, Power BI, D3.js
 * Operating Systems: Windows, Linux, macOS
-* Familiarity with cloud-based platforms: AWS, [NAMA], Azure
+* Familiarity with cloud-based platforms: AWS, Google Cloud, Azure
 
 Professional Experience:
 
@@ -26,12 +26,12 @@ Professional Experience:
 	+ Developed and implemented predictive models using machine learning algorithms to forecast sales, customer churn, and demand
 	+ Built and maintained large-scale data pipelines using Apache Beam and AWS Glue
 	+ Collaborated with cross-functional teams to design and implement data-driven solutions
-* Data Scientist, DEF Startup ([TELEPON])
+* Data Scientist, DEF Startup (2018-2020)
 	+ Analyzed and interpreted large datasets to identify trends, patterns, and correlations
 	+ Developed and deployed machine learning models using scikit-learn and TensorFlow to predict customer behavior
 	+ Built and maintained data visualizations using Tableau and D3.js to communicate insights to stakeholders
 	+ Worked with the product team to design and implement data-driven product features
-* Data Analyst, GHI Inc. ([TELEPON])
+* Data Analyst, GHI Inc. (2015-2018)
 	+ Collected, cleaned, and analyzed data from various sources to support business decision-making
 	+ Developed and maintained databases using MySQL and PostgreSQL
 	+ Created data visualizations using Excel, Power BI, and Tableau to communicate insights to stakeholders

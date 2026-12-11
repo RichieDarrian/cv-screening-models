@@ -7,11 +7,12 @@ as a highly motivated and detail-oriented software engineer, i am excited to app
 
 technical skills:
 
-* programming languages: c, [NAMA], [NAMA], python
+* programming languages: c, c++, java, python
 * development frameworks: spring, hibernate, django
 * database management: mysql, postgresql, mongodb
 * version control: git, svn
-* operating systems: windows, linux, [NAMA] web development: html, css, javascript, react
+* operating systems: windows, linux, macos
+* web development: html, css, javascript, react
 
 relevant domain experience:
 
@@ -21,7 +22,7 @@ noteworthy achievements:
 
 * successfully developed and deployed a scalable e-commerce platform using spring and hibernate, resulting in a 30% increase in sales for one of my previous clients.
 * designed and implemented a data warehousing solution using mongodb and python, which improved data analysis and reporting efficiency by 50% for a financial services company.
-* collaborated with a team to develop a banking application using [NAMA] and android, which resulted in a 25% increase in customer engagement.
+* collaborated with a team to develop a banking application using java and android, which resulted in a 25% increase in customer engagement.
 
 enthusiasm to contribute:
 

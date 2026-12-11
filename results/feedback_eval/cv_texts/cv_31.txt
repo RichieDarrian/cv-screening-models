@@ -3,7 +3,7 @@ Posisi: Data Engineer
 [NAMA]
 contact information:
 
-* phone: ([TELEPON]
+* phone: [TELEPON]
 * email: [EMAIL]
 * linkedin: [URL]
 * github: [URL]
@@ -13,7 +13,7 @@ highly motivated and experienced data engineer with expertise in etl, big data, 
 
 technical skills:
 
-* programming languages: [NAMA], python, scala
+* programming languages: java, python, scala
 * big data technologies: hadoop, spark, hive
 * cloud platforms: amazon web services (aws), google cloud platform (gcp), microsoft azure
 * data engineering tools: apache beam, apache nifi, apache airflow
@@ -30,7 +30,7 @@ data engineer, abc corporation (2018-present)
 * improved data quality and reduced data latency by 30% through data validation and profiling
 * mentored junior engineers on best practices for data engineering and cloud computing
 
-data analyst, def startups ([TELEPON])
+data analyst, def startups (2015-2018)
 
 * extracted and analyzed data from various sources using sql and data visualization tools
 * built and maintained dashboards to track key performance indicators (kpis) for business stakeholders
@@ -39,7 +39,7 @@ data analyst, def startups ([TELEPON])
 
 education:
 
-* bachelor of science in computer science, xyz university ([TELEPON])
+* bachelor of science in computer science, xyz university (2010-2014)
 
 certifications:
 

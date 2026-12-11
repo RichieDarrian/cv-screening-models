@@ -17,7 +17,7 @@ Technical Skills:
 * Technologies: RESTful APIs, GraphQL, Microservices
 * Version control: Git, SVN
 * Testing: Jest, Enzyme, Cypress
-* Continuous Integration/Continuous Deployment: Jenkins, CircleCI, [NAMA]
+* Continuous Integration/Continuous Deployment: Jenkins, CircleCI, Docker
 * System architecture: Microservices, Event-driven, Event-sourced
 * Agile methodologies: Scrum, Kanban
 * Operating Systems: Windows, Linux, macOS
@@ -28,12 +28,12 @@ Professional Experience:
 Senior Software Engineer, ABC Corporation (2018-Present)
 
 * Designed and developed scalable, RESTful APIs for multiple microservices using Node.js, Express.js, and GraphQL
-* Led the implementation of CI/CD pipelines using [NAMA], CircleCI, and [NAMA], resulting in 30% reduction in deployment time
+* Led the implementation of CI/CD pipelines using Jenkins, CircleCI, and Docker, resulting in 30% reduction in deployment time
 * Collaborated with cross-functional teams to implement system architecture and design patterns, ensuring maintainability and scalability
 * Mentored junior engineers in coding standards, testing, and best practices
 * Achieved a 3.0 rating in internal coding competitions, showcasing expertise in coding standards and coding challenges
 
-Software Engineer, DEF Startups ([TELEPON])
+Software Engineer, DEF Startups (2015-2018)
 
 * Developed multiple web applications using React, Redux, and Webpack
 * Implemented unit testing and integration testing using Jest and Enzyme
@@ -43,7 +43,7 @@ Software Engineer, DEF Startups ([TELEPON])
 
 Education:
 
-* Bachelor of Science in Computer Science, XYZ University ([TELEPON])
+* Bachelor of Science in Computer Science, XYZ University (2010-2014)
 
 Achievements:
 
@@ -54,8 +54,8 @@ Achievements:
 
 Certifications:
 
-* Certified Scrum Master (CSM), [NAMA]
-* Certified [NAMA] (OCPJP), Oracle Corporation
+* Certified Scrum Master (CSM), Scrum Alliance
+* Certified Java Developer (OCPJP), Oracle Corporation
 
 Remote Work Experience:
 Proven ability to thrive in a remote environment, with experience working with distributed teams and collaborating using tools like Slack, Zoom, and Trello.

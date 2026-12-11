@@ -14,7 +14,7 @@ Technical Skills:
 
 * Front-end development: HTML, CSS, JavaScript, JSX, React, Angular, Vue.js
 * Design tools: Sketch, Figma, Adobe XD
-* State management: [NAMA], MobX
+* State management: Redux, MobX
 * Testing frameworks: Jest, Enzyme
 * Build tools: Webpack, Gulp
 * Operating Systems: Windows, macOS, Linux
@@ -29,7 +29,7 @@ UI Engineer, ABC Corporation (2018-Present)
 * Improved application performance by optimizing code and implementing caching mechanisms
 * Developed and maintained a reusable UI component library using Webpack and Jest
 
-Senior UI Developer, DEF Agency ([TELEPON])
+Senior UI Developer, DEF Agency (2015-2018)
 
 * Led the design and development of user interfaces for web applications using HTML, CSS, and JavaScript
 * Worked with designers to implement design specifications and deliver high-quality UI components

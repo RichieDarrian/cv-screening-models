@@ -3,7 +3,7 @@ Posisi: Data Scientist
 [NAMA]
 Contact Information:
 
-* Phone: ([TELEPON]
+* Phone: [TELEPON]
 * Email: [EMAIL]
 * LinkedIn: [URL]
 
@@ -14,9 +14,9 @@ Technical Skills:
 
 * Programming languages: Python, R, SQL
 * Machine learning libraries: scikit-learn, TensorFlow, PyTorch
-* Data visualization tools: [NAMA], Seaborn, Tableau
+* Data visualization tools: Matplotlib, Seaborn, Tableau
 * Operating Systems: Windows, Linux (Ubuntu)
-* Cloud platforms: Amazon Web Services (AWS), Google [NAMA] (GCP)
+* Cloud platforms: Amazon Web Services (AWS), Google Cloud Platform (GCP)
 * Familiarity with Agile development methodologies
 
 Professional Experience:
@@ -26,7 +26,7 @@ Professional Experience:
 	+ Developed and maintained predictive models for forecasting sales and revenue
 	+ Created data visualizations to communicate insights to stakeholders
 	+ Collaborated with cross-functional teams to implement data-driven decisions
-* Junior Data Scientist, [NAMA] ([TELEPON])
+* Junior Data Scientist, DEF Startups (2015-2018)
 	+ Built and deployed machine learning models for classification and regression tasks
 	+ Worked with large datasets (10M+ rows) to identify patterns and anomalies
 	+ Developed and maintained data pipelines using Apache Beam and Apache Spark

@@ -16,7 +16,7 @@ Technical Skills:
 * Frontend Frameworks: React, Angular, Vue.js
 * Responsive Design: Mobile-first approach, Media Queries, CSS Grid
 * Animation Libraries: Greensock, AnimeJS, Velocity.js
-* Programming Languages: JavaScript, [NAMA], CSS3
+* Programming Languages: JavaScript, HTML5, CSS3
 * Version Control: Git, SVN
 * Build Tools: Webpack, Rollup
 * Design Tools: Sketch, Figma, Adobe XD
@@ -28,12 +28,12 @@ UI Engineer, ABC Company (2018-Present)
 * Designed and developed responsive and interactive user interfaces for web applications using React, Angular, and Vue.js
 * Implemented animations and micro-interactions using Greensock, AnimeJS, and Velocity.js
 * Collaborated with cross-functional teams to ensure seamless integration with backend services and APIs
-* Developed and maintained front-end codebase using Webpack and [NAMA]
+* Developed and maintained front-end codebase using Webpack and Rollup
 * Participated in code reviews and ensured adherence to coding standards and best practices
 
-Junior UI Engineer, DEF Startups ([TELEPON])
+Junior UI Engineer, DEF Startups (2015-2018)
 
-* Assisted in designing and developing responsive web applications using [NAMA], CSS3, and JavaScript
+* Assisted in designing and developing responsive web applications using HTML5, CSS3, and JavaScript
 * Implemented responsive design using Media Queries and CSS Grid
 * Created animations and micro-interactions using Greensock and Velocity.js
 * Contributed to the development of front-end codebase using Webpack and Rollup
@@ -41,7 +41,7 @@ Junior UI Engineer, DEF Startups ([TELEPON])
 
 Education:
 
-* Bachelor of Science in Computer Science, XYZ University ([TELEPON])
+* Bachelor of Science in Computer Science, XYZ University (2010-2014)
 
 Certifications:
 

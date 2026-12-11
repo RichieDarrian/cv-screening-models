@@ -3,7 +3,7 @@ Posisi: Software Engineer
 [NAMA]
 contact information:
 
-* phone: ([TELEPON]
+* phone: [TELEPON]
 * email: [EMAIL]
 * linkedin: [URL]
 * github: [URL]
@@ -13,18 +13,18 @@ highly motivated and detail-oriented software engineer with expertise in algorit
 
 technical skills:
 
-* programming languages: [NAMA], python, [NAMA], javascript
+* programming languages: java, python, c++, javascript
 * data structures: arrays, linked lists, stacks, queues, trees, graphs
 * algorithms: sorting, searching, dynamic programming, greedy algorithms, divide and conquer
 * system design: microservices architecture, load balancing, caching, database design
 * development tools: git, jenkins, docker, kubernetes
-* operating systems: windows, linux, [NAMA]
+* operating systems: windows, linux, macos
 
 work experience:
 
 software engineer, abc company (jan 2020 - present)
 
-* designed and developed scalable and efficient software solutions using [NAMA] and python
+* designed and developed scalable and efficient software solutions using java and python
 * implemented algorithms and data structures to optimize system performance and reduce latency
 * collaborated with cross-functional teams to design and implement system architecture
 * participated in code reviews and ensured high-quality codebase
@@ -39,19 +39,19 @@ software development intern, def company (summer 2019)
 
 education:
 
-* bachelor of science in computer science, xyz university ([TELEPON])
+* bachelor of science in computer science, xyz university (2015-2019)
 	+ coursework: data structures, algorithms, computer systems, database systems, software engineering
 
 projects:
 
 * project 1: developed a scalable and efficient web crawler using python and multi-threading
-* project 2: designed and implemented a caching system using [NAMA] and redis
+* project 2: designed and implemented a caching system using java and redis
 * project 3: built a real-time data analysis platform using python, flask, and docker
 
 certifications/awards:
 
 * google code-in participant (2018)
-* certified [NAMA], oracle corporation (2019)
+* certified java developer, oracle corporation (2019)
 
 references:
 available upon request.

@@ -22,7 +22,7 @@ senior product manager, xyz corporation (2018-present)
 * collaborate with stakeholders to gather requirements and define product roadmaps
 * analyze product performance using a/b testing and data analytics to optimize product features and user experience
 
-product manager, abc start-up ([TELEPON])
+product manager, abc start-up (2015-2018)
 
 * led the development and launch of multiple products, resulting in 30% increase in customer acquisition and 25% increase in revenue
 * worked closely with design and engineering teams to design and develop products that met customer needs and drove business results
@@ -44,7 +44,7 @@ skills:
 * product roadmap development and prioritization
 * a/b testing and data analysis
 * user research and user experience design
-* project management (asana, trello, [NAMA])
+* project management (asana, trello, jira)
 
 achievements:
 

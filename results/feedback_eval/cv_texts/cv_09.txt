@@ -10,7 +10,7 @@ key strengths:
 * etl process mastery: with a deep understanding of etl (extract, transform, load) processes, [NAMA] has successfully developed and implemented data pipelines using apache beam, apache nifi, and informatica powercenter.
 * big data technologies: [NAMA] is proficient in big data technologies such as hadoop (hdfs, yarn, mapreduce), spark (core, sql, streaming), and nosql databases (cassandra, mongodb). she has experience working with big data frameworks such as apache kafka, apache storm, and apache flume.
 * database administration: [NAMA] has a strong background in database administration, with experience in designing, implementing, and maintaining relational databases (mysql, postgresql, oracle) and nosql databases (cassandra, mongodb).
-* cloud services: [NAMA] has expertise in cloud services, including aws (ec2, s3, lambda, sqs, sns) and azure (virtual machines, storage, [NAMA]). she has experience in designing and deploying scalable, secure, and highly available data systems in the cloud.
+* cloud services: [NAMA] has expertise in cloud services, including aws (ec2, s3, lambda, sqs, sns) and azure (virtual machines, storage, cosmos db). she has experience in designing and deploying scalable, secure, and highly available data systems in the cloud.
 
 domain experience:
 
