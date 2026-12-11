@@ -11,8 +11,8 @@ Highly motivated and detail-oriented Data Scientist with 5+ years of experience 
 Skills:
 
 * Programming languages: Python, R, SQL, Julia
-* Machine Learning: Scikit-learn, TensorFlow, Keras, [NAMA]
-* Data Visualization: Tableau, Power BI, [NAMA], Seaborn
+* Machine Learning: Scikit-learn, TensorFlow, Keras, PyTorch
+* Data Visualization: Tableau, Power BI, Matplotlib, Seaborn
 * Statistical Modeling: Linear Regression, Decision Trees, Random Forest, Clustering
 * Data Management: Data preprocessing, data cleaning, data wrangling
 * Operating Systems: Windows, Linux, macOS
@@ -24,7 +24,7 @@ Experience:
 	+ Developed and deployed predictive models to forecast sales and customer behavior
 	+ Created data visualizations to communicate insights to stakeholders using Tableau and Power BI
 	+ Collaborated with cross-functional teams to integrate data-driven insights into business decisions
-* Data Analyst, DEF Startups ([TELEPON])
+* Data Analyst, DEF Startups (2015-2018)
 	+ Collected and cleaned data from various sources to support business growth
 	+ Built and maintained databases using SQL and NoSQL databases
 	+ Created reports and dashboards using Excel and Tableau to present findings to stakeholders
@@ -36,9 +36,9 @@ Experience:
 
 Education:
 
-* Master of Science in Data Science, Stanford University ([TELEPON])
-	+ Coursework: [NAMA], Statistical Modeling, Data Visualization, Data Mining
-* Bachelor of Science in Computer Science, University of California, Berkeley ([TELEPON])
+* Master of Science in Data Science, Stanford University (2015-2017)
+	+ Coursework: Machine Learning, Statistical Modeling, Data Visualization, Data Mining
+* Bachelor of Science in Computer Science, University of California, Berkeley (2010-2014)
 	+ Coursework: Algorithms, Data Structures, Computer Systems, Database Systems
 
 Languages Known:

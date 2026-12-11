@@ -11,7 +11,7 @@ technical expertise:
 * strong understanding of big data technologies, including hadoop, spark, and mapreduce
 * experienced in database administration, including database design, schema optimization, and performance tuning
 * familiarity with cloud services, including aws and azure, for scalable and secure data processing
-* strong programming skills in languages such as [NAMA], python, and sql
+* strong programming skills in languages such as java, python, and sql
 
 domain experience:
 

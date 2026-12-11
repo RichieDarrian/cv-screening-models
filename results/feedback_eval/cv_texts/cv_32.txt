@@ -15,7 +15,7 @@ Technical Skills:
 * Front-end frameworks: React, Angular, Vue.js
 * Programming languages: JavaScript, HTML/CSS, TypeScript
 * UI libraries: Material-UI, Bootstrap, Tailwind CSS
-* State management: [NAMA], MobX
+* State management: Redux, MobX
 * Testing frameworks: Jest, Enzyme
 * Agile methodologies: Scrum, Kanban
 * Operating Systems: Windows, macOS, Linux
@@ -30,7 +30,7 @@ Senior UI Engineer, ABC Corporation (2018-Present)
 * Conducted code reviews and ensured adherence to coding standards and best practices
 * Mentored junior engineers on front-end development best practices and techniques
 
-UI Engineer, DEF Startups ([TELEPON])
+UI Engineer, DEF Startups (2015-2018)
 
 * Developed UI components for multiple web applications, including a social media platform and a ride-sharing app
 * Worked with designers to create high-fidelity prototypes and design specs

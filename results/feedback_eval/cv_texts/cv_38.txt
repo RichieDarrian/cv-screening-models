@@ -30,7 +30,7 @@ senior data engineer, abc corporation (2020-present)
 * implemented docker and kubernetes for containerization and orchestration of data engineering workloads
 * mentored junior data engineers to improve team productivity and knowledge sharing
 
-data engineer, def startups ([TELEPON])
+data engineer, def startups (2018-2020)
 
 * built and maintained etl processes using python, sql, and apache beam to integrate data from various sources
 * designed and implemented data models using er diagrams and data warehouse design principles
@@ -39,9 +39,9 @@ data engineer, def startups ([TELEPON])
 
 education:
 
-* master of science in computer science, xyz university ([TELEPON])
+* master of science in computer science, xyz university (2016-2018)
 	+ coursework: data mining, machine learning, database systems, and data warehousing
-* bachelor of technology in computer science, pqr university ([TELEPON])
+* bachelor of technology in computer science, pqr university (2012-2016)
 
 achievements:
 

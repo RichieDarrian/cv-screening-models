@@ -33,7 +33,7 @@ ui engineer, xyz corporation (2018-present)
 * optimize web performance using webpack, babel, and lighthouse
 * participate in code reviews and contribute to improving code quality and best practices
 
-ui/ux designer, abc startups ([TELEPON])
+ui/ux designer, abc startups (2015-2018)
 
 * designed user interfaces for web applications using sketch, figma, and adobe xd
 * conducted user research and usability testing to inform design decisions
@@ -42,7 +42,7 @@ ui/ux designer, abc startups ([TELEPON])
 
 education:
 
-* bachelor of science in computer science, university of delhi ([TELEPON])
+* bachelor of science in computer science, university of delhi (2010-2014)
 * certification in ui/ux design, general assembly (2016)
 
 achievements:

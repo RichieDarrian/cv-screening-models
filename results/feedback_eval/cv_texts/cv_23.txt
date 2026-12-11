@@ -14,7 +14,7 @@ Highly motivated UI Designer with 3.1 years of experience in creating visually a
 
 Education:
 
-* Bachelor of Fine Arts in Graphic Design, XYZ University ([TELEPON])
+* Bachelor of Fine Arts in Graphic Design, XYZ University (2018-2022)
 	+ Coursework: Visual Design, Interaction Design, Human-Computer Interaction, and User Experience Design
 
 Experience:
@@ -25,7 +25,7 @@ Experience:
 	+ Created design systems and style guides for consistency across applications
 	+ Conducted user research and testing to inform design decisions
 	+ Participated in design competitions, winning 2 awards and 1 runner-up title
-* Junior Designer, DEF Agency ([TELEPON])
+* Junior Designer, DEF Agency (2019-2020)
 	+ Assisted senior designers in creating design concepts and prototypes
 	+ Contributed to the development of design style guides and brand assets
 	+ Participated in pitch meetings and presented design work to clients
@@ -44,7 +44,7 @@ Design Competitions:
 
 Skills:
 
-* Design tools: Sketch, Figma, Adobe [NAMA] (Photoshop, Illustrator, InDesign)
+* Design tools: Sketch, Figma, Adobe Creative Suite (Photoshop, Illustrator, InDesign)
 * Programming languages: HTML/CSS, JavaScript (basic)
 * Operating Systems: Windows, macOS
 * Experience with design systems, style guides, and accessibility guidelines

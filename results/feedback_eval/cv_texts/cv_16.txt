@@ -12,10 +12,10 @@ Highly motivated and detail-oriented Data Scientist with extensive experience in
 
 Technical Skills:
 
-* Programming Languages: Python (NumPy, [NAMA], [NAMA], Scikit-learn, TensorFlow), R
-* Statistics and Probability: Hypothesis testing, confidence intervals, Bayesian inference, [NAMA] chains
+* Programming Languages: Python (NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow), R
+* Statistics and Probability: Hypothesis testing, confidence intervals, Bayesian inference, Markov chains
 * NLP: Text preprocessing, tokenization, sentiment analysis, topic modeling (Latent Dirichlet Allocation)
-* Data Visualization: [NAMA], Seaborn, Bokeh, Tableau
+* Data Visualization: Matplotlib, Seaborn, Bokeh, Tableau
 * Machine Learning: Supervised and unsupervised learning, linear regression, decision trees, clustering
 * Database Management: MySQL, PostgreSQL
 
@@ -28,7 +28,7 @@ Data Scientist, ABC Analytics (2018-Present)
 * Created interactive dashboards using Tableau for data visualization and storytelling
 * Collaborated with cross-functional teams to integrate data science insights into business decisions
 
-Research Assistant, XYZ University ([TELEPON])
+Research Assistant, XYZ University (2015-2018)
 
 * Conducted research in machine learning and NLP, publishing papers in top-tier conferences
 * Developed and taught courses on data science and statistics for undergraduate students
@@ -47,7 +47,7 @@ Certifications:
 
 Projects:
 
-* Text Classification using Deep Learning: Developed a deep learning model for text classification using TensorFlow and [NAMA], achieving an accuracy of 95%.
+* Text Classification using Deep Learning: Developed a deep learning model for text classification using TensorFlow and Keras, achieving an accuracy of 95%.
 * Topic Modeling for Financial News: Applied Latent Dirichlet Allocation to financial news articles, extracting topics and analyzing their evolution over time.
 * Predicting Customer Churn: Built a predictive model using logistic regression and decision trees to predict customer churn, resulting in a 20% reduction in churn rate.
 

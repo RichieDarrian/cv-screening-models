@@ -20,7 +20,7 @@ Professional Experience:
 	+ Developed and maintained complex SQL queries, extracting insights from terabytes of data
 	+ Created interactive dashboards using Tableau, providing stakeholders with actionable insights
 	+ Collaborated with cross-functional teams to develop data-driven strategies, leveraging expertise in statistical analysis and trend analysis
-* Data Analyst, [NAMA] ([TELEPON])
+* Data Analyst, DEF Start-up (2015-2018)
 	+ Built and maintained datasets using Excel/Google Sheets, ensuring data accuracy and integrity
 	+ Conducted statistical analysis using R and Python, informing product development and marketing strategies
 	+ Developed and presented findings to senior leadership, demonstrating ability to communicate complex insights effectively
@@ -44,7 +44,7 @@ Skills:
 Competitions:
 
 * Data Science Bowl (2020): Achieved 4.7 rating, ranking #2 among 500 competitors
-* Kaggle Competitions ([TELEPON]): Achieved top 10 rankings in 3 competitions, demonstrating expertise in trend analysis and predictive modeling
+* Kaggle Competitions (2018-2020): Achieved top 10 rankings in 3 competitions, demonstrating expertise in trend analysis and predictive modeling
 
 Certifications:
 

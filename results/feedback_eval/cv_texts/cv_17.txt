@@ -13,8 +13,8 @@ Highly motivated and detail-oriented software engineer with 5+ years of experien
 
 Technical Skills:
 
-* Programming languages: [NAMA], Python, [NAMA], JavaScript
-* Development frameworks: Spring, [NAMA], React
+* Programming languages: Java, Python, C++, JavaScript
+* Development frameworks: Spring, Django, React
 * Databases: MySQL, PostgreSQL, MongoDB
 * Operating Systems: Windows, Linux, macOS
 * Agile methodologies: Scrum, Kanban
@@ -26,13 +26,13 @@ Professional Experience:
 
 Software Engineer, ABC Corporation (2018-Present)
 
-* Designed and developed multiple software applications using [NAMA], Python, and C++ programming languages
+* Designed and developed multiple software applications using Java, Python, and C++ programming languages
 * Collaborated with cross-functional teams to identify and prioritize project requirements
-* Implemented automated testing and continuous integration/continuous deployment (CI/CD) pipelines using [NAMA] and [NAMA]
+* Implemented automated testing and continuous integration/continuous deployment (CI/CD) pipelines using Jenkins and Docker
 * Contributed to the development of a microservices-based architecture using Spring Boot and Kubernetes
 * Participated in code reviews and ensured adherence to coding standards and best practices
 
-Software Developer, [NAMA] ([TELEPON])
+Software Developer, DEF Startups (2015-2018)
 
 * Developed and maintained multiple web applications using Python, JavaScript, and React
 * Worked closely with the design team to create visually appealing and user-friendly interfaces
@@ -48,7 +48,7 @@ Projects:
 
 * Personal Project: Developed a machine learning-based chatbot using Python and the NLTK library to assist users with basic queries (GitHub: [URL]
 * Hackathon Project: Created a mobile app using React Native and Firebase to track and manage personal expenses (GitHub: [URL]
-* University Project: Designed and developed a web application using Spring and [NAMA] to manage a university's student information system (GitHub: [URL]
+* University Project: Designed and developed a web application using Spring and Hibernate to manage a university's student information system (GitHub: [URL]
 
 Achievements:
 

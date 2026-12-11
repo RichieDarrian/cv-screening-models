@@ -9,14 +9,15 @@ contact information:
 * github: [URL]
 
 summary:
-highly motivated and detail-oriented software engineer with 5+ years of experience in designing, developing, and testing software applications. skilled in multiple programming languages, including [NAMA], [NAMA], and python. proficient in algorithms and data structures, with a strong passion for problem-solving and continuous learning.
+highly motivated and detail-oriented software engineer with 5+ years of experience in designing, developing, and testing software applications. skilled in multiple programming languages, including java, c++, and python. proficient in algorithms and data structures, with a strong passion for problem-solving and continuous learning.
 
 technical skills:
 
-* programming languages: [NAMA], [NAMA], python
+* programming languages: java, c++, python
 * development frameworks: spring, hibernate, react
 * databases: mysql, postgresql, mongodb
-* operating systems: windows, linux, [NAMA] agile methodologies: scrum, kanban
+* operating systems: windows, linux, macos
+* agile methodologies: scrum, kanban
 * version control: git, svn
 * algorithms and data structures: arrays, linked lists, stacks, queues, trees, graphs
 
@@ -24,13 +25,13 @@ professional experience:
 
 software engineer, abc corporation (2018-present)
 
-* designed and developed multiple software applications using [NAMA], [NAMA], and python
+* designed and developed multiple software applications using java, c++, and python
 * collaborated with cross-functional teams to identify and prioritize project requirements
 * implemented algorithms and data structures to optimize system performance
 * ensured high-quality code through rigorous testing and code reviews
 * participated in code refactoring and optimization efforts to improve system maintainability
 
-software developer, def startup ([TELEPON])
+software developer, def startup (2015-2018)
 
 * developed multiple web applications using spring and hibernate
 * contributed to the design and implementation of a cloud-based api using python and flask
@@ -44,14 +45,14 @@ education:
 
 projects:
 
-* java-based chatbot: developed a chatbot using [NAMA] and spring that utilizes natural language processing to engage with users.
+* java-based chatbot: developed a chatbot using java and spring that utilizes natural language processing to engage with users.
 * python-based web scraper: created a web scraper using python and beautifulsoup that extracts data from websites.
-* c++-based game engine: implemented a game engine using [NAMA] and sdl that allows for 2d game development.
+* c++-based game engine: implemented a game engine using c++ and sdl that allows for 2d game development.
 
 certifications:
 
-* certified [NAMA], oracle corporation (2016)
-* certified [NAMA], microsoft corporation (2018)
+* certified java developer, oracle corporation (2016)
+* certified c++ developer, microsoft corporation (2018)
 
 references:
 available upon request.

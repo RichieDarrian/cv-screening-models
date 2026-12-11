@@ -5,7 +5,7 @@ Posisi: Software Engineer
 contact information:
 
 * email: [EMAIL]
-* phone: ([TELEPON]
+* phone: [TELEPON]
 * linkedin: [URL]
 * github: [URL]
 
@@ -14,7 +14,7 @@ highly motivated and detail-oriented software engineer with 3+ years of experien
 
 technical skills:
 
-* programming languages: [NAMA], python
+* programming languages: java, python
 * data structures and algorithms: arrays, linked lists, stacks, queues, trees, graphs, sorting, searching, dynamic programming
 * system design: design patterns (creational, structural, behavioral), api design, microservices architecture, scalability, performance optimization
 * development tools: git, jenkins, maven, gradle
@@ -37,7 +37,7 @@ software development intern, def startups (summer 2019)
 
 education:
 
-* bachelor of science in computer science, xyz university ([TELEPON])
+* bachelor of science in computer science, xyz university (2015-2019)
 * coursework: data structures, algorithms, computer systems, database systems, web development
 
 projects:
@@ -47,7 +47,7 @@ projects:
 
 certifications:
 
-* certified [NAMA] (ocpjp), oracle corporation
+* certified java developer (ocpjp), oracle corporation
 * certified scrum master (csm), scrum alliance
 
 references:

@@ -11,13 +11,13 @@ Contact Information:
 * GitHub: [URL]
 
 Summary:
-Highly motivated and detail-oriented UI Engineer with 5+ years of experience in designing and developing user interface components for web and mobile applications. Proficient in a range of front-end technologies, including [NAMA], CSS3, JavaScript, and React. Strong understanding of user experience principles and human-computer interaction. Proven track record of delivering high-quality products on time and exceeding customer expectations.
+Highly motivated and detail-oriented UI Engineer with 5+ years of experience in designing and developing user interface components for web and mobile applications. Proficient in a range of front-end technologies, including HTML5, CSS3, JavaScript, and React. Strong understanding of user experience principles and human-computer interaction. Proven track record of delivering high-quality products on time and exceeding customer expectations.
 
 Technical Skills:
 
-* Front-end development: [NAMA], CSS3, JavaScript, React, Angular, Vue.js
+* Front-end development: HTML5, CSS3, JavaScript, React, Angular, Vue.js
 * UI design tools: Sketch, Figma, Adobe XD
-* State management: [NAMA], MobX
+* State management: Redux, MobX
 * Testing frameworks: Jest, Enzyme
 * Build tools: Webpack, Rollup
 * Version control: Git, SVN
@@ -30,7 +30,7 @@ Professional Experience:
 	+ Collaborated with cross-functional teams to ensure seamless integration with back-end systems and APIs
 	+ Implemented automated testing and debugging tools to improve product quality and reduce bugs
 	+ Participated in code reviews and provided feedback to junior engineers to improve code quality and maintainability
-* Front-end Developer, DEF Agency ([TELEPON])
+* Front-end Developer, DEF Agency (2015-2018)
 	+ Developed front-end features for a range of web applications, including a single-page application and a progressive web app
 	+ Worked with designers to implement designs and ensure visual consistency across platforms
 	+ Participated in agile development processes and collaborated with team members to prioritize tasks and meet deadlines
@@ -46,7 +46,7 @@ Achievements:
 Projects:
 
 * Responsive Dashboard: Designed and developed a responsive dashboard for a web application, using React, Redux, and CSS Grid. The dashboard allowed users to view and interact with data from various sources, and was optimized for use on a range of devices and screen sizes.
-* Mobile App for iOS and Android: Developed a mobile app for iOS and Android using [NAMA], and implemented features such as push notifications, in-app purchases, and analytics tracking.
+* Mobile App for iOS and Android: Developed a mobile app for iOS and Android using React Native, and implemented features such as push notifications, in-app purchases, and analytics tracking.
 * Accessibility Features: Implemented accessibility features in a range of web applications, including screen reader support, high contrast mode, and keyboard-only navigation.
 
 Education:
@@ -55,4 +55,4 @@ Education:
 
 Certifications:
 
-* Certified Scrum Master (CSM), [NAMA] (2019)
+* Certified Scrum Master (CSM), Scrum Alliance (2019)

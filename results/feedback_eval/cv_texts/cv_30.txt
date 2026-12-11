@@ -13,7 +13,8 @@ highly skilled data engineer with expertise in mlops, big data, cloud platforms,
 
 technical skills:
 
-* programming languages: python, scala, [NAMA] big data technologies: spark, hadoop, hbase
+* programming languages: python, scala, java
+* big data technologies: spark, hadoop, hbase
 * cloud platforms: aws, azure, google cloud
 * mlops: tensorflow, pytorch, scikit-learn
 * data storage: relational databases (mysql, postgresql), nosql databases (cassandra, mongodb)
@@ -30,7 +31,7 @@ senior data engineer, abc company (2018-present)
 * collaborated with stakeholders to design and implement a cloud-based data warehouse using aws redshift and aws glue
 * mentored junior engineers to improve their skills in big data and mlops
 
-data engineer, def startups ([TELEPON])
+data engineer, def startups (2015-2018)
 
 * built and deployed multiple data pipelines using spark, hadoop, and hbase to process large datasets
 * worked with the machine learning team to develop and deploy models using scikit-learn and tensorflow
@@ -39,7 +40,7 @@ data engineer, def startups ([TELEPON])
 
 education:
 
-* bachelor of science in computer science, xyz university ([TELEPON])
+* bachelor of science in computer science, xyz university (2010-2014)
 
 certifications:
 

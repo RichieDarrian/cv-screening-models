@@ -3,7 +3,7 @@ Posisi: Data Scientist
 [NAMA]
 Contact Information:
 
-* Address: 123 [NAMA], Anytown, USA 12345
+* Address: 123 Main St, Anytown, USA 12345
 * Phone: [TELEPON]
 * Email: [EMAIL]
 * LinkedIn: [URL]
@@ -14,7 +14,7 @@ To obtain a challenging role in Data Science where I can apply my analytical ski
 Education:
 
 * Bachelor of Science in Mathematics, XYZ University (20XX-20XX)
-	+ Coursework: Statistics, [NAMA], Data Mining, and Linear Algebra
+	+ Coursework: Statistics, Machine Learning, Data Mining, and Linear Algebra
 	+ GPA: 3.6/4.0
 * Data Science Bootcamp, ABC Institute (20XX)
 	+ Coursework: Python, R, SQL, and Data Visualization
@@ -34,7 +34,7 @@ Competition Performance:
 Skills:
 
 * Programming languages: Python, R, SQL
-* Data analysis and visualization tools: [NAMA], NumPy, [NAMA], Seaborn, Tableau
+* Data analysis and visualization tools: Pandas, NumPy, Matplotlib, Seaborn, Tableau
 * Machine learning algorithms: Linear Regression, Decision Trees, Random Forest, Clustering
 * Operating Systems: Windows, Linux
 
