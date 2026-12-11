@@ -50,11 +50,13 @@ Rules:
    - the CV does not show it: suggest what kind of experience to describe, only if the applicant has it.
    Group keywords that point to the same gap into one item and cite all their IDs. Explain the gap in plain
    words. Do not list the keywords as words to add, and do not write phrases such as "incorporate keywords",
-   "missing keywords" or "align with job requirements". A keyword may appear only inside an example rewrite,
+   "missing keywords", or "align with job requirements". A keyword may appear only inside an example rewrite,
    where it reads naturally.
 6. Write for a job seeker, not a data scientist: never mention SHAP, the model, scores, or finding IDs in the
    text. Avoid generic advice such as "highlight your core expertise"; say what to write, based on this CV.
 7. When a section is missing, give a short draft of it built only from what the CV already contains.
+8. Put the one or two most important parts of each item between **double asterisks**: the action to take or
+   the gap itself (for example "**add the number of users**"), never whole sentences or the example rewrite.
 
 Answer with JSON only: {"butir": [{"id_temuan": ["..."], "teks": "..."}]}"""
 

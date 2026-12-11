@@ -53,3 +53,12 @@ def test_fallback_when_llm_fails():                 # scenario 8
 def test_fallback_on_invalid_json():
     r = FeedbackWriter(client=FakeClient("bukan json")).write(F, "cv", "job")
     assert not r.used_llm and len(r.items) == 2
+
+
+def test_bold_markers_and_english_ats_labels():
+    from cvmodel.findings import bold_html, evidence_items, plain_text
+    assert bold_html("Use **plain text** & <b>") == "Use <b>plain text</b> &amp; &lt;b&gt;"
+    assert bold_html("a stray ** marker") == "a stray  marker"
+    assert plain_text("**Add** numbers") == "Add numbers"
+    f = {"bukti": {"issue": "tabel", "detail": "2 table(s) in the document"}}
+    assert dict(evidence_items(f))["Issue"] == "Table"

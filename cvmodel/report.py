@@ -12,7 +12,7 @@ from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import cm
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-from .findings import TYPE_LABELS, evidence_items
+from .findings import TYPE_LABELS, bold_html, evidence_items
 
 GREEN = colors.HexColor("#7ED214")
 PALE = colors.HexColor("#EEF8E3")
@@ -90,7 +90,7 @@ def build_report(res: dict) -> bytes:
     if res["feedback"]:
         rows = [["No", "Suggestion", "Based on"]]
         for i, it in enumerate(res["feedback"], 1):
-            rows.append([_p(i, CELL), _p(it["teks"], CELL), _p(", ".join(it["id_temuan"]), CELL)])
+            rows.append([_p(i, CELL), Paragraph(bold_html(it["teks"]), CELL), _p(", ".join(it["id_temuan"]), CELL)])
         s.append(_table(rows, [0.07 * W, 0.75 * W, 0.18 * W]))
     else:
         s.append(_p("No issues found."))
