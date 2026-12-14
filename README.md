@@ -50,7 +50,7 @@ all-MiniLM-L6-v2/           SBERT model, saved with sentence-transformers 6.3.0
 artifacts/                  final model and files for the dashboard
 results/                    the five trained models, final_results.json, figures
 diagrams/                   TikZ sources of the method and preprocessing diagrams
-docs/                       increment review notes and the black-box test sheet
+docs/                       increment review notes, the black-box test sheet, and its results
 ```
 
 ## Setup (Windows)
@@ -112,7 +112,11 @@ py tests/fixtures/make_fixtures.py             &rem sample files for the manual 
 py uat/score_uat.py uat/responses.csv          &rem SUS and feedback usefulness from the Google Forms CSV
 ```
 
-The manual test sheet is `docs/blackbox-testing.md`, the questionnaire is `uat/kuesioner.md`.
+The manual test sheet is `docs/blackbox-testing.md`, and the questionnaire is `uat/kuesioner.md`.
+
+Black-box testing was run by five students outside the team: all 12 scenarios passed for every tester
+(60 of 60). The summary is in `docs/blackbox-results.md`, with the per-tester results in
+`docs/blackbox/blackbox_results.csv`.
 
 ## Use the trained model
 
