@@ -1,167 +1,174 @@
-# Panduan Kontribusi
+# Contributing Guide
 
-Panduan ini menjelaskan cara tim bekerja dengan Git dan GitHub: kapan membuat branch, seperti apa commit dan
-Pull Request (PR) yang baik, bagaimana melakukan review, dan kapan sebuah PR boleh di-merge. Tujuannya satu:
-`main` selalu bisa dijalankan dan setiap perubahan di dalamnya sudah dilihat minimal dua orang.
+This guide describes how the team works with Git and GitHub: when to create a branch, what a good commit and
+pull request (PR) look like, how to review, and when a PR may be merged. The goal is simple: `main` always
+runs, and every change in it has been seen by at least two people.
 
-## Prinsip
+## Principles
 
-- **`main` selalu stabil.** Isinya harus bisa di-install, lolos tes, dan menjalankan aplikasi. Streamlit
-  Community Cloud men-deploy langsung dari `main`.
-- **Semua perubahan masuk lewat PR.** Tidak ada commit langsung ke `main`, termasuk perubahan kecil.
-- **Satu PR untuk satu tujuan.** Perbaikan bug, fitur baru, dan perapian dokumen dipisah supaya mudah
-  di-review dan mudah dibatalkan bila bermasalah.
-- **Penulis tidak me-review dan me-merge PR-nya sendiri.**
+- **`main` is always stable.** It must install, pass the tests, and run the app. Streamlit Community Cloud
+  deploys straight from `main`.
+- **Every change goes through a PR.** Nothing is committed directly to `main`, not even small changes.
+- **One PR, one purpose.** Bug fixes, new features, and documentation clean-ups go in separate PRs so they
+  are easy to review and easy to revert.
+- **Authors do not review or merge their own PRs.**
 
-## Branch
+## Branches
 
-- Selalu buat branch dari `main` yang terbaru (`git switch main`, `git pull`, lalu `git switch -c ...`).
-- Beri nama `jenis/deskripsi-singkat` dengan huruf kecil dan tanda hubung, misalnya `fix/phone-masking`.
+- Always branch from the latest `main` (`git switch main`, `git pull`, then `git switch -c ...`).
+- Name branches `type/short-description` in lower case with hyphens, for example `fix/phone-masking`.
 
-  | Awalan | Untuk |
+  | Prefix | For |
   |---|---|
-  | `feat/` | fitur baru |
-  | `fix/` | perbaikan bug |
-  | `ui/` | tampilan dashboard |
-  | `test/` | pengujian dan hasilnya |
-  | `eval/` | evaluasi (keterlacakan, kappa, UAT) |
-  | `docs/` | dokumentasi |
+  | `feat/` | new features |
+  | `fix/` | bug fixes |
+  | `ui/` | dashboard layout and wording |
+  | `test/` | tests and their results |
+  | `eval/` | evaluations (traceability, kappa, UAT) |
+  | `docs/` | documentation |
 
-- Buat branch berumur pendek. Usahakan PR dibuka dan di-merge dalam satu sampai dua hari. Branch yang lama
-  terbuka makin jauh tertinggal dari `main` dan makin sering konflik.
-- Bila `main` sudah berubah saat kamu masih bekerja, ambil perubahannya ke branch-mu dengan
-  `git pull origin main`, lalu jalankan tes lagi. Jangan `push --force` ke branch yang sedang di-review orang lain.
-- Hapus branch setelah di-merge.
+- Keep branches short-lived. Try to open and merge a PR within one or two days. The longer a branch stays
+  open, the further it falls behind `main` and the more conflicts it gets.
+- If `main` changes while you are still working, bring those changes into your branch with
+  `git pull origin main` and run the tests again. Never `push --force` to a branch someone is reviewing.
+- Delete the branch after it is merged.
 
-## Commit
+## Commits
 
-- Satu commit berisi satu perubahan yang utuh dan tetap bisa dijalankan. Hindari commit "WIP" atau
-  "fix lagi"; rapikan dulu sebelum push.
-- Pesan commit berbahasa Inggris, diawali kata kerja perintah, dan menjelaskan apa serta alasannya, misalnya
-  `Mask phone numbers only when they have at least nine digits`. Hindari pesan seperti `update` atau `fix bug`.
-- Jangan commit:
-  - kunci API atau `.streamlit/secrets.toml`
-  - file zip, hasil sementara, atau folder `cache/`
-  - data pribadi asli (CV orang sungguhan)
-- Pakai email akun GitHub di `git config user.email` supaya commit tercatat di profil masing-masing.
+- One commit holds one complete change that still runs. Avoid commits such as "WIP" or "fix again"; tidy
+  them up before pushing.
+- Write commit messages in English, start with an imperative verb, and say what changed and why, for example
+  `Mask phone numbers only when they have at least nine digits`. Avoid messages such as `update` or `fix bug`.
+- Never commit:
+  - API keys or `.streamlit/secrets.toml`
+  - zip files, temporary results, the `cache/` folder, or the `.venv/` folder
+  - real personal data (CVs of real people)
+- Use the email of your GitHub account in `git config user.email` so commits show up on your profile.
 
-## Pull Request
+## Pull requests
 
-- **Periksa sendiri dulu.** Sebelum meminta review, buka tab **Files changed** dan baca ulang perubahanmu.
-  Pastikan `py -m pytest -q` lolos bila PR mengubah kode.
-- **Kecil lebih baik.** PR yang bisa dibaca dalam 15 menit akan di-review dengan teliti. PR yang sangat besar
-  cenderung di-approve tanpa dibaca.
-- **Judul** mengikuti gaya pesan commit. **Deskripsi** menjawab empat hal:
-  1. Apa yang berubah.
-  2. Kenapa perlu berubah.
-  3. Cara reviewer mengeceknya (perintah, CV contoh, atau tangkapan layar untuk perubahan tampilan).
-  4. Dampaknya ke laporan, misalnya angka atau tabel yang ikut berubah.
-- Gunakan **Draft PR** untuk pekerjaan yang belum selesai tetapi ingin diperlihatkan lebih awal.
-- Pilih reviewer yang paling paham bagian yang diubah.
+- **Check your own work first.** Before asking for a review, open the **Files changed** tab and read your
+  changes again. Make sure `py -m pytest -q` passes when the PR changes code.
+- **Smaller is better.** A PR that can be read in 15 minutes gets a careful review. A very large PR tends to
+  be approved without being read.
+- The **title** follows the commit message style. The **description** answers four questions:
+  1. What changed.
+  2. Why it had to change.
+  3. How the reviewer can check it (commands, a sample CV, or screenshots for layout changes).
+  4. What it changes in the report, for example numbers or tables that change with it.
+- Use a **draft PR** for unfinished work you want to show early.
+- Pick the reviewer who knows the changed part best.
 
-## Review
+## Reviews
 
-Review bertujuan menemukan masalah sebelum masuk `main`, bukan sekadar memberi tanda setuju.
+A review is meant to find problems before they reach `main`, not just to give approval.
 
-- **Tanggapi dalam 24 jam.** Bila belum sempat, beri tahu penulis.
-- **Yang diperiksa:**
-  - perubahannya benar dan sesuai deskripsi PR
-  - tes lolos, dan perubahan perilaku sudah dicoba sendiri (jalankan aplikasi atau skripnya)
-  - angka hasil sama dengan yang dilaporkan
-  - tidak ada kunci API, data pribadi, atau file yang tidak perlu
-  - nama dan komentar mudah dipahami anggota lain
-- **Tulis komentar yang jelas dan sopan.** Kritik kodenya, bukan orangnya. Bedakan komentar yang wajib
-  diperbaiki dengan saran opsional; awali saran opsional dengan `nit:`.
-- **Pilih keputusan yang tepat:** *Approve* bila siap di-merge, *Request changes* bila ada yang wajib
-  diperbaiki, dan *Comment* bila hanya bertanya.
-- **Penulis menjawab setiap komentar.** Perbaiki dengan commit baru di branch yang sama (PR ikut terbarui),
-  lalu balas komentarnya. Reviewer yang menandai komentar sebagai *resolved*.
+- **Respond within 24 hours.** If you cannot, tell the author.
+- **What to check:**
+  - the change is correct and matches the PR description
+  - the tests pass, and behaviour changes have been tried out (run the app or the script)
+  - result numbers match what is reported
+  - there are no API keys, personal data, or unnecessary files
+  - names and comments are easy for other members to understand
+- **Write clear and polite comments.** Criticise the code, not the person. Separate comments that must be
+  fixed from optional suggestions; start optional ones with `nit:`.
+- **Choose the right decision:** *Approve* when it is ready to merge, *Request changes* when something must be
+  fixed, and *Comment* when you only have a question.
+- **The author answers every comment.** Fix things with new commits on the same branch (the PR updates
+  itself) and reply to the comment. The reviewer marks the comment as *resolved*.
 
-## Merge
+## Merging
 
-- Merge hanya bila:
-  - sudah ada minimal satu *Approve* dari anggota lain
-  - tidak ada *Request changes* yang belum selesai
-  - tes lolos dan tidak ada konflik
-- Reviewer yang memberi *Approve* menekan **Merge pull request**.
-- Gunakan **Create a merge commit** supaya riwayat commit setiap anggota tetap terlihat. Hapus branch setelahnya.
-- Setelah merge, semua anggota menjalankan `git switch main` dan `git pull` sebelum memulai tugas berikutnya.
+- Merge only when:
+  - at least one other member has approved
+  - no *Request changes* review is still open
+  - the tests pass and there are no conflicts
+- The reviewer who approved clicks **Merge pull request**.
+- Use **Create a merge commit** so every member's commit history stays visible, then delete the branch.
+- After a merge, everyone runs `git switch main` and `git pull` before starting the next task.
 
-## Konflik
+## Conflicts
 
-- Selesaikan konflik di branch-mu sendiri, bukan di `main`.
-- Ambil `main` terbaru dengan `git pull origin main`, pilih isi yang benar di setiap bagian yang ditandai
-  `<<<<<<<` sampai `>>>>>>>`, hapus tandanya, jalankan tes, lalu commit dan push.
-- Bila konflik menyentuh bagian milik anggota lain, tanyakan kepadanya sebelum memilih.
+- Resolve conflicts on your own branch, never on `main`.
+- Get the latest `main` with `git pull origin main`, choose the right content in every block marked from
+  `<<<<<<<` to `>>>>>>>`, remove the markers, run the tests, then commit and push.
+- If a conflict touches a part someone else owns, ask them before choosing.
 
-## Langkah per tugas
+## Steps for each task
 
-1. **Ambil `main` terbaru.**
+1. **Get the latest `main`.**
    ```bat
    git switch main
    git pull
    ```
 
-2. **Buat branch untuk tugasmu.**
+2. **Create a branch for your task.**
    ```bat
    git switch -c fix/phone-masking
    ```
 
-3. **Kerjakan, lalu commit sedikit demi sedikit.**
+3. **Work, and commit in small steps.**
    ```bat
    git status
-   git add path/ke/file
+   git add path/to/file
    git commit -m "Mask phone numbers only when they have at least nine digits"
    ```
 
-4. **Jalankan tes bila mengubah kode.**
+4. **Run the tests if you changed code.**
    ```bat
    py -m pytest -q
    ```
 
-5. **Push branch-mu.**
+5. **Push your branch.**
    ```bat
    git push -u origin fix/phone-masking
    ```
 
-6. **Buka Pull Request.** Buka repo di GitHub, klik **Compare & pull request**, isi judul dan deskripsi sesuai
-   bagian Pull Request di atas, lalu pilih reviewer. Bila GitHub CLI sudah terpasang dan login:
+6. **Open a pull request.** Open the repo on GitHub, click **Compare & pull request**, fill in the title and
+   description as described under Pull requests, and pick a reviewer. If the GitHub CLI is installed and
+   logged in:
    ```bat
-   gh pr create --base main --title "Mask phone numbers only when they have at least nine digits" --reviewer username-reviewer
+   gh pr create --base main --title "Mask phone numbers only when they have at least nine digits" --reviewer reviewer-username
    ```
 
-7. **Perbaiki bila diminta reviewer.** Commit lagi di branch yang sama lalu push; PR ikut terbarui.
+7. **Fix what the reviewer asks for.** Commit again on the same branch and push; the PR updates itself.
    ```bat
-   git add path/ke/file
+   git add path/to/file
    git commit -m "Keep year ranges such as 2015-2019 unmasked"
    git push
    ```
 
-8. **Setelah di-merge**, bersihkan branch di laptop.
+8. **After the merge**, clean up the branch on your laptop.
    ```bat
    git switch main
    git pull
    git branch -d fix/phone-masking
    ```
 
-9. **Bila ada konflik** dengan `main`:
+9. **If there is a conflict** with `main`:
    ```bat
    git switch fix/phone-masking
    git pull origin main
-   rem perbaiki file yang ditandai konflik, lalu:
-   git add file-yang-diperbaiki
+   rem fix the files marked as conflicting, then:
+   git add fixed-file
    git commit -m "Resolve merge conflict with main"
    git push
    ```
 
-## Persiapan lingkungan
+## Setting up
+
+Use a virtual environment so the project's packages do not clash with packages from other projects:
 
 ```bat
 git clone https://github.com/RichieDarrian/cv-screening-models.git
 cd cv-screening-models
+py -m venv .venv
+.venv\Scripts\activate
 py -m pip install -r requirements-dev.txt
 py -c "import nltk; nltk.download('stopwords')"
 ```
 
-Kunci LLM disimpan di `.streamlit/secrets.toml`. Salin dari `.streamlit/secrets.toml.example` dan jangan
-di-commit.
+Run `.venv\Scripts\activate` again in every new terminal before working on the project.
+
+The LLM key is kept in `.streamlit/secrets.toml`. Copy it from `.streamlit/secrets.toml.example` and never
+commit it.
