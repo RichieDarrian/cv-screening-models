@@ -43,7 +43,7 @@ kriteria terpenuhi.
 
 | Inkremen/iterasi | Tanggal | Artefak yang ditinjau | Peninjau dan cara tinjauan | Temuan | Keputusan |
 |---|---|---|---|---|---|
-| 2.1 | | Umpan balik 40 CV uji | Tim, pemeriksaan terhadap kriteria | FR = , kappa = , benar = % | |
+| 2.1 | 19 Desember 2026 | Umpan balik 40 CV uji | Tim, pemeriksaan terhadap kriteria | Keterlacakan 100% (313/313), kappa 0,620 (substansial), butir benar 86,3% (270/313). Ketiga kriteria terpenuhi | Lanjut ke Inkremen 3 |
 
 ## Bila iterasi diulang
 
