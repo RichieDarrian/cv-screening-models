@@ -118,6 +118,17 @@ Black-box testing was run by five students outside the team: all 12 scenarios pa
 (60 of 60). The summary is in `docs/blackbox-results.md`, with the per-tester results in
 `docs/blackbox/blackbox_results.csv`.
 
+UAT ran from 14 to 19 December 2026 with 30 valid responses from students outside the team. The mean SUS score is
+82.75 (the benchmark is 68), and 96.7% and 90.0% of the respondents scored 4 or 5 on the two feedback items. The data
+and the scores are in `uat/responses.csv`, `results/uat/` and `docs/uat-results.md`.
+
+## Project documents
+
+- `docs/survey-results.md` summarises the needs survey (53 respondents) and the decisions that followed from it
+- `docs/expert-interview.md` records the expert review of Increment 1
+- `docs/increment-2-review.md` holds the Increment 2 review (traceability 100%, Cohen's kappa 0.620, 86.3% correct items)
+- `docs/project-management.md` holds the Gantt chart and the risk register
+
 ## Use the trained model
 
 ```python
