@@ -1,0 +1,21 @@
+{
+ "n_responden": 30,
+ "n_dibuang_tidak_lengkap": 0,
+ "sus_rata_rata": 82.75,
+ "sus_simpangan_baku": 13.9,
+ "sus_median": 86.25,
+ "acuan": 68,
+ "persen_di_atas_acuan": 76.7,
+ "umpan_balik": {
+  "FB1": {
+   "pernyataan": "Saran yang diberikan relevan dengan posisi yang saya pilih.",
+   "rata_rata": 4.27,
+   "persen_skor_4_5": 96.7
+  },
+  "FB2": {
+   "pernyataan": "Saya tahu apa yang perlu saya ubah pada CV setelah membaca saran.",
+   "rata_rata": 4.23,
+   "persen_skor_4_5": 90.0
+  }
+ }
+}
